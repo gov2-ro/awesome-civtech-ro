@@ -5,6 +5,7 @@ files and a copy of `integrare/`. No test writes into the real data root; `tearD
 """
 import csv
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -43,7 +44,8 @@ def tearDownModule():
 
 
 def run(*args):
-    done = subprocess.run([sys.executable, *map(str, args)], capture_output=True, text=True, cwd=SCRIPTS.parent)
+    env = {k: v for k, v in os.environ.items() if k != 'GITHUB_ACTIONS'}  # the tests read the plain message format
+    done = subprocess.run([sys.executable, *map(str, args)], capture_output=True, text=True, cwd=SCRIPTS.parent, env=env)
     return done.returncode, done.stdout + done.stderr
 
 
