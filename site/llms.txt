@@ -1,10 +1,10 @@
 # CivTech România
 
 > Colecție curatoriată de proiecte civic tech, organizații și resurse din România: instrumente civice, date deschise
-> și proiecte de bună guvernare. 146 proiecte, 16 organizații, 12 resurse, 27 analize și investigații.
+> și proiecte de bună guvernare. 145 proiecte, 16 organizații, 13 resurse, 27 analize și investigații.
 
 Fiecare intrare are o pagină proprie la https://civtech.gov2.ro/<tip>/<slug>/ (tip: proiect, organizatie, resursa, publicatie). Starea
-(activ, offline, arhivat) vine dintr-o verificare automată a site-ului; ultima verificare: 2026-11-25. Textele sunt în
+(activ, offline, arhivat) vine dintr-o verificare automată a site-ului; ultima verificare: 2026-11-28. Textele sunt în
 limba română. Datele sunt reutilizabile conform EUPL v1.2.
 
 ## Date
@@ -185,7 +185,6 @@ limba română. Datele sunt reutilizabile conform EUPL v1.2.
 
 - [CIVICOM](https://civtech.gov2.ro/proiect/civicom/): Platformă pentru proteste, petiții și acțiuni civice. Site: https://civicom.ro/
 - [DeClic](https://civtech.gov2.ro/proiect/declic/): Comunitate de campanii și petiții civice. Site: https://declic.ro
-- [ONG-urile înregistrate la Camera Deputaților](https://civtech.gov2.ro/proiect/ong-camera-deputatilor/): Registrul oficial. Site: http://www.cdep.ro/informatii_publice/ong.chest_aprobate
 - [Redirecționează](https://civtech.gov2.ro/proiect/redirectioneaza/): Redirecționarea a 3,5% din impozit către un ONG. Site: https://redirectioneaza.ro/
 
 ## Proiecte: Protecție socială și incluziune
@@ -229,6 +228,7 @@ limba română. Datele sunt reutilizabile conform EUPL v1.2.
 - [Marius Comper · Proiecte publice](https://civtech.gov2.ro/resursa/marius-comper/): Biblioteca proiectelor lui Marius Comper, cu filtre pe subiect, format și limbă. Site: https://mariuscomper.uk/proiecte/
 - [Monitorizarea Planului Național privind Deceniul Digital](https://civtech.gov2.ro/resursa/monitorizare-plan-digital-national/): și evaluarea progresului inițiativelor de incluziune digitală din România. Site: https://www.crpe.ro/ro/295766-2/
 - [Proiecte geo-spatial.org](https://civtech.gov2.ro/resursa/proiecte-geo-spatial/): GIS. Site: https://geo-spatial.org/initiative
+- [Ro-VIBE](https://civtech.gov2.ro/resursa/ro-vibe/): Hartă a locurilor cu valoare istorică, documentate de liceeni. Site: https://ro-vibe.ro/
 - [Site-uri utile pentru cetățeni](https://civtech.gov2.ro/resursa/site-uri-utile-funky/): Lista Funky Citizens. Site: http://www.funkycitizens.org/site-uri-utile-pentru-cetateni/
 - [Situri civice (Etherpad)](https://civtech.gov2.ro/resursa/etherpad-situri-civice/): Listă colaborativă de site-uri civice. Site: https://tableta.ceata.org/p/situricivice
 - [Uzina din nori](https://civtech.gov2.ro/resursa/uzina-din-nori/): Instrumente AI pentru informare corectă, monitorizare media și fact-checking. Site: https://uzinadinnori.ro/

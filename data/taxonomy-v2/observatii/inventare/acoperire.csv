@@ -64,7 +64,7 @@ muzeul-coruptiei,proiect,,inactiv,0,0,,0,0,0,,,,,,
 nu-astepta-supereroi,proiect,,inactiv,0,0,,0,0,0,,,,,,
 observatori-votcorect,proiect,,fara-date,0,0,,0,0,0,,,,,,
 onesti-city,proiect,baza,cu-surse-structurate,3,40,0,0,0,40,0,0,3,Extragerea a atins o limită de eșantionare.,,
-ong-camera-deputatilor,proiect,,neinvestigat-in-lot,0,0,,0,0,0,,,,,,"Căutați documentație, o schemă sau un export. Lipsa extragerii nu înseamnă lipsa datelor."
+ong-camera-deputatilor,proiect,,neinvestigat-in-lot,0,0,,0,0,0,,,,,,
 onorata-instanta,proiect,D,cu-surse-structurate,5,73,1,0,0,0,0,1,5,"Tabelele sunt cele din depozit, cu date din 2013–2015; ultimul commit este din 2023. Pagina live arată indicele de performanță din 2015. Tabelul persoanelor (`oameni.tsv`, numele magistraților pe instanțe) nu a fost cerut; scriptul de construcție îi numește trei coloane (`Instanta`, `Prenume`, `Nume`). Niciun nume de persoană nu a fost citit sau copiat. Fiecare tabel a fost citit ca eșantion de 5.000 de octeți (antet și primele rânduri); tabelul de contact, doar antetul. Tabelele 2013 (aceeași formă) nu sunt surse. Antetele de rând 1 lipsesc la două coloane ale tabelului instanțelor (operativitate și siguranță); eticheta din rândul 2 le numește. Unele fișiere sunt citite ca eșantion.",,"Decideți D193, D194, D195 și candidatul pentru `populatie`."
 open-budget,proiect,E,blocat,0,0,,0,0,0,,,,"Gazda nu răspunde unui client automat și nici unui browser fără cap: nu există nicio pagină, nicio sursă și niciun text colectat.","Expirarea citirii la patru cereri (2026-10-24), la o cerere directă nouă și la o randare în browser (2026-10-27). DNS rezolvă (Cloudflare); niciun răspuns HTTP.","Proprietarul poate salva pagina din browserul lui și o poate importa cu `--import-saved`, sau poate verifica dacă site-ul mai există."
 oradea-city-report,proiect,,inactiv,0,0,,0,0,0,,,,,,
@@ -204,3 +204,4 @@ igov-analiza-presei,proiect,,neinvestigat-in-lot,0,0,,0,0,0,,,,,,"Căutați docu
 pagubiti,proiect,,neinvestigat-in-lot,0,0,,0,0,0,,,,,,"Căutați documentație, o schemă sau un export. Lipsa extragerii nu înseamnă lipsa datelor."
 solomonar,proiect,baza,cu-surse-structurate,2,122,0,0,0,122,0,0,2,Extragerea a atins o limită de eșantionare.,,
 coada-registrul-comertului,publicatie,,neinvestigat-in-lot,0,0,,0,0,0,,,,,,"Căutați documentație, o schemă sau un export. Lipsa extragerii nu înseamnă lipsa datelor."
+ro-vibe,resursa,,neinvestigat-in-lot,0,0,,0,0,0,,,,,,"Căutați documentație, o schemă sau un export. Lipsa extragerii nu înseamnă lipsa datelor."

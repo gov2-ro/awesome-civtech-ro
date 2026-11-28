@@ -11450,6 +11450,66 @@
       ]
     },
     {
+      "slug": "ro-vibe",
+      "url": "https://ro-vibe.ro/",
+      "state": "documentatie-gasita",
+      "inventory_completeness": "neanalizat",
+      "pages": [
+        {
+          "url": "https://ro-vibe.ro/",
+          "final_url": "https://ro-vibe.ro/",
+          "http_status": 200,
+          "fetched_at": "2026-11-28T17:46:17.713655+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "pagina",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Ro-VIBE | Explorarea Virtuală Interactivă a României",
+          "sections": [],
+          "sha256": "c48e618399d44a756b1855110ed5c725236223bd58b6046768e3f6f13f5390db",
+          "snapshot": "pagini/1e54d26d8a528a21e8c98208.json",
+          "text_chars": 961
+        },
+        {
+          "url": "https://ro-vibe.ro/llms.txt",
+          "final_url": "https://ro-vibe.ro/llms.txt",
+          "http_status": 404,
+          "fetched_at": "2026-11-28T17:46:18.153440+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "llms",
+          "scope": "proiect"
+        },
+        {
+          "url": "https://ro-vibe.ro/about",
+          "final_url": "https://ro-vibe.ro/about",
+          "http_status": 200,
+          "fetched_at": "2026-11-28T17:46:18.251630+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "despre",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Ro-VIBE | Explorarea Virtuală Interactivă a României",
+          "sections": [],
+          "sha256": "7cbbc305e19279195850d432deb62b0830f02939d9e0e6d5d2d63296d4dfa989",
+          "snapshot": "pagini/b89db25b167ad8780072a84c.json",
+          "text_chars": 2103
+        },
+        {
+          "url": "https://ro-vibe.ro/metodologie/",
+          "final_url": "https://ro-vibe.ro/metodologie/",
+          "http_status": 404,
+          "fetched_at": "2026-11-28T17:46:18.434121+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "metodologie",
+          "scope": "proiect"
+        }
+      ]
+    },
+    {
       "slug": "romania-fara-gropi",
       "url": "http://romaniafaragropi.ro/",
       "state": "documentatie-gasita",
