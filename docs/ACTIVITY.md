@@ -1,5 +1,15 @@
 # Activity
 
+## 2026-11-28 — Hid „Oradea City Report”; fixed the red `validate` run
+
+**Done**
+- `oradea-city-report` set to `ascuns`. The preview build does not contain its slug or its author „Primăria Oradea”.
+- `test_data_cards.run` removes `GITHUB_ACTIONS` from the environment of the script.
+- Checks, with `GITHUB_ACTIONS=true`: unit tests 1,417 run, 9 skipped, all OK; `validate.py --publication` 0 errors.
+
+**Hard**
+- `validate` failed on one test in GitHub Actions only. The tests passed locally, so the failure stayed unseen after 2026-11-23.
+
 ## 2026-11-28 — Added „Ro-VIBE”; hid the Chamber of Deputies NGO register
 
 **Done**

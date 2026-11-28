@@ -1,7 +1,7 @@
 # CivTech România
 
 > Colecție curatoriată de proiecte civic tech, organizații și resurse din România: instrumente civice, date deschise
-> și proiecte de bună guvernare. 145 proiecte, 16 organizații, 13 resurse, 27 analize și investigații.
+> și proiecte de bună guvernare. 144 proiecte, 16 organizații, 13 resurse, 27 analize și investigații.
 
 Fiecare intrare are o pagină proprie la https://civtech.gov2.ro/<tip>/<slug>/ (tip: proiect, organizatie, resursa, publicatie). Starea
 (activ, offline, arhivat) vine dintr-o verificare automată a site-ului; ultima verificare: 2026-11-28. Textele sunt în
@@ -156,7 +156,6 @@ limba română. Datele sunt reutilizabile conform EUPL v1.2.
 - [Geamănul european al județului tău](https://civtech.gov2.ro/proiect/geamanul-european/): Regiunea UE care seamănă cel mai mult cu județul tău, pe date Eurostat. Site: https://geamanuleuropean.ro/
 - [Județul tău în 8 recensăminte](https://civtech.gov2.ro/proiect/judetul-tau-in-8-recensaminte/): Populația fiecărui județ la cele opt recensăminte din 1948 până în 2021. Site: https://romaniainteractiva.ro/recensaminte/
 - [Onești City](https://civtech.gov2.ro/proiect/onesti-city/): Știri locale, anunțuri ale primăriei și sesizări. Site: https://www.onesti.city/
-- [Oradea City Report](https://civtech.gov2.ro/proiect/oradea-city-report/) (arhivat): Sesizări către Primăria Oradea. Site: http://www.oradea.ro/subpagina/oradea-city-report
 - [România fără gropi](https://civtech.gov2.ro/proiect/romania-fara-gropi/): Raportarea gropilor din drumuri. Site: http://romaniafaragropi.ro/
 - [România, loc cu loc](https://civtech.gov2.ro/proiect/biografia-localitatii/): Biografia statistică a fiecărei localități, din seriile INS TEMPO. Site: https://mariuscomper.uk/biografia-localitatii/
 - [România în viața ta](https://civtech.gov2.ro/proiect/romania-in-viata-ta/): Cum s-a schimbat România de la data nașterii tale, în grafice cu date oficiale. Site: https://inviatamea.ro/
