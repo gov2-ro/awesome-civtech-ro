@@ -1,5 +1,21 @@
 # Activity
 
+## 2026-11-28 — Added „Ro-VIBE”; hid the Chamber of Deputies NGO register
+
+**Done**
+- `ro-vibe` added through `/add-new-url`, then accepted by the owner and published.
+- `ong-camera-deputatilor` set to `ascuns`.
+- Brave search: 9 rows for `ro-vibe`. I judge all of them related from their titles and snippets.
+- Serper returned `HTTP 400 Not enough credits`.
+- Checks: `validate.py --publication` 0 errors; unit tests 1,417 run, 9 skipped, all OK (copy with `ro-vibe` at `acceptat`).
+
+**Hard**
+- The `https` address of the register answers HTTP 404. The `http` address timed out. The profiler recorded `blocat` on 2026-10-17, so the site did not show the entry as `offline`.
+
+**Decided**
+- The owner files `ro-vibe` under `resursa`, because it is a collection of student explorations.
+- The owner says that the register is not a civic-tech project: it is a page of the official `cdep.ro` site.
+
 ## 2026-11-25 — Added „Coada de la Registrul Comerțului”
 
 **Done**
