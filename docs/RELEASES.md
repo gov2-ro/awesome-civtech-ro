@@ -1,5 +1,6 @@
 # Releases
 
+- **v0.89.0** (2026-11-29): structure batch I: per-locality routes of Civia, orase-digitale and the romaniainteractiva.ro sub-sites, for the UAT links of `ciulei`. Five recipes, 8 collections, 12 patterns and 18 record references; 25 sites have recipes. Only Orașe vii (319 cities) and Comasare (3,180 UATs) carry SIRUTA beside the key; the Civia and orase-digitale slugs are name-only. 34 GET requests, all HTTP 200; zero forbidden-host requests. 1,417 tests pass, 9 skipped.
 - **v0.88.1** (2026-11-23): the card „Ajutoarele de stat” of `romania-transparenta` (S054, proposed); the activity log no longer quotes a value of a source with persons.
 - **v0.88.0** (2026-11-23): 34 pilot data-set cards accepted and public, with the five `date_din` relations of `romania-transparenta` and the provider `consiliul-concurentei`; 19 cards stay `propus`. „Același autor” on an entry page includes the other entries of its organisation, those of the same tab first.
 - **v0.87.0** (2026-11-23): pilot of the data-set card: 53 proposed cards for 15 procurement and company entries (provider and access on all; record 91%, identifiers with a role 49%, period 42%); five proposed providers for `romania-transparenta`. Display fixes: key variables by field name, no empty record, numbered evidence hosts.
