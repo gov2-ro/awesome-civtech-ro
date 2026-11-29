@@ -1,0 +1,402 @@
+{
+  "schema_version": 1,
+  "id": "civia-batch-i",
+  "project_slug": "civia",
+  "input_url": "https://civia.ro/",
+  "evidence": [
+    {
+      "id": "sitemap-slugs",
+      "source": "https://civia.ro/sitemap.xml",
+      "observed_at": "2026-11-29T00:53:27.279571+00:00",
+      "artifact": "../../../../docs/reports/site-structure-batch-i/evidence/civia-sitemap-slugs.json",
+      "sha256": "018dc7972132dea19eabb52bfa3df884a0550e176f426c00a4450f9d990361f1",
+      "locator": {
+        "type": "json_pointer",
+        "pointer": "/payload"
+      }
+    },
+    {
+      "id": "city-cluj-napoca",
+      "source": "https://civia.ro/sesizare/cluj-napoca",
+      "observed_at": "2026-11-29T00:53:22.722671+00:00",
+      "artifact": "../../../../docs/reports/site-structure-batch-i/evidence/civia-city-page-cluj-napoca.json",
+      "sha256": "b90a69ee548168b3088b700c42dfcb3569bc09cc3800abd8edeacec43d7e4897",
+      "locator": {
+        "type": "json_pointer",
+        "pointer": "/payload"
+      }
+    },
+    {
+      "id": "city-floresti-cj",
+      "source": "https://civia.ro/sesizare/floresti-cj",
+      "observed_at": "2026-11-29T00:54:04.199615+00:00",
+      "artifact": "../../../../docs/reports/site-structure-batch-i/evidence/civia-city-page-floresti-cj.json",
+      "sha256": "433a2555be082c52d0bd8f8744933896dd9d7264561d09a0f45895d87241d765",
+      "locator": {
+        "type": "json_pointer",
+        "pointer": "/payload"
+      }
+    },
+    {
+      "id": "sector-3",
+      "source": "https://civia.ro/sesizare/sector-3",
+      "observed_at": "2026-11-29T00:53:26.278605+00:00",
+      "artifact": "../../../../docs/reports/site-structure-batch-i/evidence/civia-sector-page-sector-3.json",
+      "sha256": "fcf7c747f958d6c140c84df5df42aa3829b5156e6f501be0fb0b7518c1f95258",
+      "locator": {
+        "type": "json_pointer",
+        "pointer": "/payload"
+      }
+    },
+    {
+      "id": "category-page",
+      "source": "https://civia.ro/sesizare/groapa-in-asfalt",
+      "observed_at": "2026-11-29T00:53:25.273575+00:00",
+      "artifact": "../../../../docs/reports/site-structure-batch-i/evidence/civia-category-page-groapa-in-asfalt.json",
+      "sha256": "c37fd1d48ca6b3ba355f502f273760954ba3bea71b8208b8e58504e5db9c8343",
+      "locator": {
+        "type": "json_pointer",
+        "pointer": "/payload"
+      }
+    },
+    {
+      "id": "category-in-city",
+      "source": "https://civia.ro/sesizare/groapa-in-asfalt/cluj-napoca",
+      "observed_at": "2026-11-29T00:54:05.204668+00:00",
+      "artifact": "../../../../docs/reports/site-structure-batch-i/evidence/civia-category-city-page.json",
+      "sha256": "1f77c9e4958f5cc321737683d740211d5b9a8185bc7accb3a6626c78b3f4b430",
+      "locator": {
+        "type": "json_pointer",
+        "pointer": "/payload"
+      }
+    },
+    {
+      "id": "open-data-uat",
+      "source": "https://civia.ro/date-deschise/primarii.csv",
+      "observed_at": "2026-11-29T00:54:25.296652+00:00",
+      "artifact": "../../../../docs/reports/site-structure-batch-i/evidence/civia-open-data-primarii.json",
+      "sha256": "0d469ac6ef704bd1552dbf4b11b3581c46bb91b553f8769884a76599039d4038",
+      "locator": {
+        "type": "json_pointer",
+        "pointer": "/payload"
+      }
+    },
+    {
+      "id": "llms-declaration",
+      "source": "https://civia.ro/llms.txt",
+      "observed_at": "2026-11-16T15:02:54.579842+00:00",
+      "artifact": "../../../../docs/reports/site-structure-batch-i/evidence/civia-llms-declaration.json",
+      "sha256": "b6efb89dc7a349fc80d33773df650d335f29072ed8fac513b2e4c2ec0128bd7b",
+      "locator": {
+        "type": "json_pointer",
+        "pointer": "/payload"
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "territories",
+      "label": "Pagini de sesizări pe oraș sau sector",
+      "entity_type": "territory",
+      "record_grain": "territory",
+      "identity_components": [],
+      "coverage": "Bounded retained declarations and samples; not a complete inventory.",
+      "evidence": [
+        "sitemap-slugs",
+        "city-cluj-napoca",
+        "city-floresti-cj",
+        "sector-3",
+        "llms-declaration"
+      ]
+    },
+    {
+      "id": "categories",
+      "label": "Pagini pe tip de problemă sau autoritate",
+      "entity_type": "unknown",
+      "record_grain": "document",
+      "identity_components": [],
+      "coverage": "Bounded retained declarations and samples; not a complete inventory.",
+      "evidence": [
+        "sitemap-slugs",
+        "category-page",
+        "llms-declaration"
+      ]
+    },
+    {
+      "id": "category-in-territory",
+      "label": "Tip de problemă într-un oraș sau sector",
+      "entity_type": "unknown",
+      "record_grain": "document",
+      "identity_components": [],
+      "coverage": "Bounded retained declarations and samples; not a complete inventory.",
+      "evidence": [
+        "category-in-city",
+        "sitemap-slugs"
+      ]
+    },
+    {
+      "id": "uat-open-data",
+      "label": "Date deschise: primării, toate UAT-urile",
+      "entity_type": "territory",
+      "record_grain": "territory",
+      "identity_components": [
+        "ro:siruta"
+      ],
+      "coverage": "Bounded retained declarations and samples; not a complete inventory.",
+      "evidence": [
+        "open-data-uat"
+      ]
+    }
+  ],
+  "namespaces": [
+    {
+      "id": "civia:territory-slug",
+      "issuer": "civia.ro",
+      "scope": "Slug of a city or Bucharest sector page. A two-letter county suffix (for example -cj) separates seven homonyms. It has no SIRUTA or county code beside it in the sitemap or on the page.",
+      "normalization": "identity",
+      "shared": false,
+      "evidence": [
+        "sitemap-slugs",
+        "city-floresti-cj",
+        "city-cluj-napoca"
+      ]
+    },
+    {
+      "id": "civia:category-slug",
+      "issuer": "civia.ro",
+      "scope": "Slug of a problem category or an authority landing page at the same path position as a city slug. Disjoint from the territory slugs in the sitemap sample.",
+      "normalization": "identity",
+      "shared": false,
+      "evidence": [
+        "sitemap-slugs",
+        "category-page"
+      ]
+    },
+    {
+      "id": "ro:siruta",
+      "issuer": "INS",
+      "scope": "Administrative territory code named by the field siruta of the open-data file primarii.csv.",
+      "normalization": "identity",
+      "shared": true,
+      "evidence": [
+        "open-data-uat"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "territory-page",
+      "collection": "territories",
+      "url_template": "https://civia.ro/sesizare/{territory_slug}",
+      "kind": "detail",
+      "variables": [
+        {
+          "name": "territory_slug",
+          "namespace": "civia:territory-slug",
+          "location": "path"
+        }
+      ],
+      "basis": "exact",
+      "examples": [],
+      "evidence": [
+        "city-cluj-napoca",
+        "city-floresti-cj",
+        "sector-3",
+        "sitemap-slugs"
+      ]
+    },
+    {
+      "id": "category-page",
+      "collection": "categories",
+      "url_template": "https://civia.ro/sesizare/{category_slug}",
+      "kind": "detail",
+      "variables": [
+        {
+          "name": "category_slug",
+          "namespace": "civia:category-slug",
+          "location": "path"
+        }
+      ],
+      "basis": "exact",
+      "examples": [],
+      "evidence": [
+        "category-page",
+        "sitemap-slugs"
+      ]
+    },
+    {
+      "id": "category-in-territory-page",
+      "collection": "category-in-territory",
+      "url_template": "https://civia.ro/sesizare/{category_slug}/{territory_slug}",
+      "kind": "detail",
+      "variables": [
+        {
+          "name": "category_slug",
+          "namespace": "civia:category-slug",
+          "location": "path"
+        },
+        {
+          "name": "territory_slug",
+          "namespace": "civia:territory-slug",
+          "location": "path"
+        }
+      ],
+      "basis": "exact",
+      "examples": [],
+      "evidence": [
+        "category-in-city",
+        "sitemap-slugs"
+      ]
+    },
+    {
+      "id": "open-data-primarii-csv",
+      "collection": "uat-open-data",
+      "url_template": "https://civia.ro/date-deschise/primarii.csv",
+      "kind": "document",
+      "variables": [],
+      "basis": "exact",
+      "examples": [],
+      "evidence": [
+        "open-data-uat"
+      ]
+    }
+  ],
+  "operations": [],
+  "identifier_rules": [
+    {
+      "id": "territory-slug",
+      "collection": "territories",
+      "namespace": "civia:territory-slug",
+      "location": "/rows/*/slug",
+      "subject_role": "self",
+      "mapping_basis": "sampled",
+      "evidence": [
+        "sitemap-slugs"
+      ],
+      "note": "Slug only. The county shows on the page as text (Județul Cluj), not as a code. No SIRUTA."
+    },
+    {
+      "id": "category-slug",
+      "collection": "categories",
+      "namespace": "civia:category-slug",
+      "location": "/rows/*/slug",
+      "subject_role": "self",
+      "mapping_basis": "sampled",
+      "evidence": [
+        "sitemap-slugs"
+      ],
+      "note": ""
+    },
+    {
+      "id": "open-data-siruta",
+      "collection": "uat-open-data",
+      "namespace": "ro:siruta",
+      "location": "/rows/*/siruta",
+      "subject_role": "self",
+      "mapping_basis": "sampled",
+      "evidence": [
+        "open-data-uat"
+      ],
+      "note": "The file has no Civia slug column. It does not join to the route slugs."
+    }
+  ],
+  "samples": [
+    {
+      "id": "territory-cluj-napoca",
+      "collection": "territories",
+      "label": "Cluj-Napoca — pagină de sesizări",
+      "local_namespace": "civia:territory-slug",
+      "identifiers": [
+        {
+          "rule": "territory-slug",
+          "source": "sitemap-slugs",
+          "extractor": {
+            "type": "json_pointer",
+            "pointer": "/rows/0/slug"
+          }
+        }
+      ]
+    },
+    {
+      "id": "territory-floresti-cj",
+      "collection": "territories",
+      "label": "Florești (Cluj) — pagină de sesizări",
+      "local_namespace": "civia:territory-slug",
+      "identifiers": [
+        {
+          "rule": "territory-slug",
+          "source": "sitemap-slugs",
+          "extractor": {
+            "type": "json_pointer",
+            "pointer": "/rows/1/slug"
+          }
+        }
+      ]
+    },
+    {
+      "id": "territory-sector-3",
+      "collection": "territories",
+      "label": "Sector 3 — pagină de sesizări",
+      "local_namespace": "civia:territory-slug",
+      "identifiers": [
+        {
+          "rule": "territory-slug",
+          "source": "sitemap-slugs",
+          "extractor": {
+            "type": "json_pointer",
+            "pointer": "/rows/3/slug"
+          }
+        }
+      ]
+    },
+    {
+      "id": "open-data-uat-0",
+      "collection": "uat-open-data",
+      "label": "Alba Iulia — rând din primarii.csv",
+      "local_namespace": "ro:siruta",
+      "identifiers": [
+        {
+          "rule": "open-data-siruta",
+          "source": "open-data-uat",
+          "extractor": {
+            "type": "json_pointer",
+            "pointer": "/rows/0/siruta"
+          }
+        }
+      ]
+    },
+    {
+      "id": "open-data-uat-1",
+      "collection": "uat-open-data",
+      "label": "Aiud — rând din primarii.csv",
+      "local_namespace": "ro:siruta",
+      "identifiers": [
+        {
+          "rule": "open-data-siruta",
+          "source": "open-data-uat",
+          "extractor": {
+            "type": "json_pointer",
+            "pointer": "/rows/1/siruta"
+          }
+        }
+      ]
+    },
+    {
+      "id": "open-data-uat-2",
+      "collection": "uat-open-data",
+      "label": "Blaj — rând din primarii.csv",
+      "local_namespace": "ro:siruta",
+      "identifiers": [
+        {
+          "rule": "open-data-siruta",
+          "source": "open-data-uat",
+          "extractor": {
+            "type": "json_pointer",
+            "pointer": "/rows/2/siruta"
+          }
+        }
+      ]
+    }
+  ],
+  "relationships": []
+}

@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "id": "orase-vii-batch-i",
+  "project_slug": "orase-vii",
+  "input_url": "https://romaniainteractiva.ro/orasevii/",
+  "evidence": [
+    {
+      "id": "rows",
+      "source": "https://romaniainteractiva.ro/orasevii/",
+      "observed_at": "2026-11-29T00:55:32.436858+00:00",
+      "artifact": "../../../../docs/reports/site-structure-batch-i/evidence/orase-vii-rows.json",
+      "sha256": "a8cb5e70486aac6f48de7eb4ade2e8959a9a92f3a4df240f40e95fb751c580aa",
+      "locator": {
+        "type": "json_pointer",
+        "pointer": "/payload"
+      }
+    },
+    {
+      "id": "route-code",
+      "source": "https://romaniainteractiva.ro/orasevii/",
+      "observed_at": "2026-11-29T00:55:32.436858+00:00",
+      "artifact": "../../../../docs/reports/site-structure-batch-i/evidence/orase-vii-route-code.json",
+      "sha256": "5d373e021b1a970d518135a628ad029ba05e25e46197ccba6b0ca130521f7469",
+      "locator": {
+        "type": "json_pointer",
+        "pointer": "/payload"
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "cities",
+      "label": "Orașe — semne vitale",
+      "entity_type": "territory",
+      "record_grain": "territory",
+      "identity_components": [
+        "ro:siruta"
+      ],
+      "coverage": "Bounded retained declarations and samples; not a complete inventory.",
+      "evidence": [
+        "rows",
+        "route-code"
+      ]
+    }
+  ],
+  "namespaces": [
+    {
+      "id": "ro:siruta",
+      "issuer": "INS",
+      "scope": "Code in position 0 of each row of the embedded array R; the page comment names it siruta.",
+      "normalization": "identity",
+      "shared": true,
+      "evidence": [
+        "rows"
+      ]
+    },
+    {
+      "id": "orase-vii:city-slug",
+      "issuer": "romaniainteractiva.ro/orasevii",
+      "scope": "Slug computed in the page script from the display name. Two counties share the name Ștefănești, so the slug collides once in 319 rows; the page opens the first match.",
+      "normalization": "identity",
+      "shared": false,
+      "evidence": [
+        "rows",
+        "route-code"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "home",
+      "collection": "cities",
+      "url_template": "https://romaniainteractiva.ro/orasevii/",
+      "kind": "listing",
+      "variables": [],
+      "basis": "exact",
+      "examples": [],
+      "evidence": [
+        "rows"
+      ]
+    },
+    {
+      "id": "city-fragment",
+      "collection": "cities",
+      "url_template": "https://romaniainteractiva.ro/orasevii/#{city_slug}",
+      "kind": "detail",
+      "variables": [
+        {
+          "name": "city_slug",
+          "namespace": "orase-vii:city-slug",
+          "location": "fragment"
+        }
+      ],
+      "basis": "declared",
+      "examples": [],
+      "evidence": [
+        "route-code",
+        "rows"
+      ]
+    }
+  ],
+  "operations": [],
+  "identifier_rules": [
+    {
+      "id": "siruta",
+      "collection": "cities",
+      "namespace": "ro:siruta",
+      "location": "/rows/*/siruta",
+      "subject_role": "self",
+      "mapping_basis": "sampled",
+      "evidence": [
+        "rows"
+      ],
+      "note": ""
+    },
+    {
+      "id": "city-slug",
+      "collection": "cities",
+      "namespace": "orase-vii:city-slug",
+      "location": "/rows/*/slug",
+      "subject_role": "self",
+      "mapping_basis": "sampled",
+      "evidence": [
+        "rows",
+        "route-code"
+      ],
+      "note": ""
+    }
+  ],
+  "samples": [
+    {
+      "id": "city-cluj-napoca",
+      "collection": "cities",
+      "label": "Cluj-Napoca — semne vitale",
+      "local_namespace": "orase-vii:city-slug",
+      "identifiers": [
+        {
+          "rule": "city-slug",
+          "source": "rows",
+          "extractor": {
+            "type": "json_pointer",
+            "pointer": "/rows/0/slug"
+          }
+        },
+        {
+          "rule": "siruta",
+          "source": "rows",
+          "extractor": {
+            "type": "json_pointer",
+            "pointer": "/rows/0/siruta"
+          }
+        }
+      ]
+    },
+    {
+      "id": "city-bucuresti",
+      "collection": "cities",
+      "label": "București — semne vitale",
+      "local_namespace": "orase-vii:city-slug",
+      "identifiers": [
+        {
+          "rule": "city-slug",
+          "source": "rows",
+          "extractor": {
+            "type": "json_pointer",
+            "pointer": "/rows/1/slug"
+          }
+        },
+        {
+          "rule": "siruta",
+          "source": "rows",
+          "extractor": {
+            "type": "json_pointer",
+            "pointer": "/rows/1/siruta"
+          }
+        }
+      ]
+    },
+    {
+      "id": "city-sulina",
+      "collection": "cities",
+      "label": "Sulina — semne vitale",
+      "local_namespace": "orase-vii:city-slug",
+      "identifiers": [
+        {
+          "rule": "city-slug",
+          "source": "rows",
+          "extractor": {
+            "type": "json_pointer",
+            "pointer": "/rows/2/slug"
+          }
+        },
+        {
+          "rule": "siruta",
+          "source": "rows",
+          "extractor": {
+            "type": "json_pointer",
+            "pointer": "/rows/2/siruta"
+          }
+        }
+      ]
+    }
+  ],
+  "relationships": []
+}

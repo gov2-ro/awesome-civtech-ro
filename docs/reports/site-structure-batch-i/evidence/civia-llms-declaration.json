@@ -1,0 +1,20 @@
+{
+  "provenance": {
+    "source": "https://civia.ro/llms.txt",
+    "observed_at": "2026-11-16T15:02:54.579842+00:00",
+    "source_body_sha256": "9ce5eba9911c560281c7c5dbc0ad5a3fb7dcca412fe6b3e7d5e09a64e446dece",
+    "retained_text_sha256": "9ce5eba9911c560281c7c5dbc0ad5a3fb7dcca412fe6b3e7d5e09a64e446dece",
+    "source_snapshot": "data/taxonomy-v2/observatii/documentare/pagini/a9dd2ea217ebcd099004b5ad.json",
+    "http_status": 200,
+    "extraction": "Declaration lines for the city pages, the sector pages, the authority page and the two public APIs, from the retained documentation snapshot of 2026-11-16. Not a live observation."
+  },
+  "payload": {
+    "lines": [
+      "- [Sesizări pe oraș](https://civia.ro/sesizare/cluj-napoca): Pagini dedicate pentru 342 de orașe din România, cu primăria și Poliția Locală, adresele lor, cum au răspuns la sesizările trimise prin Civia și sesizările reale din oraș.",
+      "- [Sesizări pe sectoarele Bucureștiului](https://civia.ro/sesizare/sector-3): câte o pagină pentru fiecare sector, cu primăria de sector, Poliția Locală și sesizările trimise acolo.",
+      "- [Sesizare la Garda de Mediu](https://civia.ro/sesizare/garda-de-mediu): adresele celor 42 de comisariate și cum au răspuns.",
+      "- API public, live, CC BY 4.0 cu atribuire: https://civia.ro/api/public/sesizari",
+      "- Compatibil Open311 (GeoReport v2), standardul internațional pentru date urbane deschise: https://civia.ro/api/v2/open311/requests.json (documentația: https://civia.ro/open311)"
+    ]
+  }
+}

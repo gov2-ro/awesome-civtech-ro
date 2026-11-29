@@ -1,0 +1,54 @@
+{
+  "provenance": {
+    "source": "https://romaniainteractiva.ro/orasevii/",
+    "observed_at": "2026-11-29T00:55:32.436858+00:00",
+    "source_body_sha256": "761748d9c6799e103f99b048139bb0ffb143c9d2a8830879c35f3b1b911564fb",
+    "retained_text_sha256": "761748d9c6799e103f99b048139bb0ffb143c9d2a8830879c35f3b1b911564fb",
+    "source_snapshot": null,
+    "http_status": 200,
+    "extraction": "Row count, SIRUTA and county counts, slug collisions and three rows of the embedded array R (position 0 siruta, 1 name, 3 county; slug derived with the page code). Metrics excluded."
+  },
+  "payload": {
+    "header_comment": "// 0 siruta,1 nume,2 tip,3 judet,4 pop26,5 dpop%,6 nasteri‰,7 locuinte‰,8 migratie‰,9 copii%,10-13 percentile,14 scor relativ,16 spor natural‰,17 nasteri 21->25 %,18 nasteri 2021,19 nasteri 2025,20 po",
+    "counts": {
+      "rows": 319,
+      "rows_with_siruta": 319,
+      "distinct_siruta": 319,
+      "rows_with_county": 319,
+      "distinct_slugs": 318,
+      "slugs_in_more_than_one_county": 1
+    },
+    "rows": [
+      {
+        "siruta": "54975",
+        "name": "Cluj-Napoca",
+        "county": "Cluj",
+        "slug": "cluj-napoca"
+      },
+      {
+        "siruta": "179132",
+        "name": "București",
+        "county": "București",
+        "slug": "bucuresti"
+      },
+      {
+        "siruta": "159767",
+        "name": "Sulina",
+        "county": "Tulcea",
+        "slug": "sulina"
+      }
+    ],
+    "colliding_slug_rows": [
+      {
+        "siruta": "13392",
+        "county": "Argeș",
+        "slug": "stefanesti"
+      },
+      {
+        "siruta": "39168",
+        "county": "Botoșani",
+        "slug": "stefanesti"
+      }
+    ]
+  }
+}

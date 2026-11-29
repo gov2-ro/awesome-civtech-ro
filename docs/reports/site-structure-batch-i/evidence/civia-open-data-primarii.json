@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "source": "https://civia.ro/date-deschise/primarii.csv",
+    "observed_at": "2026-11-29T00:54:25.296652+00:00",
+    "source_body_sha256": "b4c38fb959e4b2b5b8d258359a150f86203e0a3fe2c28e06aa177bebd22bb219",
+    "retained_text_sha256": "b4c38fb959e4b2b5b8d258359a150f86203e0a3fe2c28e06aa177bebd22bb219",
+    "source_snapshot": null,
+    "http_status": 200,
+    "extraction": "Header, coverage counts and three rows, limited to siruta, judet_cod, judet, uat and fel. Contact columns excluded."
+  },
+  "payload": {
+    "fields": [
+      "siruta",
+      "judet_cod",
+      "judet",
+      "uat",
+      "fel",
+      "localitati",
+      "email",
+      "sursa_email",
+      "pagina_email",
+      "telefon",
+      "site",
+      "verificat_la"
+    ],
+    "counts": {
+      "rows": 3187,
+      "rows_with_siruta": 3187,
+      "distinct_siruta": 3187,
+      "rows_with_county": 3187,
+      "uat_names_in_more_than_one_county": 257,
+      "distinct_uat_names": 2802
+    },
+    "rows": [
+      {
+        "siruta": "1017",
+        "judet_cod": "AB",
+        "judet": "Alba",
+        "uat": "Alba Iulia",
+        "fel": "municipiu reședință de județ"
+      },
+      {
+        "siruta": "1213",
+        "judet_cod": "AB",
+        "judet": "Alba",
+        "uat": "Aiud",
+        "fel": "municipiu"
+      },
+      {
+        "siruta": "1348",
+        "judet_cod": "AB",
+        "judet": "Alba",
+        "uat": "Blaj",
+        "fel": "municipiu"
+      }
+    ],
+    "note": "The file has no Civia route slug. A SIRUTA row and a /sesizare slug are not joined by the site."
+  }
+}

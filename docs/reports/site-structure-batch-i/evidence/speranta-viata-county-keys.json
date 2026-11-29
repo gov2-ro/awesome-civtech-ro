@@ -1,0 +1,35 @@
+{
+  "provenance": {
+    "source": "https://romaniainteractiva.ro/speranta-viata/",
+    "observed_at": "2026-11-29T00:55:48.038413+00:00",
+    "source_body_sha256": "9d60a30fe98c28b803ecab27146e9f405a6e6c6d8ee73c1d5c7860f21423fa30",
+    "retained_text_sha256": "9d60a30fe98c28b803ecab27146e9f405a6e6c6d8ee73c1d5c7860f21423fa30",
+    "source_snapshot": null,
+    "http_status": 200,
+    "extraction": "Count and sample of the county keys of the embedded P.shapes object; the national series key is România. No series values kept."
+  },
+  "payload": {
+    "counts": {
+      "rows": 42,
+      "rows_with_siruta": 0,
+      "rows_with_county_code": 0,
+      "keys_with_non_ascii": 22
+    },
+    "rows": [
+      {
+        "name": "Alba",
+        "fragment": "#Alba"
+      },
+      {
+        "name": "Maramureș",
+        "fragment": "#Maramure%C8%99"
+      },
+      {
+        "name": "București",
+        "fragment": "#Bucure%C8%99ti"
+      }
+    ],
+    "national_key": "România",
+    "all_in_shapes": true
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "source": "https://romaniainteractiva.ro/orasevii/",
+    "observed_at": "2026-11-29T00:55:32.436858+00:00",
+    "source_body_sha256": "761748d9c6799e103f99b048139bb0ffb143c9d2a8830879c35f3b1b911564fb",
+    "retained_text_sha256": "761748d9c6799e103f99b048139bb0ffb143c9d2a8830879c35f3b1b911564fb",
+    "source_snapshot": null,
+    "http_status": 200,
+    "extraction": "Exact excerpts: slug derivation, fragment read and fragment write. No script execution."
+  },
+  "payload": {
+    "excerpts": [
+      {
+        "start": 101232,
+        "end": 101344,
+        "text": "r.slug=r[1].normalize(\"NFD\").replace(/[̀-ͯ]/g,\"\").toLowerCase().replace(/[^a-z0-9]+/g,\"-\").replace(/^-|-$/g,\"\");"
+      },
+      {
+        "start": 108541,
+        "end": 108606,
+        "text": "if(push){try{history.replaceState(null,\"\",\"#\"+r.slug)}catch(e){}}"
+      },
+      {
+        "start": 118015,
+        "end": 118082,
+        "text": "const fromHash=()=>R.findIndex(r=>r.slug===location.hash.slice(1));"
+      }
+    ]
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "id": "orase-digitale-batch-i",
+  "project_slug": "orase-digitale",
+  "input_url": "https://orase-digitale.ro/",
+  "evidence": [
+    {
+      "id": "city-data",
+      "source": "https://orase-digitale.ro/",
+      "observed_at": "2026-11-29T00:54:36.251649+00:00",
+      "artifact": "../../../../docs/reports/site-structure-batch-i/evidence/orase-digitale-city-data.json",
+      "sha256": "a58bb94669b237d626275d47605b72692811e4a4f2bc4e41786feb4e6790c08f",
+      "locator": {
+        "type": "json_pointer",
+        "pointer": "/payload"
+      }
+    },
+    {
+      "id": "route-code",
+      "source": "https://orase-digitale.ro/",
+      "observed_at": "2026-11-29T00:54:36.251649+00:00",
+      "artifact": "../../../../docs/reports/site-structure-batch-i/evidence/orase-digitale-route-code.json",
+      "sha256": "23ad5f9f2a58f56c7c47f0b96f0402bbc02645aa23e6b8400bd64d42b47bec08",
+      "locator": {
+        "type": "json_pointer",
+        "pointer": "/payload"
+      }
+    },
+    {
+      "id": "llms-declaration",
+      "source": "https://nicolaeurs.ro/llms.txt",
+      "observed_at": "2026-11-06T14:39:25.680002+00:00",
+      "artifact": "../../../../docs/reports/site-structure-batch-i/evidence/nicolaeurs-llms-declaration.json",
+      "sha256": "69689d2177b37189d94a55844a73580a4d003394017d0b540a8bb77154c239e3",
+      "locator": {
+        "type": "json_pointer",
+        "pointer": "/payload"
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "cities",
+      "label": "Profiluri de orașe",
+      "entity_type": "territory",
+      "record_grain": "territory",
+      "identity_components": [],
+      "coverage": "Bounded retained declarations and samples; not a complete inventory.",
+      "evidence": [
+        "city-data",
+        "route-code"
+      ]
+    }
+  ],
+  "namespaces": [
+    {
+      "id": "orase-digitale:city-slug",
+      "issuer": "orase-digitale.ro",
+      "scope": "Slug computed in the page script from the display name (gaSlug). It has no county or SIRUTA; the 325 slugs of wave 3 are distinct. A homonym would collide.",
+      "normalization": "identity",
+      "shared": false,
+      "evidence": [
+        "city-data",
+        "route-code"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "city-profile-ro",
+      "collection": "cities",
+      "url_template": "https://orase-digitale.ro/#oras/{city_slug}",
+      "kind": "detail",
+      "variables": [
+        {
+          "name": "city_slug",
+          "namespace": "orase-digitale:city-slug",
+          "location": "fragment"
+        }
+      ],
+      "basis": "declared",
+      "examples": [],
+      "evidence": [
+        "route-code",
+        "city-data"
+      ]
+    },
+    {
+      "id": "city-profile-en",
+      "collection": "cities",
+      "url_template": "https://orase-digitale.ro/?lang=en#city/{city_slug}",
+      "kind": "detail",
+      "variables": [
+        {
+          "name": "city_slug",
+          "namespace": "orase-digitale:city-slug",
+          "location": "fragment"
+        }
+      ],
+      "basis": "declared",
+      "examples": [],
+      "evidence": [
+        "route-code",
+        "llms-declaration"
+      ]
+    },
+    {
+      "id": "city-profile-alias",
+      "collection": "cities",
+      "url_template": "https://orase-digitale.ro/#city/{city_slug}",
+      "kind": "detail",
+      "variables": [
+        {
+          "name": "city_slug",
+          "namespace": "orase-digitale:city-slug",
+          "location": "fragment"
+        }
+      ],
+      "basis": "declared",
+      "examples": [],
+      "evidence": [
+        "llms-declaration",
+        "route-code"
+      ]
+    }
+  ],
+  "operations": [],
+  "identifier_rules": [
+    {
+      "id": "city-slug",
+      "collection": "cities",
+      "namespace": "orase-digitale:city-slug",
+      "location": "/rows/*/slug",
+      "subject_role": "self",
+      "mapping_basis": "sampled",
+      "evidence": [
+        "city-data",
+        "route-code"
+      ],
+      "note": "Derived by the site code from the name. No SIRUTA or county field in the city array."
+    }
+  ],
+  "samples": [
+    {
+      "id": "city-abrud",
+      "collection": "cities",
+      "label": "Abrud — profil",
+      "local_namespace": "orase-digitale:city-slug",
+      "identifiers": [
+        {
+          "rule": "city-slug",
+          "source": "city-data",
+          "extractor": {
+            "type": "json_pointer",
+            "pointer": "/rows/0/slug"
+          }
+        }
+      ]
+    },
+    {
+      "id": "city-cluj-napoca",
+      "collection": "cities",
+      "label": "Cluj-Napoca — profil",
+      "local_namespace": "orase-digitale:city-slug",
+      "identifiers": [
+        {
+          "rule": "city-slug",
+          "source": "city-data",
+          "extractor": {
+            "type": "json_pointer",
+            "pointer": "/rows/1/slug"
+          }
+        }
+      ]
+    },
+    {
+      "id": "city-sector-3",
+      "collection": "cities",
+      "label": "Sector 3 — profil",
+      "local_namespace": "orase-digitale:city-slug",
+      "identifiers": [
+        {
+          "rule": "city-slug",
+          "source": "city-data",
+          "extractor": {
+            "type": "json_pointer",
+            "pointer": "/rows/2/slug"
+          }
+        }
+      ]
+    }
+  ],
+  "relationships": []
+}

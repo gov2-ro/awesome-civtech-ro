@@ -1,0 +1,42 @@
+{
+  "provenance": {
+    "source": "https://romaniainteractiva.ro/comasare/",
+    "observed_at": "2026-11-29T00:55:30.207507+00:00",
+    "source_body_sha256": "a95a0ec690facec54d7608b95a3983cfd75702d476b40847dea963db66551eb8",
+    "retained_text_sha256": "a95a0ec690facec54d7608b95a3983cfd75702d476b40847dea963db66551eb8",
+    "source_snapshot": null,
+    "http_status": 200,
+    "extraction": "Row count, SIRUTA and county counts, and three rows of D.U (position 0 siruta, 1 name, 2 county index into D.J, 3 type). Metrics excluded. The page has no location, hash or history call."
+  },
+  "payload": {
+    "header_comment": "// U rows: 0 siruta,1 nume,2 jud,3 tip,4 popDom23,5 pop21,6 pop11,7 target,8 cluster,9 ven,10 taxe locale,11 spg,12 chelt,13 capital,14 transferuri,15 posturi",
+    "counts": {
+      "rows": 3180,
+      "rows_with_siruta": 3180,
+      "distinct_siruta": 3180,
+      "rows_with_county": 3180,
+      "uat_names_in_more_than_one_county": 257,
+      "county_list_length": 41
+    },
+    "rows": [
+      {
+        "siruta": 1017,
+        "name": "Alba Iulia",
+        "county": "Alba",
+        "type": 2
+      },
+      {
+        "siruta": 1213,
+        "name": "Aiud",
+        "county": "Alba",
+        "type": 2
+      },
+      {
+        "siruta": 54975,
+        "name": "Cluj-Napoca",
+        "county": "Cluj",
+        "type": 2
+      }
+    ]
+  }
+}

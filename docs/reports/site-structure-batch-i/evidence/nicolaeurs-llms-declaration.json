@@ -1,0 +1,17 @@
+{
+  "provenance": {
+    "source": "https://nicolaeurs.ro/llms.txt",
+    "observed_at": "2026-11-06T14:39:25.680002+00:00",
+    "source_body_sha256": "9a58d08bcd3e67b4c0aeda5e8d002e2e70786da144a30b8e7ace06de61a358dd",
+    "retained_text_sha256": "9a58d08bcd3e67b4c0aeda5e8d002e2e70786da144a30b8e7ace06de61a358dd",
+    "source_snapshot": "data/taxonomy-v2/observatii/documentare/pagini/bffc840aeabf4a67fbc3953f.json",
+    "http_status": 200,
+    "extraction": "The two lines that declare the city profile address, from the retained snapshot of 2026-11-06. Not a live observation."
+  },
+  "payload": {
+    "lines": [
+      "- City profiles in the index: https://orase-digitale.ro/#city/<city-slug>",
+      "  (e.g. https://orase-digitale.ro/#city/cluj-napoca; English: add ?lang=en before #)."
+    ]
+  }
+}

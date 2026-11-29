@@ -1,0 +1,77 @@
+{
+  "provenance": {
+    "source": "https://civia.ro/sitemap.xml",
+    "observed_at": "2026-11-29T00:53:27.279571+00:00",
+    "source_body_sha256": "9b1a2a0269b8ff351faa1a2ea6bab7dd48b028f837dcf06fbc14f643a616b770",
+    "retained_text_sha256": "9b1a2a0269b8ff351faa1a2ea6bab7dd48b028f837dcf06fbc14f643a616b770",
+    "source_snapshot": null,
+    "http_status": 200,
+    "extraction": "Counts by path depth and kind, plus six sample slugs. No full list kept. The sitemap holds no county or SIRUTA field."
+  },
+  "payload": {
+    "source_total_locs": 976,
+    "rows": [
+      {
+        "slug": "cluj-napoca",
+        "kind": "city"
+      },
+      {
+        "slug": "floresti-cj",
+        "kind": "city"
+      },
+      {
+        "slug": "alba-iulia",
+        "kind": "city"
+      },
+      {
+        "slug": "sector-3",
+        "kind": "sector"
+      },
+      {
+        "slug": "groapa-in-asfalt",
+        "kind": "category"
+      },
+      {
+        "slug": "politia-locala",
+        "kind": "category"
+      }
+    ],
+    "counts": {
+      "sesizare_depth2": 153,
+      "city_slugs": 122,
+      "city_slugs_with_two_letter_county_suffix": 7,
+      "sector_slugs": 6,
+      "authority_slugs": 2,
+      "category_slugs": 23,
+      "sesizare_depth3": 191,
+      "depth3_first_segments": 24,
+      "depth3_second_segments": 48,
+      "rows_with_siruta": 0,
+      "rows_with_county": 0,
+      "slugs_in_more_than_one_county": null,
+      "sesizare_depth3_category_first_segments": [
+        "aspersoare-care-risipesc-apa",
+        "caini-fara-stapan",
+        "canalizare-infundata"
+      ]
+    },
+    "authority_slugs": [
+      "garda-de-mediu",
+      "politia-locala"
+    ],
+    "suffixed_city_slugs": [
+      "bocsa-cs",
+      "dumbraveni-sb",
+      "dumbravita-tm",
+      "floresti-cj",
+      "milcov-ot",
+      "saveni-bt",
+      "stefanesti-ag"
+    ],
+    "depth3_samples": [
+      "politia-locala/sector-1",
+      "politia-locala/sector-2",
+      "politia-locala/sector-3"
+    ]
+  }
+}

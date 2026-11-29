@@ -1,0 +1,17 @@
+{
+  "provenance": {
+    "source": "https://civia.ro/sesizare/groapa-in-asfalt",
+    "observed_at": "2026-11-29T00:53:25.273575+00:00",
+    "source_body_sha256": "81b73a3ae874a1717a3526b72eae3a145615870204d79b0a0897b899f9b0faa7",
+    "retained_text_sha256": "81b73a3ae874a1717a3526b72eae3a145615870204d79b0a0897b899f9b0faa7",
+    "source_snapshot": null,
+    "http_status": 200,
+    "extraction": "Title and canonical link of one category page at the same path position as a city page."
+  },
+  "payload": {
+    "title": "Gropi în asfalt: cui trimiți - Civia",
+    "canonical": "https://civia.ro/sesizare/groapa-in-asfalt",
+    "county_line": null,
+    "siruta_occurrences": 0
+  }
+}

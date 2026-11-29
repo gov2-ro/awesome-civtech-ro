@@ -1,5 +1,53 @@
 # Activity
 
+## 2026-11-29 — Handover: per-UAT links for `ciulei`, structure batch I (Opus review)
+
+**Done**
+- Answered `ciulei` on per-UAT routes from the 20 existing recipes, then sent a correction. The SIRUTA→CUI lead is `institutii-publice` (org.gov2.ro), not core-assets. core-assets has no CUI column.
+- Wrote `docs/briefs/site-structure-batch-i.md`. A Sonnet agent ran it. The Opus review checked the work against the brief:
+  - The five new recipes replay alone: 5 projects, 16 evidence records, 3 proposed SIRUTA pairs.
+  - The journal has 34 rows, all HTTP 200. The Civia terms gate came first.
+  - The evidence holds no email address or street address.
+- Sent the batch I template table to `ciulei` (its backlog XW-08). The table marks each slug list as SIRUTA or name-only.
+
+**Hard**
+- The Sonnet agent ran `git stash -u` by mistake and then `git stash pop`. The Opus review confirmed that the tree is complete and the stash list is empty.
+- The brief said 17 sub-sites. The catalogue has 16 sub-sites plus the root. The brief is corrected.
+
+**Decided**
+- Assumed (reversible): the review accepts the agent's reading of the Civia `ai.txt` (a training rule only) until pax decides. The 13 Civia reads are done. The batch makes no further Civia requests.
+- Assumed: `cate-voturi-aduce-un-primar` stays out of batch I and is the first candidate for the next batch.
+
+**Waits for pax**
+- Confirm the Civia `ai.txt` reading, and decide whether `civia.ro` goes into `colectare-interzisa.csv`.
+- Decide on a larger body cap for `romania-in-puncte` and `harta-notelor`.
+- Review the batch I files and commit them. Then bump the minor version (`docs/RELEASES.md`) and tag the commit.
+- Approve the next batch, which includes `cate-voturi-aduce-un-primar`.
+
+## 2026-11-29 — Structure batch I: per-locality routes (Sonnet run)
+
+**Done**
+- Five recipes: `civia`, `orase-digitale`, `orase-vii`, `speranta-viata-judete`, `comasarea-comunelor`. They add 8 collections, 12 patterns and 18 record references. The 25-recipe set replays to 82 records and 89 proposed pairs; 0 conflicts, 0 sample gaps. `profile_structure.py --check` passes on the offline store, the 5-recipe store and the 25-recipe store.
+- Offline pass for 19 slugs: 0 requests. Live work: 34 GET requests, all HTTP 200 (civia.ro 13, orase-digitale.ro 2, romaniainteractiva.ro 19). 0 requests to forbidden hosts.
+- Civia terms gate read first (`robots.txt`, `ai.txt`, `/legal/termeni`). Clause 3 forbids "scraping masiv". No rule forbids a few page reads. Civia APIs were not called: `robots.txt` has `Disallow: /api/`.
+- Triage of 16 romaniainteractiva.ro sub-sites: two have a per-entity route (`orase-vii`, `speranta-viata-judete`).
+- Measured: Civia sitemap 976 URLs; 122 city slugs, 6 sectors, 25 category or authority slugs, 191 category-in-territory pairs. `primarii.csv` 3,187 rows, all with SIRUTA and county. orase-digitale 325 cities, 0 SIRUTA. Orașe vii 319 rows, 319 SIRUTA, 1 colliding slug. Speranța de viață 42 county keys. Comasare 3,180 rows with SIRUTA.
+
+**Hard**
+- Two pages (`locale`, `harta-notelor`) stopped at the 2 MiB cap. The router code lies after the data.
+- The helper fetched each robots file by hand and in its own check: two redundant civia requests and one redundant romaniainteractiva.ro request. They count in the budget.
+- The `ai.txt` of Civia is ambiguous (see below).
+
+**Decided** (all assumed; no owner answer)
+- Assumed: the `Disallow: /` of `ai.txt` is a training rule, because its comment says "Training: not allowed" and the file allows inference. Alternative: stop all Civia work; the batch would have 3 civia requests instead of 13.
+- Assumed: reading 13 Civia pages is not "scraping masiv".
+- Assumed: a route read in script code, but not run, has the basis `declared`; a page read live has `exact`.
+- Assumed: `civia:category-slug` and `civia:territory-slug` are two namespaces with the same path shape, and different placeholder names keep the two templates apart.
+- Assumed: a sub-site with a `uat`, `county` or `locality` grain gets a recipe only when it has a route or a SIRUTA list in the page (`comasarea-comunelor`).
+- Assumed: the tool slugs counted by the brief (17) differ from the catalogue (16); the catalogue is the authority.
+- Assumed: the new collections reuse the existing `record_grain` values (`document` for category pages, `territory` for county pages). The test `test_the_three_code_lists` needs one code in `valori.csv` for each value; a new value needs a change outside the brief. The first run failed that test with the values `problem-category`, `category-territory-pair` and `county`.
+- Assumed: SIRUTA from `primarii.csv` is a record of the open-data file, not a mapping for any Civia slug.
+
 ## 2026-11-28 — Hid „Oradea City Report”; fixed the red `validate` run
 
 **Done**

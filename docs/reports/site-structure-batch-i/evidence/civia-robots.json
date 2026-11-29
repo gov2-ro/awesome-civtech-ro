@@ -1,0 +1,37 @@
+{
+  "provenance": {
+    "source": "https://civia.ro/robots.txt",
+    "observed_at": "2026-11-29T00:52:54.627623+00:00",
+    "source_body_sha256": "b16d4d4728a1251b0988525d4fb40d2160bacc876de182efb812499690169357",
+    "retained_text_sha256": "b16d4d4728a1251b0988525d4fb40d2160bacc876de182efb812499690169357",
+    "source_snapshot": null,
+    "http_status": 200,
+    "extraction": "Content-Signal line, the generic user-agent group and the Sitemap lines. Bot-specific groups omitted."
+  },
+  "payload": {
+    "content_signal": [
+      "Content-Signal: search=yes,ai-train=no,use=reference"
+    ],
+    "generic_group": [
+      "User-Agent: *",
+      "Allow: /",
+      "Disallow: /api/",
+      "Disallow: /auth",
+      "Disallow: /auth/",
+      "Disallow: /cont",
+      "Disallow: /cont/",
+      "Disallow: /setari",
+      "Disallow: /setari/",
+      "Disallow: /admin",
+      "Disallow: /admin/",
+      "Disallow: /design",
+      "Disallow: /raporteaza",
+      "Disallow: /widget/"
+    ],
+    "sitemaps": [
+      "Sitemap: https://civia.ro/sitemap.xml",
+      "Sitemap: https://civia.ro/image-sitemap.xml"
+    ],
+    "note": "The engine agent CivTech-Structure matches only the generic group."
+  }
+}

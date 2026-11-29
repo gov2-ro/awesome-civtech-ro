@@ -1,0 +1,167 @@
+{
+  "projects": 5,
+  "records": 18,
+  "links": [
+    {
+      "id": "51369c68251adf0ca1b66b72",
+      "state": "proposed",
+      "conflict": false,
+      "subjects": [
+        {
+          "project": "civia",
+          "collection": "uat-open-data",
+          "entity_type": "territory",
+          "identifiers": [
+            {
+              "namespace": "ro:siruta",
+              "value": "1017",
+              "raw_value": "1017",
+              "subject_role": "self"
+            }
+          ],
+          "locators": [
+            "https://civia.ro/date-deschise/primarii.csv"
+          ],
+          "profile_urls": [],
+          "evidence": [
+            "d44e66254e0d9e80dabc3d1e"
+          ]
+        },
+        {
+          "project": "comasarea-comunelor",
+          "collection": "uat-rows",
+          "entity_type": "territory",
+          "identifiers": [
+            {
+              "namespace": "ro:siruta",
+              "value": "1017",
+              "raw_value": "1017",
+              "subject_role": "self"
+            }
+          ],
+          "locators": [
+            "https://romaniainteractiva.ro/comasare/"
+          ],
+          "profile_urls": [],
+          "evidence": [
+            "5a9c5f94c6c997eb0c987ce7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7faa795fb810312b5bb0e093",
+      "state": "proposed",
+      "conflict": false,
+      "subjects": [
+        {
+          "project": "civia",
+          "collection": "uat-open-data",
+          "entity_type": "territory",
+          "identifiers": [
+            {
+              "namespace": "ro:siruta",
+              "value": "1213",
+              "raw_value": "1213",
+              "subject_role": "self"
+            }
+          ],
+          "locators": [
+            "https://civia.ro/date-deschise/primarii.csv"
+          ],
+          "profile_urls": [],
+          "evidence": [
+            "d44e66254e0d9e80dabc3d1e"
+          ]
+        },
+        {
+          "project": "comasarea-comunelor",
+          "collection": "uat-rows",
+          "entity_type": "territory",
+          "identifiers": [
+            {
+              "namespace": "ro:siruta",
+              "value": "1213",
+              "raw_value": "1213",
+              "subject_role": "self"
+            }
+          ],
+          "locators": [
+            "https://romaniainteractiva.ro/comasare/"
+          ],
+          "profile_urls": [],
+          "evidence": [
+            "5a9c5f94c6c997eb0c987ce7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c72f13d28a76689390abe35",
+      "state": "proposed",
+      "conflict": false,
+      "subjects": [
+        {
+          "project": "orase-vii",
+          "collection": "cities",
+          "entity_type": "territory",
+          "identifiers": [
+            {
+              "namespace": "orase-vii:city-slug",
+              "value": "cluj-napoca",
+              "raw_value": "cluj-napoca",
+              "subject_role": "self"
+            },
+            {
+              "namespace": "ro:siruta",
+              "value": "54975",
+              "raw_value": "54975",
+              "subject_role": "self"
+            }
+          ],
+          "locators": [
+            "https://romaniainteractiva.ro/orasevii/"
+          ],
+          "profile_urls": [
+            {
+              "url": "https://romaniainteractiva.ro/orasevii/#cluj-napoca",
+              "basis": "template-derived",
+              "evidence": [
+                "7dbca022a32b5801c88204f0",
+                "36c851860e49e82147cf0fb0"
+              ]
+            }
+          ],
+          "evidence": [
+            "36c851860e49e82147cf0fb0"
+          ]
+        },
+        {
+          "project": "comasarea-comunelor",
+          "collection": "uat-rows",
+          "entity_type": "territory",
+          "identifiers": [
+            {
+              "namespace": "ro:siruta",
+              "value": "54975",
+              "raw_value": "54975",
+              "subject_role": "self"
+            }
+          ],
+          "locators": [
+            "https://romaniainteractiva.ro/comasare/"
+          ],
+          "profile_urls": [],
+          "evidence": [
+            "5a9c5f94c6c997eb0c987ce7"
+          ]
+        }
+      ]
+    }
+  ],
+  "conflicts": [],
+  "gaps": [],
+  "local_sources": [],
+  "declared_without_samples": [],
+  "unapplied_decisions": []
+}

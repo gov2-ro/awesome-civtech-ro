@@ -1,0 +1,62 @@
+{
+  "provenance": {
+    "source": "https://orase-digitale.ro/",
+    "observed_at": "2026-11-29T00:54:36.251649+00:00",
+    "source_body_sha256": "5a40d5f6910e2e21c459dd77ec5741f0de41b042fb73db4e470bc4fc86885abb",
+    "retained_text_sha256": "5a40d5f6910e2e21c459dd77ec5741f0de41b042fb73db4e470bc4fc86885abb",
+    "source_snapshot": null,
+    "http_status": 200,
+    "extraction": "Key list and coverage counts of the embedded dataScript city array, and three rows limited to name, derived slug and class. The slug is computed with the site gaSlug function from the name. Scores excluded."
+  },
+  "payload": {
+    "city_keys": [
+      "name",
+      "pop",
+      "lat",
+      "lng",
+      "pc",
+      "t1",
+      "t2",
+      "t3",
+      "r1",
+      "r2",
+      "r3",
+      "c1",
+      "c2",
+      "c3"
+    ],
+    "counts": {
+      "rows": 325,
+      "rows_with_siruta": 0,
+      "rows_with_county": 0,
+      "distinct_slugs": 325,
+      "slugs_in_more_than_one_county": 0,
+      "slug_collisions": 0
+    },
+    "rows": [
+      {
+        "name": "Abrud",
+        "slug": "abrud",
+        "peer_class": "A"
+      },
+      {
+        "name": "Cluj-Napoca",
+        "slug": "cluj-napoca",
+        "peer_class": "D"
+      },
+      {
+        "name": "Sector 3",
+        "slug": "sector-3",
+        "peer_class": "D"
+      }
+    ],
+    "sector_names": [
+      "Sector 1",
+      "Sector 2",
+      "Sector 3",
+      "Sector 4",
+      "Sector 5",
+      "Sector 6"
+    ]
+  }
+}

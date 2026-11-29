@@ -1,0 +1,17 @@
+{
+  "provenance": {
+    "source": "https://civia.ro/sesizare/cluj-napoca",
+    "observed_at": "2026-11-29T00:53:22.722671+00:00",
+    "source_body_sha256": "45ac45446d35810354e513f78bb977692699ec770ceba0f951e6ebe180a13f2b",
+    "retained_text_sha256": "45ac45446d35810354e513f78bb977692699ec770ceba0f951e6ebe180a13f2b",
+    "source_snapshot": null,
+    "http_status": 200,
+    "extraction": "Title, canonical link, the county and population line, and the SIRUTA occurrence count of one city page. No report text or contact data kept."
+  },
+  "payload": {
+    "title": "Sesizări online Primăria Cluj-Napoca, gratuit - Civia",
+    "canonical": "https://civia.ro/sesizare/cluj-napoca",
+    "county_line": "Județul Cluj · Populație 286.598",
+    "siruta_occurrences": 0
+  }
+}

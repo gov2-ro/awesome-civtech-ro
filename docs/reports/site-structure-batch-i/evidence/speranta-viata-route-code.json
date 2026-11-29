@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "source": "https://romaniainteractiva.ro/speranta-viata/",
+    "observed_at": "2026-11-29T00:55:48.038413+00:00",
+    "source_body_sha256": "9d60a30fe98c28b803ecab27146e9f405a6e6c6d8ee73c1d5c7860f21423fa30",
+    "retained_text_sha256": "9d60a30fe98c28b803ecab27146e9f405a6e6c6d8ee73c1d5c7860f21423fa30",
+    "source_snapshot": null,
+    "http_status": 200,
+    "extraction": "Exact excerpts: the county name list, the address write and the address read. No script execution."
+  },
+  "payload": {
+    "excerpts": [
+      {
+        "start": 168644,
+        "end": 168716,
+        "text": "const names = Object.keys(P.shapes).sort((a,b)=>a.localeCompare(b,'ro'))"
+      },
+      {
+        "start": 171374,
+        "end": 171472,
+        "text": "history.replaceState(null,'', c===RO ? location.pathname : '#'+encodeURIComponent(c)); }catch(e){}"
+      },
+      {
+        "start": 185842,
+        "end": 185928,
+        "text": "const h = decodeURIComponent(location.hash.slice(1));\nif (names.includes(h)) st.c = h;"
+      }
+    ]
+  }
+}

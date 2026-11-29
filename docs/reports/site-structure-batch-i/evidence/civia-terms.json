@@ -1,0 +1,25 @@
+{
+  "provenance": {
+    "source": "https://civia.ro/legal/termeni",
+    "observed_at": "2026-11-29T00:52:29.970865+00:00",
+    "source_body_sha256": "9efb49016accf608e1e9ae65eb92ce492b3ec401dda54a70f1bfc650b3167a97",
+    "retained_text_sha256": "9efb49016accf608e1e9ae65eb92ce492b3ec401dda54a70f1bfc650b3167a97",
+    "source_snapshot": null,
+    "http_status": 200,
+    "extraction": "Three clauses of the terms of use, as plain text lines: conduct (3), reuse (10) and the photo licence (4)."
+  },
+  "payload": {
+    "conduct_line": "nu accesezi sistemul în mod neautorizat, nu rulezi scraping masiv, nu efectuezi atacuri DoS și nu ocolești limitele de utilizare;",
+    "reuse_lines": [
+      "Brandingul Civia (nume, logo, identitate vizuală, design) aparține operatorului. Codul-sursă este proprietate privată. Datele agregate publice (sesizări publice marcate ca atare, statistici) sunt licențiate ",
+      "CC BY 4.0",
+      ", deci le poți reutiliza cu atribuire."
+    ],
+    "photo_licence_lines": [
+      "Pozele din sesizările publice, sub CC BY 4.0.",
+      " la o sesizare publică, inclusiv o poză de la fața locului trimisă la sesizarea altcuiva, le publicăm, în varianta de pe pagina sesizării (cu fețele și numerele de mașini blurate), sub licența",
+      "Creative Commons Atribuire 4.0 Internațional (CC BY 4.0)",
+      ". Când urci poza, ne dai dreptul să o oferim oricui sub această licență. Oricine o poate copia, distribui și prelucra, inclusiv în scop comercial, cu mențiunea „Foto: Civia.ro” acolo unde apare poza. Când poza nu apare ca atare, de exemplu la antrenarea unui model AI sau într-o analiză statistică, m"
+    ]
+  }
+}

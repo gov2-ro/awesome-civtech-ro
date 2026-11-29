@@ -1,0 +1,35 @@
+{
+  "provenance": {
+    "source": "https://orase-digitale.ro/",
+    "observed_at": "2026-11-29T00:54:36.251649+00:00",
+    "source_body_sha256": "5a40d5f6910e2e21c459dd77ec5741f0de41b042fb73db4e470bc4fc86885abb",
+    "retained_text_sha256": "5a40d5f6910e2e21c459dd77ec5741f0de41b042fb73db4e470bc4fc86885abb",
+    "source_snapshot": null,
+    "http_status": 200,
+    "extraction": "Exact script excerpts: slug function, city lookup and route table, address builder. No script execution."
+  },
+  "payload": {
+    "excerpts": [
+      {
+        "start": 480335,
+        "end": 480531,
+        "text": "function gaSlug(s) {\n  return String(s).toLowerCase()\n    .normalize('NFD').replace(/[\\u0300-\\u036f]/g, '') // strip Romanian diacritics\n    .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');\n}"
+      },
+      {
+        "start": 480844,
+        "end": 481010,
+        "text": "const CITY_BY_SLUG = Object.fromEntries(CITIES.map(c => [gaSlug(c.name), c]));\nfunction cityFromUrlArg(s) {\n  return findCity(s) || CITY_BY_SLUG[gaSlug(s)] || null;\n}"
+      },
+      {
+        "start": 481120,
+        "end": 481498,
+        "text": "const ROUTE_SLUGS = {\n  ro: { map: '', city: 'oras', compare: 'comparatie', rankings: 'clasament', fiveyears: 'sase-ani', usage: 'grad-de-utilizare', methodology: 'metodologie', about: 'despre' },\n  en: { map: '', city: 'city', compare: 'compare', rankings: 'rankings', fiveyears: 'six-years', usage: 'uptake', methodology: 'methodology', about: 'about' }\n};\nconst ROUTE_ALIASES"
+      },
+      {
+        "start": 481962,
+        "end": 482165,
+        "text": "function routeHref(name, city) {\n  const sl = (ROUTE_SLUGS[currentLang] || ROUTE_SLUGS.ro)[name];\n  if (name === 'city' && city) return '#' + sl + '/' + gaSlug(city.name);\n  return sl ? '#' + sl : '#';\n}"
+      }
+    ]
+  }
+}

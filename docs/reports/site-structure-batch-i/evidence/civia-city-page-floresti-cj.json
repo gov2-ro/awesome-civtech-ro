@@ -1,0 +1,17 @@
+{
+  "provenance": {
+    "source": "https://civia.ro/sesizare/floresti-cj",
+    "observed_at": "2026-11-29T00:54:04.199615+00:00",
+    "source_body_sha256": "ecdfc10bd1884703bbd187017b828bd743fde1613fd149a7a9a6597610d88aee",
+    "retained_text_sha256": "ecdfc10bd1884703bbd187017b828bd743fde1613fd149a7a9a6597610d88aee",
+    "source_snapshot": null,
+    "http_status": 200,
+    "extraction": "Same fields for a slug with a county suffix."
+  },
+  "payload": {
+    "title": "Sesizări online Primăria Florești: trimite gratuit - Civia",
+    "canonical": "https://civia.ro/sesizare/floresti-cj",
+    "county_line": "Județul Cluj ·",
+    "siruta_occurrences": 0
+  }
+}

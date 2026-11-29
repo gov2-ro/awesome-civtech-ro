@@ -1,0 +1,17 @@
+{
+  "provenance": {
+    "source": "https://civia.ro/sesizare/groapa-in-asfalt/cluj-napoca",
+    "observed_at": "2026-11-29T00:54:05.204668+00:00",
+    "source_body_sha256": "7b24ff323644395a40abd3b6a48dd5214d3ddfc662083d0ca69be6fd85844ffd",
+    "retained_text_sha256": "7b24ff323644395a40abd3b6a48dd5214d3ddfc662083d0ca69be6fd85844ffd",
+    "source_snapshot": null,
+    "http_status": 200,
+    "extraction": "Title, canonical link and the territory label of one category-in-city page. No report text kept."
+  },
+  "payload": {
+    "title": "Gropi în asfalt în Cluj-Napoca: sesizare online - Civia",
+    "canonical": "https://civia.ro/sesizare/groapa-in-asfalt/cluj-napoca",
+    "territory_label": "Cluj-Napoca · județul Cluj",
+    "siruta_occurrences": 0
+  }
+}

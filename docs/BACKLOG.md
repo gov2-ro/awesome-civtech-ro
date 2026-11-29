@@ -177,6 +177,15 @@ Keep (the review's three strengths): the static site with no server and no keys,
 - [x] Profile Monitor SAFE, Achiziții directe TI 2026, Onorată Instanță, Biografia localității and A Făcut. Twenty sites now have structure recipes and 64 record references.
 - [ ] Owner: review twenty additional direct pairs from igov and Biografia localității. Four decisions remain accepted; 59 pairs remain proposed across the three expansion packets.
 - [ ] Structure gaps: A Făcut has aggregate sections without entity IDs. Court and direct-purchase frontend detail routes remain unknown; local codes are not fiscal IDs. Biografia metropolitan routes were declared by code but not sampled.
+- [x] Structure batch I: per-locality routes of Civia, orase-digitale and the romaniainteractiva.ro sub-sites, for the `ciulei` UAT links. Five recipes, 18 record references, 34 requests. [Report](reports/site-structure-batch-i.md). [Brief](briefs/site-structure-batch-i.md).
+- [x] Owner: confirm the reading of the Civia `ai.txt`. pax (relayed by `ciulei`, 2026-11-29): it is a training rule only, and `civia.ro` stays out of `colectare-interzisa.csv`. Collect no new Civia data; the profile is enough.
+- [ ] Structure gaps (batch I): `romania-in-puncte` and `harta-notelor` exceed the 2 MiB body cap; their router code and any SIRUTA field are unread. A larger cap needs an owner decision.
+- [ ] Structure gaps (batch I): Civia declares 342 cities but its sitemap lists 122. The page list of the other 220 is unknown. The three Civia APIs stay untested because `robots.txt` disallows `/api/`.
+- [ ] Structure gaps (batch I): no browser check of the fragment routes of orase-digitale, Orașe vii and Speranța de viață. Their templates are declared from script code.
+- [-] Structure: the brief counts 17 romaniainteractiva.ro sub-sites; the catalogue has 16. Reason: the brief miscounted (17 rows on the host include the root `romania-interactiva`). No entry is missing.
+- [x] Send the batch I table to `ciulei`: slugs have SIRUTA only in Orașe vii and `comasarea-comunelor` (rows), and in Civia `primarii.csv` (no slug column). The slugs of Civia, orase-digitale and Speranța de viață are name-only.
+- [x] Waits for pax: review the batch I files, then commit them. pax asked for the commit on 2026-11-29.
+- [ ] Next phase: profile `cate-voturi-aduce-un-primar` (nicolaeurs.ro, 3,186 localities). pax (2026-11-29): leave it for a next phase, because the subject is political.
 - [ ] Structure pattern identity uses URL template text. Same-shaped routes across collections need explicit typed placeholder aliases; assess collection-aware keys before automated enrollment.
 - [ ] Structure expansion: inspect the 21 catalogue entries without retained documentation bodies. The offline pass covers all 145 entries and makes no requests; missing snapshots do not prove absent structure.
 - [ ] Existing `inventory_report.py` and inventory tests leave CSV streams open. The full suite emits ResourceWarnings at those readers; use context managers in a separate correction.

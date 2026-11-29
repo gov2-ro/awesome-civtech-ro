@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "source": "https://civia.ro/ai.txt",
+    "observed_at": "2026-11-29T00:52:28.967327+00:00",
+    "source_body_sha256": "28d392b4bc560dc130cc9bf473a5d17102cdf6d94a9c8983527337593ceca6d1",
+    "retained_text_sha256": "28d392b4bc560dc130cc9bf473a5d17102cdf6d94a9c8983527337593ceca6d1",
+    "source_snapshot": null,
+    "http_status": 200,
+    "extraction": "Policy lines of ai.txt, without the technology stanza."
+  },
+  "payload": {
+    "lines": [
+      "# Civia.ro AI Usage Policy",
+      "# Spawning convention — declares AI training/inference usage rights.",
+      "# See: https://spawning.ai",
+      "User-Agent: *",
+      "# Complaint pages contain text written by citizens about their own street.",
+      "# They may be read to answer a question and cited, not collected to train models.",
+      "# Training: not allowed (same as robots.txt and Content-Signal ai-train=no)",
+      "Disallow: /",
+      "# Inference / AI search / live answers: allowed, citation required",
+      "# (robots.txt lets OAI-SearchBot, ChatGPT-User, Claude-User, PerplexityBot etc. in)",
+      "Training: disallow",
+      "Inference: allow",
+      "Citation-Required: yes",
+      "# Attribution format requested",
+      "Citation-Format: Civia.ro (2026). Platformă civică pentru România. https://civia.ro",
+      "# Preferred crawl format",
+      "Preferred-Format: /llms-full.txt (Markdown, citation-ready)",
+      "# Update frequency",
+      "Content-Update-Frequency: daily",
+      "# License (open data and statistics only: /date-deschise, /clasament, /api/v2)",
+      "License: CC-BY-4.0",
+      "License-URL: https://creativecommons.org/licenses/by/4.0/",
+      "# Civia data, published by the Civia team"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "id": "comasarea-comunelor-batch-i",
+  "project_slug": "comasarea-comunelor",
+  "input_url": "https://romaniainteractiva.ro/comasare/",
+  "evidence": [
+    {
+      "id": "rows",
+      "source": "https://romaniainteractiva.ro/comasare/",
+      "observed_at": "2026-11-29T00:55:30.207507+00:00",
+      "artifact": "../../../../docs/reports/site-structure-batch-i/evidence/comasarea-comunelor-rows.json",
+      "sha256": "976bab98dba8505bd5f2f2f1e1f600521ebf4bf67d94dd1047e98ebcb3109da9",
+      "locator": {
+        "type": "json_pointer",
+        "pointer": "/payload"
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "uat-rows",
+      "label": "UAT-uri — date de comasare",
+      "entity_type": "territory",
+      "record_grain": "territory",
+      "identity_components": [
+        "ro:siruta"
+      ],
+      "coverage": "Bounded retained declarations and samples; not a complete inventory.",
+      "evidence": [
+        "rows"
+      ]
+    }
+  ],
+  "namespaces": [
+    {
+      "id": "ro:siruta",
+      "issuer": "INS",
+      "scope": "Code in position 0 of each row of D.U; the page comment names it siruta.",
+      "normalization": "identity",
+      "shared": true,
+      "evidence": [
+        "rows"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "home",
+      "collection": "uat-rows",
+      "url_template": "https://romaniainteractiva.ro/comasare/",
+      "kind": "listing",
+      "variables": [],
+      "basis": "exact",
+      "examples": [],
+      "evidence": [
+        "rows"
+      ]
+    }
+  ],
+  "operations": [],
+  "identifier_rules": [
+    {
+      "id": "siruta",
+      "collection": "uat-rows",
+      "namespace": "ro:siruta",
+      "location": "/rows/*/siruta",
+      "subject_role": "self",
+      "mapping_basis": "sampled",
+      "evidence": [
+        "rows"
+      ],
+      "note": "The page has no address for one UAT: no location, hash or history call in the retained HTML."
+    }
+  ],
+  "samples": [
+    {
+      "id": "uat-0",
+      "collection": "uat-rows",
+      "label": "Alba Iulia — rând",
+      "local_namespace": "ro:siruta",
+      "identifiers": [
+        {
+          "rule": "siruta",
+          "source": "rows",
+          "extractor": {
+            "type": "json_pointer",
+            "pointer": "/rows/0/siruta"
+          }
+        }
+      ]
+    },
+    {
+      "id": "uat-1",
+      "collection": "uat-rows",
+      "label": "Aiud — rând",
+      "local_namespace": "ro:siruta",
+      "identifiers": [
+        {
+          "rule": "siruta",
+          "source": "rows",
+          "extractor": {
+            "type": "json_pointer",
+            "pointer": "/rows/1/siruta"
+          }
+        }
+      ]
+    },
+    {
+      "id": "uat-2",
+      "collection": "uat-rows",
+      "label": "Cluj-Napoca — rând",
+      "local_namespace": "ro:siruta",
+      "identifiers": [
+        {
+          "rule": "siruta",
+          "source": "rows",
+          "extractor": {
+            "type": "json_pointer",
+            "pointer": "/rows/2/siruta"
+          }
+        }
+      ]
+    }
+  ],
+  "relationships": []
+}

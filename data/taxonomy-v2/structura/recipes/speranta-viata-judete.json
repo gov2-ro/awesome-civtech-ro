@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "id": "speranta-viata-judete-batch-i",
+  "project_slug": "speranta-viata-judete",
+  "input_url": "https://romaniainteractiva.ro/speranta-viata/",
+  "evidence": [
+    {
+      "id": "county-keys",
+      "source": "https://romaniainteractiva.ro/speranta-viata/",
+      "observed_at": "2026-11-29T00:55:48.038413+00:00",
+      "artifact": "../../../../docs/reports/site-structure-batch-i/evidence/speranta-viata-county-keys.json",
+      "sha256": "ab2fca80bc3033f83bc4c798b7488b2ad546be8c9ff68a53c25fac5e5b40bc63",
+      "locator": {
+        "type": "json_pointer",
+        "pointer": "/payload"
+      }
+    },
+    {
+      "id": "route-code",
+      "source": "https://romaniainteractiva.ro/speranta-viata/",
+      "observed_at": "2026-11-29T00:55:48.038413+00:00",
+      "artifact": "../../../../docs/reports/site-structure-batch-i/evidence/speranta-viata-route-code.json",
+      "sha256": "a86739ca6c425169250ecf0bef0f7e5312199fbe019876f47c717464d37fc82f",
+      "locator": {
+        "type": "json_pointer",
+        "pointer": "/payload"
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "counties",
+      "label": "Județe — speranța de viață",
+      "entity_type": "territory",
+      "record_grain": "territory",
+      "identity_components": [],
+      "coverage": "Bounded retained declarations and samples; not a complete inventory.",
+      "evidence": [
+        "county-keys",
+        "route-code"
+      ]
+    }
+  ],
+  "namespaces": [
+    {
+      "id": "speranta-viata:county-name",
+      "issuer": "romaniainteractiva.ro/speranta-viata",
+      "scope": "County display name with diacritics, as an object key and as the percent-encoded fragment. It has no county code or SIRUTA. București is one of the 42 keys; România is the national key and is not a county.",
+      "normalization": "identity",
+      "shared": false,
+      "evidence": [
+        "county-keys",
+        "route-code"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "home",
+      "collection": "counties",
+      "url_template": "https://romaniainteractiva.ro/speranta-viata/",
+      "kind": "listing",
+      "variables": [],
+      "basis": "exact",
+      "examples": [],
+      "evidence": [
+        "county-keys"
+      ]
+    },
+    {
+      "id": "county-fragment",
+      "collection": "counties",
+      "url_template": "https://romaniainteractiva.ro/speranta-viata/#{county_name}",
+      "kind": "detail",
+      "variables": [
+        {
+          "name": "county_name",
+          "namespace": "speranta-viata:county-name",
+          "location": "fragment"
+        }
+      ],
+      "basis": "declared",
+      "examples": [],
+      "evidence": [
+        "route-code",
+        "county-keys"
+      ]
+    }
+  ],
+  "operations": [],
+  "identifier_rules": [
+    {
+      "id": "county-name",
+      "collection": "counties",
+      "namespace": "speranta-viata:county-name",
+      "location": "/rows/*/name",
+      "subject_role": "self",
+      "mapping_basis": "sampled",
+      "evidence": [
+        "county-keys"
+      ],
+      "note": ""
+    }
+  ],
+  "samples": [
+    {
+      "id": "county-0",
+      "collection": "counties",
+      "label": "Alba — județ",
+      "local_namespace": "speranta-viata:county-name",
+      "identifiers": [
+        {
+          "rule": "county-name",
+          "source": "county-keys",
+          "extractor": {
+            "type": "json_pointer",
+            "pointer": "/rows/0/name"
+          }
+        }
+      ]
+    },
+    {
+      "id": "county-1",
+      "collection": "counties",
+      "label": "Maramureș — județ",
+      "local_namespace": "speranta-viata:county-name",
+      "identifiers": [
+        {
+          "rule": "county-name",
+          "source": "county-keys",
+          "extractor": {
+            "type": "json_pointer",
+            "pointer": "/rows/1/name"
+          }
+        }
+      ]
+    },
+    {
+      "id": "county-2",
+      "collection": "counties",
+      "label": "București — județ",
+      "local_namespace": "speranta-viata:county-name",
+      "identifiers": [
+        {
+          "rule": "county-name",
+          "source": "county-keys",
+          "extractor": {
+            "type": "json_pointer",
+            "pointer": "/rows/2/name"
+          }
+        }
+      ]
+    }
+  ],
+  "relationships": []
+}

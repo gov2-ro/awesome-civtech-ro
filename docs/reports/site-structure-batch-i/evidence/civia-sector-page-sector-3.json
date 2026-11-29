@@ -1,0 +1,17 @@
+{
+  "provenance": {
+    "source": "https://civia.ro/sesizare/sector-3",
+    "observed_at": "2026-11-29T00:53:26.278605+00:00",
+    "source_body_sha256": "8f24ecee8700a719f397d47b4f73af746526786ee99630166c55f1dadb935d0a",
+    "retained_text_sha256": "8f24ecee8700a719f397d47b4f73af746526786ee99630166c55f1dadb935d0a",
+    "source_snapshot": null,
+    "http_status": 200,
+    "extraction": "Same fields for a Bucharest sector page."
+  },
+  "payload": {
+    "title": "Sesizare online Primăria Sector 3 și Poliția Locală - Civia",
+    "canonical": "https://civia.ro/sesizare/sector-3",
+    "county_line": null,
+    "siruta_occurrences": 0
+  }
+}
