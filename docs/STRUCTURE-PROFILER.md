@@ -39,6 +39,14 @@ The default limits are 20 requests per project and 100 per invocation.
 Robots requests, redirects and failed dispatches count toward those limits.
 The engine waits at least one second per host and uses a 20-second request timeout.
 Responses have a 2 MiB cap. A truncated document cannot establish complete structure.
+One exact URL may have a larger cap, up to 10,000,000 bytes (the owner's decision of 2026-11-29). Choose a value a little above the measured size:
+
+```sh
+python3 scripts/profile_structure.py --out /tmp/structure --only romania-in-puncte \
+  --max-body https://romaniainteractiva.ro/locale/ 2500000
+```
+
+The exception covers that URL only, not a redirect target. The journal row of the request records `max_bytes`.
 The runner fetches at most three sitemap documents per project and samples at most 200 URLs per document.
 It retains at most three examples per inferred numeric path pattern.
 An inferred `{id}` has no shared identifier namespace.

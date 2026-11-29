@@ -293,6 +293,8 @@ Their existing evidence can be imported; their absence remains explicit in the c
 
 All requests, redirects and robots checks share per-project and total budgets.
 The default limits are 20 requests per project, 100 overall, one second per host, 20 seconds per request and 2 MiB per response.
+One exact URL may have a size exception (`--max-body URL BYTES`, decided by the owner on 2026-11-29). The value is at most 10,000,000 bytes, the inventory's `collect_docs.HARD_MAX_BYTES`.
+Choose a value a little above the measured size of the page. The request journal records the exception for each request that uses it.
 Each redirect target passes the forbidden-host check and applicable robots rules.
 A host stop on 401, 403, 429 or a challenge persists across projects in the same run.
 A missing or failed robots response is recorded; a transport failure cannot grant permission to fetch other paths.

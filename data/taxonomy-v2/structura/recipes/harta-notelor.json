@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "id": "harta-notelor-batch-i2",
+  "project_slug": "harta-notelor",
+  "input_url": "https://romaniainteractiva.ro/harta-notelor/",
+  "evidence": [
+    {
+      "id": "rows",
+      "source": "https://romaniainteractiva.ro/harta-notelor/",
+      "observed_at": "2026-11-29T11:02:10.920732+00:00",
+      "artifact": "../../../../docs/reports/site-structure-batch-i/evidence/harta-notelor-locality-rows.json",
+      "sha256": "bf06d6f5952f508ad7fba4eb906e21782afcc1183ccb0312aef98aa3d6d96e3e",
+      "locator": {
+        "type": "json_pointer",
+        "pointer": "/payload"
+      }
+    },
+    {
+      "id": "route-code",
+      "source": "https://romaniainteractiva.ro/harta-notelor/",
+      "observed_at": "2026-11-29T11:02:10.920732+00:00",
+      "artifact": "../../../../docs/reports/site-structure-batch-i/evidence/harta-notelor-route-code.json",
+      "sha256": "823eacdd91b89d9ed544506db94b6c2e2208c4792764468e1765b7ba101a38d4",
+      "locator": {
+        "type": "json_pointer",
+        "pointer": "/payload"
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "localities",
+      "label": "Localități — promovabilitate și note",
+      "entity_type": "territory",
+      "record_grain": "territory",
+      "identity_components": [],
+      "coverage": "Bounded retained declarations and samples; not a complete inventory.",
+      "evidence": [
+        "rows",
+        "route-code"
+      ]
+    },
+    {
+      "id": "counties",
+      "label": "Județe — promovabilitate și note",
+      "entity_type": "territory",
+      "record_grain": "territory",
+      "identity_components": [],
+      "coverage": "Bounded retained declarations and samples; not a complete inventory.",
+      "evidence": [
+        "rows",
+        "route-code"
+      ]
+    }
+  ],
+  "namespaces": [
+    {
+      "id": "harta-notelor:locality-slug",
+      "issuer": "romaniainteractiva.ro/harta-notelor",
+      "scope": "Slug computed in the page script from the locality name and its county (norm of \"name county\", spaces to hyphens). Unique in the 3,130 rows of D.U. It has no SIRUTA and no county code.",
+      "normalization": "identity",
+      "shared": false,
+      "evidence": [
+        "rows",
+        "route-code"
+      ]
+    },
+    {
+      "id": "harta-notelor:county-slug",
+      "issuer": "romaniainteractiva.ro/harta-notelor",
+      "scope": "Slug \"jud-\" plus the norm of the county name, computed in the page script. The 42 county keys of D.JUD. It has no county code.",
+      "normalization": "identity",
+      "shared": false,
+      "evidence": [
+        "rows",
+        "route-code"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "home",
+      "collection": "localities",
+      "url_template": "https://romaniainteractiva.ro/harta-notelor/",
+      "kind": "listing",
+      "variables": [],
+      "basis": "exact",
+      "examples": [],
+      "evidence": [
+        "rows"
+      ]
+    },
+    {
+      "id": "locality-fragment",
+      "collection": "localities",
+      "url_template": "https://romaniainteractiva.ro/harta-notelor/#{locality_slug}",
+      "kind": "detail",
+      "variables": [
+        {
+          "name": "locality_slug",
+          "namespace": "harta-notelor:locality-slug",
+          "location": "fragment"
+        }
+      ],
+      "basis": "declared",
+      "examples": [],
+      "evidence": [
+        "route-code",
+        "rows"
+      ]
+    },
+    {
+      "id": "county-fragment",
+      "collection": "counties",
+      "url_template": "https://romaniainteractiva.ro/harta-notelor/#jud-{county_slug}",
+      "kind": "detail",
+      "variables": [
+        {
+          "name": "county_slug",
+          "namespace": "harta-notelor:county-slug",
+          "location": "fragment"
+        }
+      ],
+      "basis": "declared",
+      "examples": [],
+      "evidence": [
+        "route-code",
+        "rows"
+      ]
+    }
+  ],
+  "operations": [],
+  "identifier_rules": [
+    {
+      "id": "locality-slug",
+      "collection": "localities",
+      "namespace": "harta-notelor:locality-slug",
+      "location": "/rows/*/slug",
+      "subject_role": "self",
+      "mapping_basis": "sampled",
+      "evidence": [
+        "rows",
+        "route-code"
+      ],
+      "note": ""
+    },
+    {
+      "id": "county-slug",
+      "collection": "counties",
+      "namespace": "harta-notelor:county-slug",
+      "location": "/county_rows/*/slug",
+      "subject_role": "self",
+      "mapping_basis": "sampled",
+      "evidence": [
+        "rows",
+        "route-code"
+      ],
+      "note": ""
+    }
+  ],
+  "samples": [
+    {
+      "id": "locality-0",
+      "collection": "localities",
+      "label": "Abrud — localitate",
+      "local_namespace": "harta-notelor:locality-slug",
+      "identifiers": [
+        {
+          "rule": "locality-slug",
+          "source": "rows",
+          "extractor": {
+            "type": "json_pointer",
+            "pointer": "/rows/0/slug"
+          }
+        }
+      ]
+    },
+    {
+      "id": "locality-1",
+      "collection": "localities",
+      "label": "Aiud — localitate",
+      "local_namespace": "harta-notelor:locality-slug",
+      "identifiers": [
+        {
+          "rule": "locality-slug",
+          "source": "rows",
+          "extractor": {
+            "type": "json_pointer",
+            "pointer": "/rows/1/slug"
+          }
+        }
+      ]
+    },
+    {
+      "id": "locality-2",
+      "collection": "localities",
+      "label": "Albac — localitate",
+      "local_namespace": "harta-notelor:locality-slug",
+      "identifiers": [
+        {
+          "rule": "locality-slug",
+          "source": "rows",
+          "extractor": {
+            "type": "json_pointer",
+            "pointer": "/rows/2/slug"
+          }
+        }
+      ]
+    },
+    {
+      "id": "county-0",
+      "collection": "counties",
+      "label": "Alba — județ",
+      "local_namespace": "harta-notelor:county-slug",
+      "identifiers": [
+        {
+          "rule": "county-slug",
+          "source": "rows",
+          "extractor": {
+            "type": "json_pointer",
+            "pointer": "/county_rows/0/slug"
+          }
+        }
+      ]
+    }
+  ],
+  "relationships": []
+}

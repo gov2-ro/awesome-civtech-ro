@@ -119,3 +119,44 @@ The Python 3.12 test results and the build results are in the activity entry of 
 - Civia: a county is only text on the page. A county for each slug needs one request per page (not done: bulk crawl is out of scope).
 - Routes read in script code did not run. Their addresses are `declared`. A browser check stays unchecked.
 - `orase-digitale` and `orase-vii` slugs depend on names. `ciulei` must not treat them as SIRUTA keys.
+
+## Batch I2
+
+[Brief](briefs/site-structure-batch-i2.md) · requests 35 to 37 of the [journal](site-structure-batch-i/requests.jsonl)
+
+The owner raised the body cap for one exact URL (spec section 8). The engine now takes `--max-body URL BYTES`.
+The batch read the two pages that batch I cut at 2 MiB, once each. Neither page was truncated.
+
+| Request | Status | Bytes | `max_bytes` | Truncated |
+| --- | ---: | ---: | ---: | --- |
+| `https://romaniainteractiva.ro/robots.txt` | 200 | 124 | none | no |
+| `https://romaniainteractiva.ro/locale/` (`romania-in-puncte`) | 200 | 2,115,832 | 2,500,000 | no |
+| `https://romaniainteractiva.ro/harta-notelor/` (`harta-notelor`) | 200 | 8,151,144 | 9,000,000 | no |
+
+Three requests in total, one of them the robots file. Only the two page rows carry `max_bytes`.
+
+### Triage
+
+| Slug | Grain | Route | SIRUTA | Recipe |
+| --- | --- | --- | --- | --- |
+| `harta-notelor` | locality | yes (declared from script code): `#{locality_slug}`, `#jud-{county_slug}`; the page also has `#reg-{region}`, `#sc-{school_code}` and compare `#a~b` | no | `harta-notelor.json` |
+| `romania-in-puncte` | locality | no. The only fragment is the map mode (`#primar`, `#cl`, `#cj`, `#difcl`, `#difcj`, `#pcj`). A locality opens by search or click without a URL change. | no | none |
+
+### Table for `ciulei`
+
+| Template | Key | SIRUTA in the slug list | Coverage counts (rows, with SIRUTA, with county, slugs in more than one county) | Observed or declared | Parameters | Note |
+| --- | --- | --- | --- | --- | --- | --- |
+| `https://romaniainteractiva.ro/harta-notelor/#{locality_slug}` | `harta-notelor:locality-slug` | no | 3,130; 0; 3,130; 0 | declared: script code (`slug`, `fromSlug`, `norm`) and the array `D.U`, read in the live page; the route did not run | fragment: `norm(name + " " + county)` with hyphens, for example `abrud-alba` | The slug holds the county, so it is unique. 255 locality names occur in more than one county. `D.U` has 3,130 rows: name, county, lat, lng, flag. |
+| `https://romaniainteractiva.ro/harta-notelor/#jud-{county_slug}` | `harta-notelor:county-slug` | no | 42 keys; 0; 42; 0 | declared: same code | fragment: `jud-` and the county name, normalised | No county code. |
+| `https://romaniainteractiva.ro/locale/` (no per-locality route) | none | no | 13,447 localities (V), 3,181 units (U), 3,187 election units (N); 0; 3,181 units with county; 267 unit names in more than one county | observed: data block read in full | `#{mode}` is the map mode, not a locality | Use as a name list only. Never derive SIRUTA from it. |
+
+The page `harta-notelor` also has a school route (`#sc-{school_code}`). The recipe does not declare it, and no school value is kept.
+The data fields at positions 4 and 5 of a `romania-in-puncte` row are numbers (1 to 374,737 and -1 to 385,439) that the page code does not read. They are not SIRUTA (assumed from the range and from the code).
+The page `romania-in-puncte` shows names of mayors and candidates. The evidence keeps none of them: it keeps counts, field types, the mode ids and router code.
+
+### Checks
+
+- The 26-recipe set replays to 26 projects, 86 records (82 before) and 89 proposed pairs (as before); 0 conflicts, 0 sample gaps. `profile_structure.py --check` passes.
+- The new recipe alone replays to 1 project, 4 records, 0 proposals.
+- The engine tests: 64 in `test_profile_structure.py` (8 new).
+

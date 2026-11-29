@@ -1,0 +1,75 @@
+{
+  "provenance": {
+    "source": "https://romaniainteractiva.ro/locale/",
+    "observed_at": "2026-11-29T11:02:08.829330+00:00",
+    "source_body_sha256": "e3369f3754a227a72a82a5fa2b8f786bcd43a42412cc5ad5476680c1800d2025",
+    "retained_text_sha256": "e3369f3754a227a72a82a5fa2b8f786bcd43a42412cc5ad5476680c1800d2025",
+    "source_snapshot": null,
+    "http_status": 200,
+    "extraction": "Counts and field types of the embedded data block, the mode ids and the exact router code. Names, parties, votes, candidates and population values excluded."
+  },
+  "payload": {
+    "counts": {
+      "localities_V": 13447,
+      "units_U": 3181,
+      "election_units_N": 3187,
+      "county_keys_J": 42,
+      "rows_with_siruta": 0,
+      "rows_with_county_U": 3181,
+      "unit_names_in_more_than_one_county": 267
+    },
+    "field_types": {
+      "U": [
+        "name:str",
+        "county_index:int",
+        "kind:str(m|o|c)",
+        "population:int"
+      ],
+      "V": [
+        "name:str",
+        "lat_e3:int",
+        "lng_e3:int",
+        "unit_index_U:int",
+        "int (1 to 374737; the page code does not read it; not a SIRUTA)",
+        "int (-1 to 385439; the page code does not read it; not a SIRUTA)",
+        "election_unit_index_N:int"
+      ],
+      "N": "election row of an unit: party and result fields (types str,str,int,int,str,int,int,str,int); values not kept"
+    },
+    "data_keys": [
+      "J",
+      "U",
+      "V",
+      "N",
+      "PCJ",
+      "PT",
+      "NM",
+      "DT"
+    ],
+    "mode_ids": [
+      "primar",
+      "cl",
+      "cj",
+      "difcl",
+      "difcj",
+      "pcj"
+    ],
+    "excerpts": [
+      {
+        "start": 2089488,
+        "end": 2089940,
+        "text": "function setMode(id){\n  MODE=MODES.find(m=>m.id===id)||MODES[0];\n  tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.id==='t-'+MODE.id));\n  document.getElementById('mtitle').textContent=MODE.title;\n  document.getElementById('mdesc').textContent=MODE.desc;\n  legend(); draw();\n  try{history.replaceState(null,'','#'+MODE.id);}catch(e){}\n}\nnew ResizeObserver(resize).observe(cv);\nsetMode((location.hash||'').slice(1)||'primar');"
+      },
+      {
+        "start": 2083635,
+        "end": 2083769,
+        "text": "cv.addEventListener('click',e=>{const r=cv.getBoundingClientRect(),i=nearest(e.clientX-r.left,e.clientY-r.top); if(i>=0) select(i);});"
+      },
+      {
+        "start": 2088566,
+        "end": 2088628,
+        "text": "function pick(i){res.hidden=true; q.value=V[i][0]; select(i);}"
+      }
+    ]
+  }
+}

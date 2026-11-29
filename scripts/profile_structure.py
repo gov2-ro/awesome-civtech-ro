@@ -16,7 +16,8 @@ from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit
 from xml.etree.ElementTree import ParseError
 
 from common import PUBLIC_ROOT, forbidden, load_catalogue
-from structure_discovery import Transport, inferred_patterns, origin, safe_url, signals
+from collect_docs import HARD_MAX_BYTES
+from structure_discovery import MAX_BODY, Transport, inferred_patterns, origin, safe_url, signals
 from structure_state import (StructureError, begin, check, evidence, finding, finish, key,
                              load, locked, now, project, read, require, save)
 
@@ -113,7 +114,8 @@ def document_link(url):
     return bool(re.search(r'llms(?:-full)?\.txt$|(?:openapi|swagger)(?:\.json|\.ya?ml)?$|api-guide\.md$|/(?:api|docs|api-docs|cum-lucram|metodologie|date-deschise)$|/ai/index\.json$', path))
 
 
-def run_project(store, out, slug, url, transport, budget=20, offline=False, probes=()):
+def run_project(store, out, slug, url, transport, budget=20, offline=False, probes=(), max_body=None):
+    max_body = max_body or {}
     p = project(store, slug, url)
     attempt = begin(store, slug, budget, 'retained' if offline else 'mixed')
     transport.attempt = attempt
@@ -134,7 +136,7 @@ def run_project(store, out, slug, url, transport, budget=20, offline=False, prob
             if target in seen:
                 continue
             seen.add(target)
-            response = transport.fetch(target)
+            response = transport.fetch(target, max_bytes=max_body.get(safe_url(target)))
             p['checks'].append(dict(attempt=attempt['id'], url=target, outcome=response['outcome'], reason=response.get('reason', '')))
             if response['outcome'] != 'observed':
                 reasons.append(response.get('reason') or response['outcome'])
@@ -230,6 +232,8 @@ def parser():
     p.add_argument('--import-saved', nargs=3, action='append', default=[], metavar=('SLUG','URL','FILE'))
     p.add_argument('--saved-at')
     p.add_argument('--probe', nargs=2, action='append', default=[], metavar=('SLUG','URL'))
+    p.add_argument('--max-body', nargs=2, action='append', default=[], metavar=('URL','BYTES'),
+                   help='raise the body cap for this exact URL only (2 MiB to 10,000,000 bytes); repeatable')
     p.add_argument('--max-requests', type=int, default=20)
     p.add_argument('--total-requests', type=int, default=100)
     return p
@@ -250,6 +254,11 @@ def main(argv=None):
             require(1 <= args.max_requests <= 100 and 1 <= args.total_requests <= 100, 'Request budgets must be between 1 and 100.')
             require(not (args.offline and args.probe), 'An API probe cannot run in offline mode.')
             selected = args.only.split(',') if args.only else []
+            max_body = {}
+            for url, size in args.max_body:
+                require(size.isdigit() and MAX_BODY <= int(size) <= HARD_MAX_BYTES,
+                        f'--max-body needs a size from {MAX_BODY} to {HARD_MAX_BYTES} bytes.')
+                max_body[safe_url(url)] = int(size)
             catalogue = {e['slug']: e for e in load_catalogue(PUBLIC_ROOT)}
             require(bool(selected or args.seed_pilot or args.import_saved), 'Select explicit catalogue slugs or import evidence.')
             require(all(s in catalogue for s in selected), 'Unknown catalogue slug.')
@@ -276,7 +285,7 @@ def main(argv=None):
                 transport = Transport(store, lambda: save(store, out), total_budget=args.total_requests)
                 for slug in dict.fromkeys(selected):
                     run_project(store, out, slug, catalogue[slug]['url'], transport, args.max_requests, args.offline,
-                                [url for s, url in args.probe if s == slug])
+                                [url for s, url in args.probe if s == slug], max_body)
                     attempt = store['attempts'][-1]
                     print(f"{slug}: {attempt['outcome']}; {attempt['requests_used']}/{attempt['request_budget']} requests")
                 save(store, out)

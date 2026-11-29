@@ -1,0 +1,55 @@
+{
+  "provenance": {
+    "source": "https://romaniainteractiva.ro/harta-notelor/",
+    "observed_at": "2026-11-29T11:02:10.920732+00:00",
+    "source_body_sha256": "671f0bc7e2b2fa3a0270ecdef9f210c4300b7209ceae5380eb980a29e03a251f",
+    "retained_text_sha256": "671f0bc7e2b2fa3a0270ecdef9f210c4300b7209ceae5380eb980a29e03a251f",
+    "source_snapshot": null,
+    "http_status": 200,
+    "extraction": "Row count, county count, slug collisions and three locality rows of the embedded array D.U (position 0 name, 1 county, 2 lat, 3 lng, 4 flag). Slug computed with the page function norm. No school, grade or coordinate value kept."
+  },
+  "payload": {
+    "header_comment": "D.U rows: [name, county, lat, lng, flag]; no SIRUTA field; D.JUD has 42 county keys, D.REG 8 region keys",
+    "counts": {
+      "rows": 3130,
+      "rows_with_siruta": 0,
+      "rows_with_county": 3130,
+      "distinct_slugs": 3130,
+      "slugs_in_more_than_one_county": 0,
+      "names_in_more_than_one_county": 255,
+      "county_keys": 42,
+      "region_keys": 8
+    },
+    "rows": [
+      {
+        "name": "Abrud",
+        "county": "Alba",
+        "slug": "abrud-alba"
+      },
+      {
+        "name": "Aiud",
+        "county": "Alba",
+        "slug": "aiud-alba"
+      },
+      {
+        "name": "Albac",
+        "county": "Alba",
+        "slug": "albac-alba"
+      }
+    ],
+    "county_rows": [
+      {
+        "name": "Alba",
+        "slug": "jud-alba"
+      },
+      {
+        "name": "Arad",
+        "slug": "jud-arad"
+      },
+      {
+        "name": "Argeș",
+        "slug": "jud-arges"
+      }
+    ]
+  }
+}

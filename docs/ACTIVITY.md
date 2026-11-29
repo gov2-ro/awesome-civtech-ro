@@ -1,5 +1,22 @@
 # Activity
 
+## 2026-11-29 — Structure batch I2: size exception and two large pages (Sonnet run)
+
+**Done**
+- Engine: `Transport.fetch(url, robots=True, max_bytes=None)` and `profile_structure.py --max-body URL BYTES` (repeatable). The value is 2 MiB to `collect_docs.HARD_MAX_BYTES` (10,000,000). It covers the exact URL only, not a redirect target. The journal row of such a request has `max_bytes`. `--import-saved` keeps 2 MiB. Eight new tests; `test_profile_structure.py` runs 64 tests (56 before).
+- Live: 3 GET requests, all HTTP 200 (robots.txt 124 bytes; `/locale/` 2,115,832 bytes with `max_bytes` 2,500,000; `/harta-notelor/` 8,151,144 bytes with `max_bytes` 9,000,000). Neither page was truncated. The sizes match the measure of 2026-11-23 to the byte.
+- `harta-notelor`: fragment routes `#{locality_slug}` (norm of name and county; 3,130 rows, 3,130 distinct slugs, 0 SIRUTA, 3,130 with county, 0 slugs in more than one county, 255 names in more than one county), `#jud-{county_slug}` (42), also `#reg-`, `#sc-{school_code}` and `#a~b` (compare). New recipe `harta-notelor.json`: 2 collections, 3 patterns, 4 record references. The 26-recipe set replays to 86 records and 89 proposed pairs; 0 conflicts, 0 sample gaps.
+- `romania-in-puncte`: the only fragment is the map mode (`#primar`, `#cl`, `#cj`, `#difcl`, `#difcj`, `#pcj`). A locality opens by search or click, with no URL. The data has 13,447 localities, 3,181 units, 3,187 election units; no SIRUTA; every unit has a county; 267 unit names occur in more than one county. No recipe.
+
+**Hard**
+- The spec section 8 already carried the exception; no spec change.
+- A recipe pointer for a template with a prefix (`#jud-{county_slug}`) passes the recipe check.
+
+**Decided** (assumed; no owner answer)
+- Assumed: a page with a fragment route that reads from script code, and no browser run, has the basis `declared`, as in batch I.
+- Assumed: `romania-in-puncte` needs no recipe: it has neither a locality route nor a SIRUTA list.
+- Assumed: the fetch used the engine `Transport` directly, not `run_project`, to avoid the llms.txt and sitemap requests of the project run. Cost of the alternative: up to 4 more requests.
+
 ## 2026-11-29 — Handover: per-UAT links for `ciulei`, structure batch I (Opus review)
 
 **Done**

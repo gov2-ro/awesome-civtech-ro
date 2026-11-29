@@ -1,0 +1,50 @@
+{
+  "provenance": {
+    "source": "https://romaniainteractiva.ro/harta-notelor/",
+    "observed_at": "2026-11-29T11:02:10.920732+00:00",
+    "source_body_sha256": "671f0bc7e2b2fa3a0270ecdef9f210c4300b7209ceae5380eb980a29e03a251f",
+    "retained_text_sha256": "671f0bc7e2b2fa3a0270ecdef9f210c4300b7209ceae5380eb980a29e03a251f",
+    "source_snapshot": null,
+    "http_status": 200,
+    "extraction": "Exact excerpts: slug function, hash reader, hash writers and listeners. No script execution. The school branch holds only the code of the template, no school value."
+  },
+  "payload": {
+    "excerpts": [
+      {
+        "start": 8060756,
+        "end": 8060859,
+        "text": "const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();\n"
+      },
+      {
+        "start": 8062348,
+        "end": 8062559,
+        "text": "const slug=e=>e.t==='ro'?'romania':e.t==='reg'?'reg-'+norm(e.id).replace(/ /g,'-'):e.t==='jud'?'jud-'+norm(e.id).replace(/ /g,'-'):e.t==='loc'?norm(U[e.id][0]+' '+U[e.id][1]).replace(/ /g,'-'):'sc-'+S[e.id][2];\n"
+      },
+      {
+        "start": 8062559,
+        "end": 8063005,
+        "text": "function fromSlug(s){if(s==='romania')return E('ro');if(s.startsWith('reg-')){const r=Object.keys(D.REG).find(r=>slug(E('reg',r))===s);return r?E('reg',r):null}\n  if(s.startsWith('jud-')){const j=Object.keys(D.JUD).find(j=>slug(E('jud',j))===s);return j?E('jud',j):null}\n  if(s.startsWith('sc-')){const i=S.findIndex(x=>x[2]===s.slice(3));return i>=0?E('sc',i):null}\n  const u=U.findIndex((x,i)=>slug(E('loc',i))===s);return u>=0?E('loc',u):null}"
+      },
+      {
+        "start": 8099076,
+        "end": 8099179,
+        "text": "try{const h='#'+slug(e);if(location.hash!==h){LASTH=h.slice(1);history.pushState(null,'',h)}}catch(_){}"
+      },
+      {
+        "start": 8102466,
+        "end": 8102585,
+        "text": "try{const h='#'+CMP.map(slug).join('~');if(location.hash!==h){LASTH=h.slice(1);history.pushState(null,'',h)}}catch(_){}"
+      },
+      {
+        "start": 8105698,
+        "end": 8106025,
+        "text": "function fromHash(){try{const h=decodeURIComponent(location.hash.slice(1));if(!h)return;if(h===LASTH)return;const es=h.split('~').map(fromSlug).filter(Boolean);if(!es.length)return;\n  open(es[0]);const t=es[0].t;const more=es.slice(1).filter(e=>e.t===t).slice(0,3);if(more.length){CMP=[es[0],...more];showCompare()}}catch(e){}}"
+      },
+      {
+        "start": 8106040,
+        "end": 8106263,
+        "text": "addEventListener('hashchange',fromHash);addEventListener('popstate',()=>{LASTH='';if(!location.hash){CMP=[];document.body.classList.remove('found');$('report').hidden=true;q.value='';document.title=TITLE0}else fromHash()});"
+      }
+    ]
+  }
+}

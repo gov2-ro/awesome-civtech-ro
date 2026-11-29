@@ -11,6 +11,7 @@ from urllib.error import URLError
 
 import profile_structure as runner
 from structure_discovery import Transport, RobotsPolicy, inferred_patterns, signals, safe_url, MAX_BODY
+from collect_docs import HARD_MAX_BYTES
 from structure_state import StructureError, begin, blank, check, evidence, finding, finish, load, project, save, seed_pilot
 
 
@@ -156,6 +157,61 @@ class Engine(unittest.TestCase):
         r = self.transport.fetch('https://example.test/large')
         self.assertTrue(r['truncated'])
         self.assertEqual(r['bytes'], MAX_BODY)
+
+    def test_default_cap_stays_two_mebibytes_and_logs_no_exception(self):
+        self.assertEqual(MAX_BODY, 2*1024*1024)
+        self.mapped(large=Response(body='x'*(MAX_BODY+5)))
+        r = self.transport.fetch('https://example.test/large')
+        self.assertTrue(r['truncated'])
+        self.assertNotIn('max_bytes', r)
+
+    def test_larger_cap_reads_the_whole_body_and_is_logged(self):
+        self.mapped(large=Response(body='x'*(MAX_BODY+5)))
+        r = self.transport.fetch('https://example.test/large', max_bytes=MAX_BODY+100)
+        self.assertFalse(r['truncated'])
+        self.assertEqual(r['bytes'], MAX_BODY+5)
+        self.assertEqual(r['max_bytes'], MAX_BODY+100)
+        self.assertEqual(self.store['requests'][-1]['max_bytes'], MAX_BODY+100)
+        self.assertNotIn('max_bytes', self.store['requests'][0], 'the robots row has no exception')
+
+    def test_larger_cap_still_truncates_above_its_value(self):
+        self.mapped(large=Response(body='x'*(MAX_BODY+50)))
+        r = self.transport.fetch('https://example.test/large', max_bytes=MAX_BODY+10)
+        self.assertTrue(r['truncated'])
+        self.assertEqual(r['bytes'], MAX_BODY+10)
+
+    def test_hard_maximum_is_accepted(self):
+        self.mapped(small=Response(body='ok'))
+        self.assertEqual(self.transport.fetch('https://example.test/small', max_bytes=HARD_MAX_BYTES)['bytes'], 2)
+
+    def test_cap_outside_the_range_is_an_error_without_a_request(self):
+        for bad in (HARD_MAX_BYTES+1, MAX_BODY-1, 0, True, '3000000'):
+            with self.assertRaises(ValueError):
+                self.transport.fetch('https://example.test/small', max_bytes=bad)
+        self.assertEqual(self.opener.calls, [])
+
+    def test_exception_does_not_cover_a_redirect_target(self):
+        self.mapped(start=Response(302, location='/large'), large=Response(body='x'*(MAX_BODY+5)))
+        r = self.transport.fetch('https://example.test/start', max_bytes=MAX_BODY+100)
+        self.assertTrue(r['truncated'])
+        self.assertNotIn('max_bytes', r)
+
+    def test_cli_exception_applies_to_the_exact_url_only(self):
+        self.mapped(a=Response(body='<html></html>', kind='text/html'))
+        big = 'x'*(MAX_BODY+5)
+        self.opener.mapping['https://example.test/llms.txt'] = Response(body=big)
+        runner.run_project(self.store, self.root, 'alpha', 'https://example.test/a', self.transport, budget=12,
+                           max_body={'https://example.test/a': MAX_BODY+100})
+        rows = {r['url']: r for r in self.store['requests']}
+        self.assertEqual(rows['https://example.test/a']['max_bytes'], MAX_BODY+100)
+        self.assertNotIn('max_bytes', rows['https://example.test/llms.txt'])
+
+    def test_cli_rejects_bad_max_body(self):
+        for size in ('1000', str(HARD_MAX_BYTES+1), 'abc'):
+            with redirect_stderr(io.StringIO()):
+                code = runner.main(['--out', str(self.root/'o'), '--only', 'transparenta-eu', '--offline',
+                                    '--max-body', 'https://example.test/a', size])
+            self.assertEqual(code, 1)
 
     def test_credential_query_is_not_logged(self):
         r = self.transport.fetch('https://example.test/?api_key=do-not-copy')

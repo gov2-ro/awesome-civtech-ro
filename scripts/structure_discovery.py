@@ -12,7 +12,7 @@ from html.parser import HTMLParser
 from urllib.parse import parse_qsl, quote, urlencode, urljoin, urlsplit, urlunsplit
 
 from common import forbidden, forbidden_rows
-from collect_docs import wire_url
+from collect_docs import HARD_MAX_BYTES, wire_url
 from structure_state import StructureError, now, require
 
 AGENT = 'CivTech-Structure/1.0'
@@ -110,7 +110,11 @@ class Transport:
         self.persist()
         return row
 
-    def fetch(self, url, robots=True):
+    def fetch(self, url, robots=True, max_bytes=None):
+        """GET one URL. `max_bytes` raises the body cap for this exact URL only, not for a redirect target."""
+        if max_bytes is not None and not (isinstance(max_bytes, int) and not isinstance(max_bytes, bool)
+                                          and MAX_BODY <= max_bytes <= HARD_MAX_BYTES):
+            raise ValueError(f'max_bytes must be an integer from {MAX_BODY} to {HARD_MAX_BYTES}')
         try:
             url = safe_url(url)
         except (StructureError, ValueError):
@@ -150,17 +154,21 @@ class Transport:
             # Persist an unfinished dispatch before the network operation.
             row = self.event(url, True, 'error', 'dispatch-not-completed')
             location, body = None, ''
+            # The exception covers the requested URL only; a redirect target keeps the default cap.
+            limit = max_bytes if max_bytes and hop == 0 else MAX_BODY
+            if limit != MAX_BODY:
+                row['max_bytes'] = limit
             try:
                 try:
                     response = self.opener.open(urllib.request.Request(wire_url(url), headers={'User-Agent': AGENT}), timeout=20)
                 except urllib.error.HTTPError as exc:
                     response = exc
                 with response:
-                    raw = response.read(MAX_BODY + 1)
+                    raw = response.read(limit + 1)
                     row.update(status=response.code, content_type=response.headers.get('Content-Type', '').split(';')[0],
-                               bytes=min(len(raw), MAX_BODY), truncated=len(raw) > MAX_BODY, reason='',
-                               body_sha256=hashlib.sha256(raw[:MAX_BODY]).hexdigest())
-                    body = raw[:MAX_BODY].decode('utf-8-sig', 'replace')
+                               bytes=min(len(raw), limit), truncated=len(raw) > limit, reason='',
+                               body_sha256=hashlib.sha256(raw[:limit]).hexdigest())
+                    body = raw[:limit].decode('utf-8-sig', 'replace')
                     location = response.headers.get('Location')
                 status = row['status']
                 row['outcome'] = ('blocked' if status in {401, 403, 429} else 'redirect' if status in {301, 302, 303, 307, 308}
