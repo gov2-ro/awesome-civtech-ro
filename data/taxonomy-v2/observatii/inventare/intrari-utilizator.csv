@@ -460,3 +460,11 @@ coada-registrul-comertului,staff_fte,range,,https://stefatorus.github.io/onrc-an
 coada-registrul-comertului,triage,checkbox,,https://stefatorus.github.io/onrc-analiza-big-data-amanari/,/input_candidates/6,control-html-candidat
 coada-registrul-comertului,start,range,,https://stefatorus.github.io/onrc-analiza-big-data-amanari/,/input_candidates/7,control-html-candidat
 coada-registrul-comertului,art3,,Transfer Art. III,https://stefatorus.github.io/onrc-analiza-big-data-amanari/,/input_candidates/8,control-html-candidat
+tabela-gara-de-nord,pe-toggle,checkbox,,https://tabelagn.online/,/input_candidates/0,control-html-candidat
+tabela-gara-de-nord,date,date,,https://tabelagn.online/,/input_candidates/1,control-html-candidat
+tabela-gara-de-nord,train,text,ex. 1636,https://tabelagn.online/,/input_candidates/2,control-html-candidat
+tabela-gara-de-nord,station,search,ex. Brașov,https://tabelagn.online/,/input_candidates/3,control-html-candidat
+tabela-gara-de-nord,from,time,,https://tabelagn.online/,/input_candidates/4,control-html-candidat
+tabela-gara-de-nord,to,time,,https://tabelagn.online/,/input_candidates/5,control-html-candidat
+tabela-gara-de-nord,board,,,https://tabelagn.online/,/input_candidates/6,control-html-candidat
+tabela-gara-de-nord,f-switch,checkbox,,https://tabelagn.online/,/input_candidates/7,control-html-candidat

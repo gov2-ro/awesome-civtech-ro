@@ -12585,6 +12585,67 @@
       ]
     },
     {
+      "slug": "tabela-gara-de-nord",
+      "url": "https://tabelagn.online/",
+      "state": "documentatie-gasita",
+      "inventory_completeness": "neanalizat",
+      "pages": [
+        {
+          "url": "https://tabelagn.online/",
+          "final_url": "https://tabelagn.online/",
+          "http_status": 200,
+          "fetched_at": "2026-12-02T15:10:37.232919+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "pagina",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Gara de Nord București – sosiri și plecări live",
+          "sections": [],
+          "sha256": "7ca62a002e289ac3677ca209388a2da536a9c6ffa6da79fdd040543a3afee8ce",
+          "snapshot": "pagini/ccc350103cee171f2331a9ed.json",
+          "text_chars": 3120
+        },
+        {
+          "url": "https://tabelagn.online/llms.txt",
+          "final_url": "https://tabelagn.online/llms.txt",
+          "http_status": 404,
+          "fetched_at": "2026-12-02T15:10:37.576282+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "llms",
+          "scope": "proiect"
+        },
+        {
+          "url": "https://tabelagn.online/cum",
+          "final_url": "https://tabelagn.online/cum",
+          "http_status": 200,
+          "fetched_at": "2026-12-02T15:10:37.831538+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "despre",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Cum funcționează Tabela Gara de Nord",
+          "sections": [
+            {
+              "kind": "despre",
+              "heading": "Cum funcționează Tabela Gara de Nord",
+              "url": "https://tabelagn.online/cum"
+            },
+            {
+              "kind": "metodologie",
+              "heading": "Metodologie, pe scurt",
+              "url": "https://tabelagn.online/cum"
+            }
+          ],
+          "sha256": "b3bd9dcb6b33a374beada07e8bb458dacd42e01ebc87947e721441bbdd2b0cea",
+          "snapshot": "pagini/4c0cbba48a81330f23163efd.json",
+          "text_chars": 6895
+        }
+      ]
+    },
+    {
       "slug": "tech-and-tonic",
       "url": "https://techandtonic.ro/",
       "state": "documentatie-gasita",

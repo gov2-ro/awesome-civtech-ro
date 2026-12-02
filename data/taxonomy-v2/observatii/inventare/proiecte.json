@@ -11960,6 +11960,146 @@
         "Inventar parțial. Controalele HTML și tipurile observate nu definesc întregul model de date.",
         "Nu s-a verificat un dicționar sau o schemă de date în această trecere."
       ]
+    },
+    {
+      "slug": "tabela-gara-de-nord",
+      "nume": "Tabela Gara de Nord",
+      "stare": "propunere",
+      "completitudine": "partial",
+      "scop": "Sosiri și plecări live în Gara de Nord, citite de pe tabela CFR",
+      "permite": [
+        "Monitorizează",
+        "Caută și consultă",
+        "Analizează date",
+        "Primește alerte"
+      ],
+      "formate_catalogate": [
+        "Vizualizare de date"
+      ],
+      "baza_descrierii": {
+        "tabel": "intrari.csv",
+        "slug": "tabela-gara-de-nord"
+      },
+      "intrari_utilizator": [
+        {
+          "nume": "pe-toggle",
+          "rol": "control-utilizator",
+          "tip_control_html": "checkbox",
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://tabelagn.online/",
+            "sha256": "7ca62a002e289ac3677ca209388a2da536a9c6ffa6da79fdd040543a3afee8ce",
+            "sha256_lista_controale": "6d3c2362e938fea66ffab6896629e79aca8a7232e322d1fdfcf9e14ece71533d",
+            "pointer_snapshot": "/input_candidates/0",
+            "snapshot": "documentare/pagini/ccc350103cee171f2331a9ed.json"
+          }
+        },
+        {
+          "nume": "date",
+          "rol": "control-utilizator",
+          "tip_control_html": "date",
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://tabelagn.online/",
+            "sha256": "7ca62a002e289ac3677ca209388a2da536a9c6ffa6da79fdd040543a3afee8ce",
+            "sha256_lista_controale": "6d3c2362e938fea66ffab6896629e79aca8a7232e322d1fdfcf9e14ece71533d",
+            "pointer_snapshot": "/input_candidates/1",
+            "snapshot": "documentare/pagini/ccc350103cee171f2331a9ed.json"
+          }
+        },
+        {
+          "nume": "train",
+          "rol": "control-utilizator",
+          "tip_control_html": "text",
+          "descriere": "ex. 1636",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://tabelagn.online/",
+            "sha256": "7ca62a002e289ac3677ca209388a2da536a9c6ffa6da79fdd040543a3afee8ce",
+            "sha256_lista_controale": "6d3c2362e938fea66ffab6896629e79aca8a7232e322d1fdfcf9e14ece71533d",
+            "pointer_snapshot": "/input_candidates/2",
+            "snapshot": "documentare/pagini/ccc350103cee171f2331a9ed.json"
+          }
+        },
+        {
+          "nume": "station",
+          "rol": "control-utilizator",
+          "tip_control_html": "search",
+          "descriere": "ex. Brașov",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://tabelagn.online/",
+            "sha256": "7ca62a002e289ac3677ca209388a2da536a9c6ffa6da79fdd040543a3afee8ce",
+            "sha256_lista_controale": "6d3c2362e938fea66ffab6896629e79aca8a7232e322d1fdfcf9e14ece71533d",
+            "pointer_snapshot": "/input_candidates/3",
+            "snapshot": "documentare/pagini/ccc350103cee171f2331a9ed.json"
+          }
+        },
+        {
+          "nume": "from",
+          "rol": "control-utilizator",
+          "tip_control_html": "time",
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://tabelagn.online/",
+            "sha256": "7ca62a002e289ac3677ca209388a2da536a9c6ffa6da79fdd040543a3afee8ce",
+            "sha256_lista_controale": "6d3c2362e938fea66ffab6896629e79aca8a7232e322d1fdfcf9e14ece71533d",
+            "pointer_snapshot": "/input_candidates/4",
+            "snapshot": "documentare/pagini/ccc350103cee171f2331a9ed.json"
+          }
+        },
+        {
+          "nume": "to",
+          "rol": "control-utilizator",
+          "tip_control_html": "time",
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://tabelagn.online/",
+            "sha256": "7ca62a002e289ac3677ca209388a2da536a9c6ffa6da79fdd040543a3afee8ce",
+            "sha256_lista_controale": "6d3c2362e938fea66ffab6896629e79aca8a7232e322d1fdfcf9e14ece71533d",
+            "pointer_snapshot": "/input_candidates/5",
+            "snapshot": "documentare/pagini/ccc350103cee171f2331a9ed.json"
+          }
+        },
+        {
+          "nume": "board",
+          "rol": "control-utilizator",
+          "tip_control_html": null,
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://tabelagn.online/",
+            "sha256": "7ca62a002e289ac3677ca209388a2da536a9c6ffa6da79fdd040543a3afee8ce",
+            "sha256_lista_controale": "6d3c2362e938fea66ffab6896629e79aca8a7232e322d1fdfcf9e14ece71533d",
+            "pointer_snapshot": "/input_candidates/6",
+            "snapshot": "documentare/pagini/ccc350103cee171f2331a9ed.json"
+          }
+        },
+        {
+          "nume": "f-switch",
+          "rol": "control-utilizator",
+          "tip_control_html": "checkbox",
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://tabelagn.online/",
+            "sha256": "7ca62a002e289ac3677ca209388a2da536a9c6ffa6da79fdd040543a3afee8ce",
+            "sha256_lista_controale": "6d3c2362e938fea66ffab6896629e79aca8a7232e322d1fdfcf9e14ece71533d",
+            "pointer_snapshot": "/input_candidates/7",
+            "snapshot": "documentare/pagini/ccc350103cee171f2331a9ed.json"
+          }
+        }
+      ],
+      "surse_structurate": [],
+      "campuri_din_surse": 0,
+      "lacune": [
+        "Inventar parțial. Controalele HTML și tipurile observate nu definesc întregul model de date.",
+        "Nu s-a verificat un dicționar sau o schemă de date în această trecere."
+      ]
     }
   ]
 }

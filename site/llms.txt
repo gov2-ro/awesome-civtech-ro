@@ -1,10 +1,10 @@
 # CivTech România
 
 > Colecție curatoriată de proiecte civic tech, organizații și resurse din România: instrumente civice, date deschise
-> și proiecte de bună guvernare. 144 proiecte, 16 organizații, 13 resurse, 27 analize și investigații.
+> și proiecte de bună guvernare. 145 proiecte, 16 organizații, 13 resurse, 27 analize și investigații.
 
 Fiecare intrare are o pagină proprie la https://civtech.gov2.ro/<tip>/<slug>/ (tip: proiect, organizatie, resursa, publicatie). Starea
-(activ, offline, arhivat) vine dintr-o verificare automată a site-ului; ultima verificare: 2026-11-28. Textele sunt în
+(activ, offline, arhivat) vine dintr-o verificare automată a site-ului; ultima verificare: 2026-12-02. Textele sunt în
 limba română. Datele sunt reutilizabile conform EUPL v1.2.
 
 ## Date
@@ -160,6 +160,7 @@ limba română. Datele sunt reutilizabile conform EUPL v1.2.
 - [România, loc cu loc](https://civtech.gov2.ro/proiect/biografia-localitatii/): Biografia statistică a fiecărei localități, din seriile INS TEMPO. Site: https://mariuscomper.uk/biografia-localitatii/
 - [România în viața ta](https://civtech.gov2.ro/proiect/romania-in-viata-ta/): Cum s-a schimbat România de la data nașterii tale, în grafice cu date oficiale. Site: https://inviatamea.ro/
 - [Satul care se stinge](https://civtech.gov2.ro/proiect/satul-care-se-stinge/): Câți locuitori a pierdut fiecare sat între recensămintele din 2011 și 2021. Site: https://satulcaresestinge.ro/
+- [Tabela Gara de Nord](https://civtech.gov2.ro/proiect/tabela-gara-de-nord/): Sosiri și plecări live în Gara de Nord, citite de pe tabela CFR. Site: https://tabelagn.online/
 - [Unde ți-ar fi bine să locuiești?](https://civtech.gov2.ro/proiect/unde-locuiesc/): Compară opt orașe după populație și legături feroviare directe. Site: https://mariuscomper.uk/unde-locuiesc/
 - [Unde locuiesc românii?](https://civtech.gov2.ro/proiect/unde-locuiesc-romanii/): Date despre populație, pe hartă. Site: https://unde.geo-spatial.org/
 - [Vocea Cartierului Tău](https://civtech.gov2.ro/proiect/vocea-cartierului-tau/): Sesizarea și urmărirea problemelor din cartier. Site: https://vocea-cartierului-tau.ro/
