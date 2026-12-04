@@ -62,6 +62,7 @@ A later version can return the answer for the projects that offer an API or an M
 ## 4. Principles
 
 1. **Catalogue facts only.** The index holds accepted facts: entries `acceptat`, cards `acceptat`, selectors `confirmat` of groups `revizuit`, providers `acceptat`, relations `acceptat`, aliases and example questions `acceptat`. A `propus` row never reaches the index.
+   The index also carries generated observations about an accepted entry, which no person accepts one by one: the site status, the dates `since` and `updated`, the `score` (from `observatii/profil.csv`) and the inventory keywords (from `observatii/inventare/`). They are the same values that the public site shows. A result names them as observations, with the check date.
 2. **No model.** The server and the build never call a model. The same question and the same generation give the same result.
 3. **No upstream call in version 1.** The server requests one address only: the published index.
 4. **Every project is equal.** No code names a project. Each behaviour comes from catalogue data. This also holds for the owner's own projects.
@@ -232,7 +233,7 @@ All four tools are read-only (`readOnlyHint` true, `destructiveHint` false, `ide
 |---|---|
 | `question` | Text; optional when a filter is present. |
 | `topic`, `variable`, `provider` | One id each, from `list_vocabulary`. |
-| `access` | `web`, `fisier`, `api`, `api-cheie` or `mcp`: only entries with such a recipe item. |
+| `access` | `web`, `fisier`, `api`, `api-cheie`, `la-cerere` or `mcp`: only entries with such a recipe item. |
 | `kind` | `proiect`, `organizatie`, `resursa` or `publicatie`. |
 | `live_only` | `true` removes archived and offline entries. Default `false`. |
 | `limit` | 1 to 20; default 5. |
@@ -257,7 +258,7 @@ An unknown or hidden slug gives `error` / `unknown_slug`, with the same message 
 One item for each known way to reach the data of an entry:
 
 ```
-{ "kind": "web" | "fisier" | "api" | "api-cheie" | "mcp",
+{ "kind": "web" | "fisier" | "api" | "api-cheie" | "la-cerere" | "mcp",
   "url": "…", "dataset": "S001" | "", "label": "…",
   "basis": "declarat" | "observat" | "editorial" | "legatura",
   "automatedAccess": "permis" | "interzis" | "necunoscut",
@@ -274,6 +275,9 @@ Sources, in this order:
 - `interzis` when `common.forbidden(url)` returns a row; `reason` carries the `motiv` and the date. The check runs for the item's URL and for the entry's `url`.
 - `permis` only when a card states `api` (open, no key) or `fisier` and the host is not listed.
 - `necunoscut` in every other case. `api-cheie` adds the warning that the person needs a key from the project.
+- `la-cerere` (a card whose data the provider gives on request) has `automatedAccess: interzis` when the host is listed, and `necunoscut` otherwise; the message says that the person must ask the project. Its `url` can be empty.
+
+The kinds are the codes of the list `acces_set` in `valori.csv`, plus `mcp`. A new code of that list becomes a new kind with no change of this contract name.
 
 Baby INA does not test an address. The recipe says what the catalogue recorded and when.
 
@@ -298,6 +302,7 @@ The `instructions` text, in English, states:
 - The file rotates to `.1` at `INA_LOG_MAX_BYTES`.
 - The notice, added to the instructions when the log is on: "This server records every accepted tool call (arguments and the returned project ids) to improve the catalogue. The record holds no IP address or client identity; the hosting platform's access logs may keep connection metadata for a limited time. Do not send personal or confidential information."
 - The log is the source of new aliases and example questions (`sursa=jurnal`). A person reads it; no script promotes a logged question.
+- The log file is not published and not committed. A question from it becomes public only as a row of `intrebari.csv` that a person wrote and the owner accepted (open decision O6).
 
 ## 8. Checks (`validate.py`)
 
@@ -377,6 +382,7 @@ The set is small and its author also wrote this spec: the numbers are a regressi
 | 5 | The code lives in this repository: the index build in `scripts/`, the server in `ina/`. |
 | 6 | The hosted server logs the calls, with the notice of section 7. |
 | 7 | The designer drafts the evaluation set; the owner reviews it. |
+| 8 | Opt-out for the author of a project: `clasificare_stare=ascuns`. The entry leaves the site and the index; the row stays in the public repository. Reported by the session `baby-ina-evanghelist` on 2026-12-04 as the owner's decision. The channels are the GitHub issues and the Sheet. |
 
 Designer's change after the plan: a broad question returns `ok` with `refine` and the warning `broad_question`, not a separate status `needs_clarification`.
 Reason: a long list of projects does no harm, and a clarification step needs choices that the catalogue cannot always give. Cost: the client must read the warning.
@@ -390,6 +396,7 @@ Reason: a long list of projects does no harm, and a clarification step needs cho
 | O3 | Acceptance of the drafted aliases and example questions. | In bulk after a reading in the Sheet or in the CSV, as for the 140 entries of the cutover; then one by one for new rows. |
 | O4 | Default of `find_projects` `kind`. | All four sections. Publications can answer a question too. |
 | O5 | The missing or untyped `api:` and `mcp:` links (section 3.1). | The builder reports candidates; the owner decides each change of `intrari.csv`. |
+| O6 | Is the call log ever published? | No. Section 7 says so. If the owner wants a public sample later, the notice of section 7 must change first, and only calls made after that change can be published. |
 
 ## Appendix A. Method of the counts
 
