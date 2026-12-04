@@ -1,5 +1,13 @@
 # Activity
 
+## 2026-12-04 — Baby INA post-alpha review queued
+
+**Done** — Added six open checks to the [backlog](BACKLOG.md#baby-ina-post-alpha-review).
+
+**Hard** — The offline probe cannot measure client advice, refresh behaviour or service latency.
+
+**Decided** — Run those checks against the first working build. The logging review needs one hosted day of observations.
+
 ## 2026-12-04 — Baby INA implementation handoff
 
 **Done**
