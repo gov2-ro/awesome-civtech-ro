@@ -1,5 +1,23 @@
 # Activity
 
+## 2026-12-05 — Baby INA: links from the owner and 27 proposed questions
+
+**Done**
+- The owner gave the `monitorul-ai` MCP endpoint: `mcp:https://monitorul.ai/mcp/server` (it replaces `/mcp`, which is a page).
+- `ins-gov2` has `api:https://ins.gov2.ro/api.html` and `mcp:https://api-ins.gov2.ro/mcp`. The owner named four addresses and asked for a check. The lead fetched each one once: `api.html` is the documentation page, `/mcp` answers 405 to GET (a POST-only endpoint), `mcp-connect.html` is the setup guide, and `https://api-ins.gov2.ro/api/` answers 404.
+- `insseption`: the reference page in `linkuri` has the role `api:` (owner's decision).
+- 27 new example questions, Q348 to Q374, `propus`, for 16 projects with fewer than 2 accepted questions.
+- Index at reference date 2026-12-04: generation `3cb8ffb123ff`, 340 accepted example questions, 518 aliases. Evaluation: answer 41/41, none 4/4, hidden 2/2, broad 3/3. Pilot: P11 and P12 give `no_match`.
+
+**Hard**
+- A drafter wrote 33 questions. A word-overlap check against the evaluation set removed 4 (close to A21, A23, A24). The lead removed 2 more that go beyond the catalogue text.
+- `bani-pierduti` has no description, so it has no question.
+- The P09 key of the routing pilot says that `insseption` has no typed API address. This is no longer true.
+
+**Decided**
+- The 27 questions stay `propus`. Reason: only the owner sets `acceptat`, and the owner did not read these rows. Cost: the 16 projects keep one question, or none, in the index until then.
+- `lista-firme`, `banii-nostri` and `statul-meu` keep no `api:` link. Reason: the only address on record is an example call with an identifier. Cost: the index shows only their web page.
+
 ## 2026-12-05 — Baby INA: owner's decisions and the accepted build
 
 Report: section 15 of [`reports/baby-ina-build.md`](reports/baby-ina-build.md). A second chunk on branch `baby-ina-build`, after the commit `1280fa2`.
