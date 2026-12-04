@@ -1,0 +1,516 @@
+tinta,alias,limba,stare,nota
+format:api,REST API,en,propus,termen englez
+format:api,web service,en,propus,termen englez
+format:api,acces prin API,ro,propus,expresie uzuală
+format:api,interfață de programare,ro,propus,extindere abreviere
+format:articol,news article,en,propus,termen englez
+format:articol,articol de presă,ro,propus,sinonim uzual
+format:articol,știre,ro,propus,termen conex uzual
+format:colectie,directory,en,propus,termen englez
+format:colectie,arhivă,ro,propus,termen conex uzual
+format:colectie,catalog,ro,propus,sinonim uzual
+format:curs,training course,en,propus,termen englez
+format:curs,workshop,en,propus,termen englez
+format:curs,atelier de lucru,ro,propus,sinonim uzual
+format:curs,curs online,ro,propus,sinonim uzual
+format:formular,web form,en,propus,termen englez
+format:formular,formular online,ro,propus,sinonim uzual
+format:ghid,handbook,en,propus,termen englez
+format:ghid,how-to,en,propus,termen englez
+format:ghid,ghid practic,ro,propus,expresie uzuală
+format:ghid,îndrumar,ro,propus,sinonim uzual
+format:ghid,manual,ro,propus,sinonim uzual
+format:harta,mapping,en,propus,termen englez
+format:harta,cartografiere,ro,propus,termen conex uzual
+format:harta,hartă interactivă,ro,propus,sinonim uzual
+format:harta,hărți,ro,propus,formă de plural
+format:joc-test,quiz,en,propus,termen englez
+format:joc-test,serious game,en,propus,termen englez
+format:joc-test,joc educativ,ro,propus,sinonim uzual
+format:joc-test,test interactiv,ro,propus,sinonim uzual
+format:raport,study,en,propus,termen englez
+format:raport,raport de cercetare,ro,propus,sinonim uzual
+format:raport,studiu,ro,propus,sinonim uzual
+format:registru,database,en,propus,termen englez
+format:registru,bază de date,ro,propus,sinonim uzual
+format:registru,registru public,ro,propus,sinonim uzual
+format:set-date,downloadable data,en,propus,termen englez
+format:set-date,dataset,ro,propus,termen englez folosit în română
+format:set-date,date descărcabile,ro,propus,expresie uzuală
+format:vizualizare,dashboard,en,propus,termen englez
+format:vizualizare,data viz,en,propus,abreviere engleză
+format:vizualizare,grafice și diagrame,ro,propus,expresie uzuală
+format:vizualizare,tablou de bord,ro,propus,sinonim uzual
+functie:advocacy,lobbying,en,propus,termen englez
+functie:advocacy,influențarea politicilor publice,ro,propus,expresie uzuală
+functie:advocacy,lobby civic,ro,propus,sinonim uzual
+functie:advocacy,susținerea cauzelor,ro,propus,sinonim uzual
+functie:alerte,notifications,en,propus,termen englez
+functie:alerte,avertizări,ro,propus,sinonim uzual
+functie:alerte,notificări,ro,propus,sinonim uzual
+functie:analiza,data analysis,en,propus,termen englez
+functie:analiza,analiză de date,ro,propus,sinonim uzual
+functie:cautare,căutare,ro,propus,sinonim uzual
+functie:cerere-informatii,FOI request,en,propus,termen englez
+functie:cerere-informatii,freedom of information request,en,propus,termen englez
+functie:cerere-informatii,cerere 544,ro,propus,expresie uzuală
+functie:cerere-informatii,cerere de informații publice,ro,propus,sinonim uzual
+functie:comparare,benchmarking,en,propus,termen englez
+functie:comparare,ranking,en,propus,termen englez
+functie:comparare,clasament,ro,propus,termen conex uzual
+functie:donatii,fundraising,en,propus,termen englez
+functie:donatii,donație online,ro,propus,sinonim uzual
+functie:donatii,strângere de fonduri,ro,propus,expresie uzuală
+functie:generare-documente,document generator,en,propus,termen englez
+functie:generare-documente,completare formulare,ro,propus,sinonim uzual
+functie:generare-documente,generator de documente,ro,propus,sinonim uzual
+functie:invatare,training,en,propus,termen englez
+functie:invatare,tutorial,ro,propus,termen uzual
+functie:mentorat,coaching,ro,propus,termen englez folosit în română
+functie:mentorat,îndrumare personală,ro,propus,sinonim uzual
+functie:monitorizare,tracking,en,propus,termen englez
+functie:monitorizare,urmărire,ro,propus,sinonim uzual
+functie:petitii,sign a petition,en,propus,termen englez
+functie:petitii,campanie de semnături,ro,propus,expresie uzuală
+functie:petitii,petiție online,ro,propus,sinonim uzual
+functie:sesizare,complaint,en,propus,termen englez
+functie:sesizare,plângere,ro,propus,sinonim uzual
+functie:sesizare,reclamație,ro,propus,sinonim uzual
+functie:sesizare,sesizare cetățenească,ro,propus,expresie uzuală
+functie:verificare,validarea informațiilor,ro,propus,sinonim uzual
+functie:verificare,verificare de surse,ro,propus,expresie uzuală
+functie:verificare-fapte,fact check,en,propus,termen englez
+functie:verificare-fapte,verificarea afirmațiilor,ro,propus,sinonim uzual
+functie:verificare-fapte,verificarea faptelor,ro,propus,sinonim uzual
+furnizor:aep,Autoritatea Electorală Permanentă,ro,propus,extindere abreviere
+furnizor:agerpres,Agenția Națională de Presă,ro,propus,extindere abreviere
+furnizor:anaf,Agenția Națională de Administrare Fiscală,ro,propus,extindere abreviere
+furnizor:anosr,Alianța Națională a Organizațiilor Studențești,ro,propus,extindere abreviere
+furnizor:banca-mondiala,World Bank,en,propus,termen englez
+furnizor:bec,Biroul Electoral Central,ro,propus,extindere abreviere
+furnizor:eurostat,EU statistical office,en,propus,termen englez
+furnizor:eurostat,oficiul european de statistică,ro,propus,descriere din nume
+furnizor:guvernul-romaniei,Guvernul Român,ro,propus,variantă de denumire
+furnizor:ins,Institutul Național de Statistică,ro,propus,extindere abreviere
+furnizor:mdlpa,Ministerul Dezvoltării,ro,propus,formă scurtă
+furnizor:ministerul-finantelor,MF,ro,propus,abreviere
+furnizor:ministerul-finantelor,Ministerul de Finanțe,ro,propus,denumire informală
+furnizor:ministerul-justitiei,Ministerul de Justiție,ro,propus,denumire informală
+furnizor:ministerul-justitiei,MJ,ro,propus,abreviere
+furnizor:monitorul-oficial,MO,ro,propus,abreviere
+furnizor:onrc,Oficiul Național al Registrului Comerțului,ro,propus,extindere abreviere
+furnizor:onrc,Registrul Comerțului,ro,propus,formă scurtă
+furnizor:openstreetmap,OSM,en,propus,abreviere
+furnizor:seap-sicap,SICAP,ro,propus,abreviere din identificator
+furnizor:seap-sicap,Sistemul Electronic de Achiziții Publice,ro,propus,extindere abreviere
+furnizor:senatul-romaniei,Senat,ro,propus,formă scurtă
+institutie:anaf,tax authority,en,propus,termen englez
+institutie:anaf,administrația fiscală,ro,propus,sinonim uzual
+institutie:anaf,fiscul,ro,propus,denumire uzuală
+institutie:instanta,instanțe de judecată,ro,propus,formă de plural
+institutie:instanta,judecătorie,ro,propus,tip frecvent
+institutie:instanta,tribunal,ro,propus,sinonim uzual
+institutie:institutie-ue,European institutions,en,propus,termen englez
+institutie:institutie-ue,instituții europene,ro,propus,sinonim uzual
+institutie:institutie-ue,organisme UE,ro,propus,sinonim uzual
+institutie:parlament,legislature,en,propus,termen englez
+institutie:parlament,Camera Deputaților,ro,propus,componentă a parlamentului
+institutie:parlament,forul legislativ,ro,propus,sinonim uzual
+institutie:primarie,city hall,en,propus,termen englez
+institutie:primarie,autorități locale,ro,propus,sinonim uzual
+institutie:primarie,consiliu local,ro,propus,termen conex uzual
+institutie:primarie,primărie,ro,propus,sinonim uzual
+institutie:scoala,school,en,propus,termen englez
+institutie:scoala,liceu,ro,propus,tip frecvent
+institutie:scoala,școală,ro,propus,sinonim uzual
+institutie:scoala,universitate,ro,propus,tip frecvent
+scop:acces-servicii,acces la servicii publice,ro,propus,sinonim uzual
+scop:acces-servicii,servicii pentru cetățeni,ro,propus,expresie uzuală
+scop:anticoruptie,fight against corruption,en,propus,termen englez
+scop:anticoruptie,anticorupție,ro,propus,sinonim uzual
+scop:anticoruptie,lupta împotriva corupției,ro,propus,expresie uzuală
+scop:aparare-drepturi,luptă pentru drepturi,ro,propus,expresie uzuală
+scop:aparare-drepturi,protecția drepturilor,ro,propus,sinonim uzual
+scop:educatie,formare,ro,propus,sinonim uzual
+scop:educatie,instruire,ro,propus,sinonim uzual
+scop:participare,civic engagement,en,propus,termen englez
+scop:participare,implicare civică,ro,propus,sinonim uzual
+scop:participare,participare cetățenească,ro,propus,sinonim uzual
+scop:pregatire-riscuri,disaster preparedness,en,propus,termen englez
+scop:pregatire-riscuri,pregătire pentru dezastre,ro,propus,sinonim uzual
+scop:pregatire-riscuri,situații de urgență,ro,propus,termen conex uzual
+scop:responsabilizare,accountability,en,propus,termen englez
+scop:responsabilizare,răspundere publică,ro,propus,sinonim uzual
+scop:responsabilizare,tragere la răspundere,ro,propus,expresie uzuală
+scop:sprijin-organizatii,NGO support,en,propus,termen englez
+scop:sprijin-organizatii,finanțare ONG,ro,propus,sinonim uzual
+scop:sprijin-organizatii,sprijin pentru ONG,ro,propus,sinonim uzual
+scop:sustenabilitate-presa,media sustainability,en,propus,termen englez
+scop:sustenabilitate-presa,finanțarea presei,ro,propus,sinonim uzual
+scop:sustenabilitate-presa,sustenabilitate media,ro,propus,sinonim uzual
+scop:transparenta,openness,en,propus,termen englez
+scop:transparenta,transparență instituțională,ro,propus,expresie uzuală
+subiect:acces-informatii,freedom of information,en,propus,termen englez
+subiect:acces-informatii,dreptul la informare,ro,propus,sinonim uzual
+subiect:acces-informatii,informații de interes public,ro,propus,termen juridic uzual
+subiect:achizitii-publice,procurement,en,propus,termen englez
+subiect:achizitii-publice,public tenders,en,propus,termen englez
+subiect:achizitii-publice,contracte publice,ro,propus,expresie uzuală
+subiect:achizitii-publice,licitații publice,ro,propus,sinonim uzual
+subiect:active-publice,state property,en,propus,termen englez
+subiect:active-publice,imobile de stat,ro,propus,expresie uzuală
+subiect:active-publice,patrimoniu public,ro,propus,sinonim uzual
+subiect:active-publice,proprietăți publice,ro,propus,sinonim uzual
+subiect:activitate-parlamentara,activitate legislativă,ro,propus,sinonim uzual
+subiect:activitate-parlamentara,dezbateri parlamentare,ro,propus,expresie uzuală
+subiect:administratie-publica,public sector,en,propus,termen englez
+subiect:administratie-publica,administrație de stat,ro,propus,sinonim uzual
+subiect:administratie-publica,birocrație,ro,propus,termen uzual
+subiect:afaceri-europene,EU affairs,en,propus,termen englez
+subiect:afaceri-europene,politici europene,ro,propus,sinonim uzual
+subiect:afaceri-europene,Uniunea Europeană,ro,propus,termen conex uzual
+subiect:alegeri,rezultatele alegerilor,ro,propus,expresie uzuală
+subiect:alegeri,scrutin,ro,propus,sinonim uzual
+subiect:amenintari-hibride,hybrid warfare,en,propus,termen englez
+subiect:amenintari-hibride,atac hibrid,ro,propus,expresie uzuală
+subiect:amenintari-hibride,război hibrid,ro,propus,sinonim uzual
+subiect:aparare,military,en,propus,termen englez
+subiect:aparare,apărare națională,ro,propus,sinonim uzual
+subiect:aparare,armată,ro,propus,termen conex uzual
+subiect:bacalaureat,high school graduation exam,en,propus,termen englez
+subiect:bacalaureat,BAC,ro,propus,abreviere
+subiect:bacalaureat,examen de bacalaureat,ro,propus,sinonim uzual
+subiect:buget,state budget,en,propus,termen englez
+subiect:buget,buget local,ro,propus,expresie uzuală
+subiect:buget,bugetul statului,ro,propus,sinonim uzual
+subiect:calitate-aer,air pollution,en,propus,termen englez
+subiect:calitate-aer,poluare atmosferică,ro,propus,sinonim uzual
+subiect:calitate-aer,poluarea aerului,ro,propus,sinonim uzual
+subiect:cetatenie,nationality,en,propus,termen englez
+subiect:cetatenie,dobândirea cetățeniei,ro,propus,expresie uzuală
+subiect:cetatenie,naționalitate,ro,propus,sinonim uzual
+subiect:companii-de-stat,SOEs,en,propus,abreviere engleză
+subiect:companii-de-stat,întreprinderi publice,ro,propus,sinonim uzual
+subiect:companii-de-stat,regii autonome,ro,propus,termen conex uzual
+subiect:comunitati-teritoriu,local communities,en,propus,termen englez
+subiect:comunitati-teritoriu,comunitate locală,ro,propus,sinonim uzual
+subiect:comunitati-teritoriu,dezvoltare teritorială,ro,propus,expresie uzuală
+subiect:condamnari,persoane condamnate,ro,propus,expresie uzuală
+subiect:condamnari,sentințe,ro,propus,sinonim uzual
+subiect:coruptie,bribery,en,propus,termen englez
+subiect:coruptie,mită,ro,propus,termen conex uzual
+subiect:coruptie,spagă,ro,propus,expresie populară
+subiect:cultura,artă,ro,propus,termen conex uzual
+subiect:cultura,patrimoniu cultural,ro,propus,termen conex uzual
+subiect:cutremure,seismic activity,en,propus,termen englez
+subiect:cutremure,activitate seismică,ro,propus,expresie uzuală
+subiect:cutremure,seisme,ro,propus,sinonim uzual
+subiect:date-deschise,open government data,en,propus,termen englez
+subiect:date-deschise,date în format deschis,ro,propus,sinonim uzual
+subiect:date-deschise,date publice reutilizabile,ro,propus,expresie uzuală
+subiect:date-personale,privacy,en,propus,termen englez
+subiect:date-personale,date cu caracter personal,ro,propus,termen juridic uzual
+subiect:date-personale,GDPR,ro,propus,regulament conex
+subiect:date-personale,protecția datelor,ro,propus,sinonim uzual
+subiect:democratie,regim democratic,ro,propus,sinonim uzual
+subiect:democratie,valori democratice,ro,propus,expresie uzuală
+subiect:deseuri,waste management,en,propus,termen englez
+subiect:deseuri,gestionarea deșeurilor,ro,propus,expresie uzuală
+subiect:deseuri,gunoi,ro,propus,termen popular
+subiect:deseuri,reciclare,ro,propus,termen conex uzual
+subiect:dezinformare,misinformation,en,propus,termen englez
+subiect:dezinformare,fake news,ro,propus,termen englez folosit în română
+subiect:dezinformare,manipulare informațională,ro,propus,sinonim uzual
+subiect:dezinformare,știri false,ro,propus,sinonim uzual
+subiect:dezvoltare-ong,NGO capacity building,en,propus,termen englez
+subiect:dezvoltare-ong,capacitate organizațională,ro,propus,sinonim uzual
+subiect:dezvoltare-ong,consolidare ONG,ro,propus,expresie uzuală
+subiect:digitalizare,digital transformation,en,propus,termen englez
+subiect:digitalizare,informatizare,ro,propus,sinonim uzual
+subiect:digitalizare,transformare digitală,ro,propus,sinonim uzual
+subiect:drept-justitie,legal rights,en,propus,termen englez
+subiect:drept-justitie,justiție,ro,propus,formă scurtă
+subiect:drept-justitie,sistem judiciar,ro,propus,sinonim uzual
+subiect:drepturile-omului,civil liberties,en,propus,termen englez
+subiect:drepturile-omului,drepturi fundamentale,ro,propus,sinonim uzual
+subiect:drepturile-omului,libertăți fundamentale,ro,propus,sinonim uzual
+subiect:economie-munca,labour market,en,propus,termen englez
+subiect:economie-munca,economie,ro,propus,formă scurtă
+subiect:economie-munca,piața muncii,ro,propus,expresie uzuală
+subiect:educatie-civica,civics,en,propus,termen englez
+subiect:educatie-civica,cultură civică,ro,propus,sinonim uzual
+subiect:educatie-civica,educație cetățenească,ro,propus,sinonim uzual
+subiect:educatie-cultura,cultură și educație,ro,propus,ordine inversă
+subiect:educatie-cultura,educație și artă,ro,propus,sinonim uzual
+subiect:energie,electricitate,ro,propus,termen conex uzual
+subiect:energie,energie electrică,ro,propus,sinonim uzual
+subiect:energie,surse de energie,ro,propus,expresie uzuală
+subiect:finantare-politica,campaign finance,en,propus,termen englez
+subiect:finantare-politica,party funding,en,propus,termen englez
+subiect:finantare-politica,finanțare electorală,ro,propus,sinonim uzual
+subiect:finantare-politica,finanțarea partidelor,ro,propus,sinonim uzual
+subiect:finante-publice,public spending,en,propus,termen englez
+subiect:finante-publice,cheltuieli publice,ro,propus,expresie uzuală
+subiect:finante-publice,finanțe de stat,ro,propus,sinonim uzual
+subiect:firme,companii private,ro,propus,sinonim uzual
+subiect:firme,întreprinderi,ro,propus,sinonim uzual
+subiect:firme,societăți comerciale,ro,propus,termen juridic uzual
+subiect:fiscalitate,taxes,en,propus,termen englez
+subiect:fiscalitate,impozite,ro,propus,sinonim uzual
+subiect:fiscalitate,sistem fiscal,ro,propus,sinonim uzual
+subiect:fiscalitate,taxe și impozite,ro,propus,expresie uzuală
+subiect:guvernare-democratie,good governance,en,propus,termen englez
+subiect:guvernare-democratie,guvernanță,ro,propus,sinonim uzual
+subiect:guvernare-democratie,guvernare,ro,propus,formă scurtă
+subiect:infrastructura-digitala,broadband,en,propus,termen englez
+subiect:infrastructura-digitala,bandă largă,ro,propus,termen conex uzual
+subiect:infrastructura-digitala,rețele de comunicații,ro,propus,sinonim uzual
+subiect:infrastructura-locala,infrastructură urbană,ro,propus,sinonim uzual
+subiect:infrastructura-locala,utilități publice,ro,propus,expresie uzuală
+subiect:integritate-publica,public ethics,en,propus,termen englez
+subiect:integritate-publica,conflict de interese,ro,propus,termen conex uzual
+subiect:integritate-publica,etică publică,ro,propus,sinonim uzual
+subiect:inteligenta-artificiala,AI policy,en,propus,termen englez
+subiect:inteligenta-artificiala,inteligență artificială,ro,propus,extindere abreviere
+subiect:inteligenta-artificiala,învățare automată,ro,propus,termen conex uzual
+subiect:interfete-programare,APIs,en,propus,abreviere engleză
+subiect:interfete-programare,API-uri,ro,propus,abreviere
+subiect:interfete-programare,interfață API,ro,propus,sinonim uzual
+subiect:invatamant,educație școlară,ro,propus,sinonim uzual
+subiect:invatamant,sistem educațional,ro,propus,sinonim uzual
+subiect:investitii-publice,capital investment,en,propus,termen englez
+subiect:investitii-publice,investiții de stat,ro,propus,sinonim uzual
+subiect:investitii-publice,proiecte de investiții,ro,propus,expresie uzuală
+subiect:jurnalism,jurnalism de investigație,ro,propus,tip frecvent
+subiect:jurnalism,ziaristică,ro,propus,sinonim uzual
+subiect:legea-544-2001,FOI law,en,propus,termen englez
+subiect:legea-544-2001,legea accesului la informații,ro,propus,denumire uzuală
+subiect:legea-544-2001,legea transparenței,ro,propus,denumire uzuală
+subiect:legislatie,laws and regulations,en,propus,termen englez
+subiect:legislatie,acte normative,ro,propus,termen juridic uzual
+subiect:legislatie,legi,ro,propus,sinonim uzual
+subiect:locuire,condiții de locuit,ro,propus,expresie uzuală
+subiect:locuire,locuințe,ro,propus,sinonim uzual
+subiect:media-informare,news media,en,propus,termen englez
+subiect:media-informare,mass-media,ro,propus,sinonim uzual
+subiect:media-informare,știri,ro,propus,termen uzual
+subiect:mediu,environment,en,propus,termen englez
+subiect:mediu,ecologie,ro,propus,sinonim uzual
+subiect:mediu,mediu înconjurător,ro,propus,sinonim uzual
+subiect:mediu,poluare,ro,propus,termen conex uzual
+subiect:mediu-energie,ecologie și energie,ro,propus,sinonim uzual
+subiect:migratie,immigration,en,propus,termen englez
+subiect:migratie,imigrare,ro,propus,termen conex uzual
+subiect:migratie,migrare,ro,propus,sinonim uzual
+subiect:migratie,refugiați,ro,propus,termen conex uzual
+subiect:ocupare-cariere,jobs,en,propus,termen englez
+subiect:ocupare-cariere,cariere profesionale,ro,propus,expresie uzuală
+subiect:ocupare-cariere,locuri de muncă,ro,propus,sinonim uzual
+subiect:paduri-arbori,deforestation,en,propus,termen conex englez
+subiect:paduri-arbori,forestry,en,propus,termen englez
+subiect:paduri-arbori,păduri,ro,propus,formă de plural
+subiect:paduri-arbori,silvicultură,ro,propus,termen conex uzual
+subiect:partide-politice,political party,en,propus,termen englez
+subiect:partide-politice,formațiuni politice,ro,propus,sinonim uzual
+subiect:partide-politice,partide,ro,propus,formă scurtă
+subiect:populatie,demographics,en,propus,termen englez
+subiect:populatie,demografie,ro,propus,sinonim uzual
+subiect:populatie,recensământ,ro,propus,termen conex uzual
+subiect:presa-independenta,free press,en,propus,termen englez
+subiect:presa-independenta,media independentă,ro,propus,sinonim uzual
+subiect:presa-independenta,presă liberă,ro,propus,sinonim uzual
+subiect:proceduri-judiciare,court cases,en,propus,termen englez
+subiect:proceduri-judiciare,dosare judiciare,ro,propus,sinonim uzual
+subiect:proceduri-judiciare,procese în instanță,ro,propus,expresie uzuală
+subiect:protectie-sociala,social welfare,en,propus,termen englez
+subiect:protectie-sociala,asistență socială,ro,propus,sinonim uzual
+subiect:protectie-sociala,incluziune socială,ro,propus,expresie uzuală
+subiect:reprezentanti-alesi,elected officials,en,propus,termen englez
+subiect:reprezentanti-alesi,aleși,ro,propus,formă scurtă
+subiect:reprezentanti-alesi,demnitari,ro,propus,sinonim uzual
+subiect:reprezentanti-alesi,parlamentari,ro,propus,termen uzual
+subiect:sanatate,public health,en,propus,termen englez
+subiect:sanatate,sănătate publică,ro,propus,expresie uzuală
+subiect:sanatate,sistem sanitar,ro,propus,sinonim uzual
+subiect:sanatate-mintala,mental wellbeing,en,propus,termen englez
+subiect:sanatate-mintala,sănătate psihică,ro,propus,sinonim uzual
+subiect:sanatate-mintala,suport psihologic,ro,propus,termen conex uzual
+subiect:securitate-cibernetica,cyber security,en,propus,grafie englezească
+subiect:securitate-cibernetica,atacuri cibernetice,ro,propus,termen conex uzual
+subiect:securitate-cibernetica,securitate informatică,ro,propus,sinonim uzual
+subiect:securitate-rezilienta,reziliență societală,ro,propus,expresie uzuală
+subiect:securitate-rezilienta,securitate națională,ro,propus,sinonim uzual
+subiect:servicii-medicale,medical care,en,propus,termen englez
+subiect:servicii-medicale,asistență medicală,ro,propus,sinonim uzual
+subiect:servicii-medicale,spitale,ro,propus,termen conex uzual
+subiect:situatie-sociala,social situation,en,propus,termen englez
+subiect:situatie-sociala,nivel de trai,ro,propus,expresie uzuală
+subiect:situatie-sociala,probleme sociale,ro,propus,sinonim uzual
+subiect:societate-civila,NGOs,en,propus,termen englez
+subiect:societate-civila,ONG-uri,ro,propus,sinonim uzual
+subiect:societate-civila,organizații neguvernamentale,ro,propus,extindere abreviere
+subiect:societate-digitala,era digitală,ro,propus,expresie uzuală
+subiect:societate-digitala,lumea digitală,ro,propus,sinonim uzual
+subiect:sondaje,public opinion,en,propus,termen englez
+subiect:sondaje,surveys,en,propus,termen englez
+subiect:sondaje,barometru de opinie,ro,propus,sinonim uzual
+subiect:sondaje,studii de opinie,ro,propus,sinonim uzual
+subiect:statistica,statistical data,en,propus,termen englez
+subiect:statistica,date statistice,ro,propus,sinonim uzual
+subiect:statistica,indicatori statistici,ro,propus,expresie uzuală
+subiect:tehnologia-informatiei,ICT,en,propus,abreviere engleză
+subiect:tehnologia-informatiei,informatică,ro,propus,sinonim uzual
+subiect:tehnologia-informatiei,IT,ro,propus,abreviere
+subiect:violenta-gen,domestic violence,en,propus,termen englez
+subiect:violenta-gen,violență domestică,ro,propus,sinonim uzual
+subiect:violenta-gen,violență împotriva femeilor,ro,propus,expresie uzuală
+subiect:violenta-gen,violență în familie,ro,propus,expresie uzuală
+subiect:voluntariat,volunteer,en,propus,termen englez
+subiect:voluntariat,muncă voluntară,ro,propus,sinonim uzual
+subiect:voluntariat,voluntari,ro,propus,termen conex uzual
+subiect:vot,vote,en,propus,termen englez
+subiect:vot,secții de votare,ro,propus,expresie uzuală
+subiect:vot,votare,ro,propus,sinonim uzual
+tehnologie:ai,LLM,en,propus,abreviere engleză
+tehnologie:ai,machine learning,en,propus,termen englez
+tehnologie:ai,IA,ro,propus,abreviere
+tehnologie:aplicatie-mobila,mobile app,en,propus,termen englez
+tehnologie:aplicatie-mobila,aplicație pentru telefon,ro,propus,sinonim uzual
+tehnologie:aplicatie-mobila,app mobil,ro,propus,termen uzual
+tehnologie:mcp,Model Context Protocol,en,propus,extindere abreviere
+tehnologie:mcp,conector MCP,ro,propus,expresie uzuală
+tehnologie:mcp,protocol MCP,ro,propus,sinonim uzual
+tehnologie:retea-de-senzori,IoT sensors,en,propus,termen englez
+tehnologie:retea-de-senzori,senzori,ro,propus,sinonim uzual
+tehnologie:retea-de-senzori,stații de măsurare,ro,propus,sinonim uzual
+variabila:alegatori-inscrisi,registered voters,en,propus,termen englez
+variabila:alegatori-inscrisi,corp electoral,ro,propus,sinonim uzual
+variabila:alegatori-inscrisi,număr de alegători,ro,propus,sinonim uzual
+variabila:alegatori-lista-permanenta,permanent electoral roll,en,propus,termen englez
+variabila:alegatori-lista-permanenta,înscriși în LEP,ro,propus,abreviere
+variabila:alegatori-lista-permanenta,lista electorală permanentă,ro,propus,extindere abreviere
+variabila:alegatori-prezenti,number of voters,en,propus,termen englez
+variabila:alegatori-prezenti,număr de votanți,ro,propus,sinonim uzual
+variabila:alegatori-prezenti,votanți,ro,propus,sinonim uzual
+variabila:autoritate-contractanta,contracting authority,en,propus,termen englez
+variabila:autoritate-contractanta,achizitor public,ro,propus,sinonim uzual
+variabila:autoritate-contractanta,instituția contractantă,ro,propus,sinonim uzual
+variabila:beneficiar-fonduri-publice,public funds recipient,en,propus,termen englez
+variabila:beneficiar-fonduri-publice,beneficiar de finanțare publică,ro,propus,sinonim uzual
+variabila:beneficiar-fonduri-publice,destinatar al fondurilor,ro,propus,sinonim uzual
+variabila:capitaluri-proprii,equity,en,propus,termen englez
+variabila:capitaluri-proprii,fonduri proprii,ro,propus,sinonim uzual
+variabila:casatorii,marriages,en,propus,termen englez
+variabila:casatorii,mariaje,ro,propus,sinonim uzual
+variabila:casatorii,număr de căsătorii,ro,propus,sinonim uzual
+variabila:cifra-afaceri,revenue,en,propus,termen englez
+variabila:cifra-afaceri,turnover,en,propus,termen englez
+variabila:cifra-afaceri,volumul afacerilor,ro,propus,sinonim uzual
+variabila:co2,carbon dioxide,en,propus,termen englez
+variabila:co2,dioxid de carbon,ro,propus,extindere formulă
+variabila:cod-caen,NACE code,en,propus,echivalent european
+variabila:cod-caen,CAEN,ro,propus,abreviere
+variabila:cod-caen,cod activitate economică,ro,propus,sinonim uzual
+variabila:coordonate-geografice,latitude longitude,en,propus,termen englez
+variabila:coordonate-geografice,coordonate GPS,ro,propus,sinonim uzual
+variabila:coordonate-geografice,latitudine și longitudine,ro,propus,extindere denumire
+variabila:cpv,common procurement vocabulary,en,propus,extindere abreviere
+variabila:cpv,vocabular comun achiziții,ro,propus,extindere abreviere
+variabila:cui,tax ID,en,propus,termen englez
+variabila:cui,cod fiscal,ro,propus,sinonim uzual
+variabila:cui,cod unic de identificare,ro,propus,extindere abreviere
+variabila:datorii,total debt,en,propus,termen englez
+variabila:datorii,obligații totale,ro,propus,sinonim uzual
+variabila:datorii,total datorii,ro,propus,sinonim uzual
+variabila:deficit-bugetar,budget deficit,en,propus,termen englez
+variabila:deficit-bugetar,deficit de buget,ro,propus,sinonim uzual
+variabila:deficit-bugetar,deficit public,ro,propus,sinonim uzual
+variabila:divorturi,divorces,en,propus,termen englez
+variabila:divorturi,desfacerea căsătoriei,ro,propus,sinonim uzual
+variabila:divorturi,număr de divorțuri,ro,propus,sinonim uzual
+variabila:donatie-partid,party donation,en,propus,termen englez
+variabila:donatie-partid,contribuție la partid,ro,propus,sinonim uzual
+variabila:donatie-partid,donație politică,ro,propus,sinonim uzual
+variabila:grup-politic,parliamentary group,en,propus,termen englez
+variabila:grup-politic,formațiune parlamentară,ro,propus,sinonim uzual
+variabila:grup-politic,grup parlamentar,ro,propus,sinonim uzual
+variabila:grupa-de-varsta,age group,en,propus,termen englez
+variabila:grupa-de-varsta,categorie de vârstă,ro,propus,sinonim uzual
+variabila:grupa-de-varsta,clasă de vârstă,ro,propus,sinonim uzual
+variabila:judet,county,en,propus,termen englez
+variabila:judet,cod județ,ro,propus,sinonim uzual
+variabila:judet,denumire județ,ro,propus,sinonim uzual
+variabila:localitate,locality,en,propus,termen englez
+variabila:localitate,nume localitate,ro,propus,sinonim uzual
+variabila:localitate,oraș sau comună,ro,propus,expresie uzuală
+variabila:locuinte,housing stock,en,propus,termen englez
+variabila:locuinte,fond de locuințe,ro,propus,sinonim uzual
+variabila:locuinte,număr de locuințe,ro,propus,sinonim uzual
+variabila:lungime-drumuri,road length,en,propus,termen englez
+variabila:lungime-drumuri,drumuri publice,ro,propus,expresie uzuală
+variabila:lungime-drumuri,rețea rutieră,ro,propus,sinonim uzual
+variabila:numar-salariati,number of employees,en,propus,termen englez
+variabila:numar-salariati,număr de angajați,ro,propus,sinonim uzual
+variabila:numar-salariati,personal angajat,ro,propus,sinonim uzual
+variabila:partid-politic,party affiliation,en,propus,termen englez
+variabila:partid-politic,afiliere politică,ro,propus,sinonim uzual
+variabila:partid-politic,apartenență politică,ro,propus,sinonim uzual
+variabila:perioada-de-referinta,reference year,en,propus,termen englez
+variabila:perioada-de-referinta,anul de referință,ro,propus,sinonim uzual
+variabila:perioada-de-referinta,perioadă de raportare,ro,propus,sinonim uzual
+variabila:pm10,PM10 particles,en,propus,termen englez
+variabila:pm10,particule PM10,ro,propus,sinonim uzual
+variabila:pm10,pulberi PM10,ro,propus,sinonim uzual
+variabila:pm25,PM2.5,en,propus,grafie englezească
+variabila:pm25,particule fine,ro,propus,expresie uzuală
+variabila:pm25,"particule PM2,5",ro,propus,sinonim uzual
+variabila:populatie,population count,en,propus,termen englez
+variabila:populatie,locuitori,ro,propus,sinonim uzual
+variabila:populatie,număr de locuitori,ro,propus,sinonim uzual
+variabila:presiune-atmosferica,barometric pressure,en,propus,termen englez
+variabila:presiune-atmosferica,presiune barometrică,ro,propus,sinonim uzual
+variabila:presiune-atmosferica,presiunea aerului,ro,propus,sinonim uzual
+variabila:profit-net,net profit,en,propus,termen englez
+variabila:profit-net,profit după impozitare,ro,propus,sinonim uzual
+variabila:profit-net,rezultat net,ro,propus,sinonim uzual
+variabila:rata-prezenta,voter turnout,en,propus,termen englez
+variabila:rata-prezenta,participare la vot,ro,propus,sinonim uzual
+variabila:rata-prezenta,prezență la vot,ro,propus,sinonim uzual
+variabila:sex,gender,en,propus,termen englez
+variabila:sex,bărbați și femei,ro,propus,expresie uzuală
+variabila:siruta,cod UAT,ro,propus,sinonim uzual
+variabila:studenti,university students,en,propus,termen englez
+variabila:studenti,populație studențească,ro,propus,sinonim uzual
+variabila:studenti,studenți înmatriculați,ro,propus,sinonim uzual
+variabila:subventie-partid,party subsidy,en,propus,termen englez
+variabila:subventie-partid,subvenția partidelor,ro,propus,sinonim uzual
+variabila:subventie-partid,subvenție de la buget,ro,propus,expresie uzuală
+variabila:temperatura-aer,air temperature,en,propus,termen englez
+variabila:temperatura-aer,temperatură atmosferică,ro,propus,sinonim uzual
+variabila:temperatura-aer,temperatură exterioară,ro,propus,sinonim uzual
+variabila:uat,administrative unit,en,propus,termen englez
+variabila:uat,"comună, oraș sau municipiu",ro,propus,expresie uzuală
+variabila:uat,unitate administrativ-teritorială,ro,propus,extindere abreviere
+variabila:umiditate-relativa,relative humidity,en,propus,termen englez
+variabila:umiditate-relativa,umiditate atmosferică,ro,propus,sinonim uzual
+variabila:umiditate-relativa,umiditatea aerului,ro,propus,sinonim uzual
+variabila:valoare-achizitie-directa,direct purchase value,en,propus,termen englez
+variabila:valoare-achizitie-directa,suma achiziției directe,ro,propus,sinonim uzual
+variabila:valoare-achizitie-directa,valoare contract direct,ro,propus,sinonim uzual
+variabila:viteza-vantului,wind speed,en,propus,termen englez
+variabila:viteza-vantului,intensitatea vântului,ro,propus,sinonim uzual
+variabila:viteza-vantului,puterea vântului,ro,propus,sinonim uzual
+variabila:voturi-abtinere,abstentions,en,propus,termen englez
+variabila:voturi-abtinere,număr de abțineri,ro,propus,sinonim uzual
+variabila:voturi-abtinere,voturi de abținere,ro,propus,sinonim uzual
+variabila:voturi-impotriva,votes against,en,propus,termen englez
+variabila:voturi-impotriva,număr de voturi contra,ro,propus,sinonim uzual
+variabila:voturi-impotriva,voturi contra,ro,propus,sinonim uzual
+variabila:voturi-nule,spoiled ballots,en,propus,termen englez
+variabila:voturi-nule,buletine nule,ro,propus,sinonim uzual
+variabila:voturi-nule,voturi anulate,ro,propus,sinonim uzual
+variabila:voturi-pentru,votes in favour,en,propus,termen englez
+variabila:voturi-pentru,număr de voturi pentru,ro,propus,sinonim uzual
+variabila:voturi-pentru,voturi favorabile,ro,propus,sinonim uzual
+variabila:voturi-valide,valid votes,en,propus,termen englez
+variabila:voturi-valide,voturi valabile,ro,propus,sinonim uzual

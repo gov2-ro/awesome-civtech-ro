@@ -217,6 +217,7 @@ def check_v2(root: Path, publication: bool):
     check_reserved_slugs(root)
     check_providers(root)
     check_cards(root)
+    check_ina(root)
     if summary:
         states = ", ".join(f"{k}: {v}" for k, v in sorted(summary["classification_states"].items()))
         print(f"{summary['schema_version']}: {summary['entries']} intrări ({states}), {summary['concepts']} concepte", file=sys.stderr)
@@ -295,6 +296,44 @@ def check_cards(root: Path):
         report("error", path, line, msg)
     for line, msg in warnings:
         report("warning", path, line, msg)
+
+
+def csv_header(path: Path) -> list[str]:
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        return csv.DictReader(f).fieldnames or []
+
+
+def check_ina(root: Path):
+    """The Baby INA files (docs/specs/baby-ina.md, section 8): the example questions `intrebari.csv`, the aliases `ina-alias.csv` and the county list `judete.csv`.
+    A root without a file has nothing to check for it, but a root that has `intrebari.csv` or `ina-alias.csv` uses Baby INA and needs `judete.csv`. The package check
+    reports a wrong header of `intrebari.csv` (the file is declared in pachet.json), so a wrong header stops here without a second message; the two other files have no
+    package check, so their wrong header is reported here."""
+    import ina_index
+    path = Path(root) / common.QUESTIONS_FILE
+    if path.exists():
+        if not ina_index.header_problem(csv_header(path), common.QUESTION_COLS):
+            errors, warns = ina_index.question_problems(common.load_questions(root), ina_index.question_context(root))
+            for line, msg in errors:
+                report("error", path, line, msg)
+            for line, msg in warns:
+                report("warning", path, line, msg)
+    path = common.ina_alias_path(root)
+    if path.exists():
+        problem = ina_index.header_problem(csv_header(path), common.ALIAS_COLS)
+        if problem:
+            report("error", path, 1, problem)
+        else:
+            errors, warns = ina_index.alias_problems(common.load_aliases(root), ina_index.alias_context(root))
+            for line, msg in errors:
+                report("error", path, line, msg)
+            for line, msg in warns:
+                report("warning", path, line, msg)
+    path = common.counties_path(root)
+    if path.exists():
+        for line, msg in ina_index.county_problems(common.load_counties(root), csv_header(path)):
+            report("error", path, line, msg)
+    elif (Path(root) / common.QUESTIONS_FILE).exists() or common.ina_alias_path(root).exists():
+        report("error", path, 1, "lipsește lista județelor; rădăcina folosește Baby INA")
 
 
 def check_editor_fields(root: Path):

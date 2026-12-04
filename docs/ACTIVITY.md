@@ -1,5 +1,46 @@
 # Activity
 
+## 2026-12-05 — Baby INA local build
+
+Report: [`reports/baby-ina-build.md`](reports/baby-ina-build.md). Start revision `v0.94.0`; branch `baby-ina-build`; nothing committed yet.
+
+**Done**
+- Built parts A to D of the brief: `intrebari.csv`, `ina-alias.csv` and `judete.csv` with their checks; `scripts/ina_index.py` and `build.py --with-ina`; `ina/tools.py` (four tools); `ina/server.py` (stdio and HTTP, `mcp==2.3.0`); `ina/check_server.py`; `ina/eval/run.py`.
+- Drafted part E: 347 example questions (145 projects; 70 with 3, 63 with 2, 11 with 1, 1 with none) and 515 aliases (362 concept, 131 variable group, 22 provider). All are `propus`. The owner reviews them (O3). The first set had 380 and 518 rows; the lead removed 31 questions that were close to an evaluation question, 2 without catalogue support and 3 aliases with a wrong sense.
+- Wrote the access-gap report: 69 candidate rows (high 20, medium 33, low 16). Each one is a decision of the owner on `intrari.csv` (O5).
+- Measured (reference date 2026-12-04; these numbers are the regression baseline):
+  - Actual index: generation `02e9234302f4`, 201 entries, 554,639 bytes, 0 questions, 11 aliases. Answer 39/41 (A13, A25 fail), none 4/4, hidden 2/2, broad 3/3. Target met.
+  - Lexical arm (`--set evidence_min=0`): answer 41/41, none 1/4 (N01 N02 N03 fail). Target missed.
+  - Inflection on baseline A (lexical): exact 37/41, prefix5 41/41, suffix 39/41.
+  - Routing pilot, tool level, actual index: discovery 10/10, usable next steps 10/10, correct refusals 2/2. Start values: 10/10, 10/10, 0/2. Client advice: pending.
+  - Baseline B (generation `5dde02cab792`, 347 questions, 526 aliases; `validate.py` on the copy: 0 errors, 1 warning): answer 41/41, none 4/4, hidden 2/2, broad 3/3; pilot discovery 10/10, refusals 2/2.
+  - `validate.py --publication`: 0 errors, 0 warnings. `ina/check_server.py`: 26 of 26 checks. Evaluation runs: identical (INA09). Unit discovery: 1627 tests, 1 failure (the pre-existing `test_inventory_report` one), 10 skipped; `test_ina.py` 155 tests, `test_ina_server.py` 47, both also on Python 3.12.
+- Part A review (Opus): 1 blocker and 9 other findings, all fixed with tests (a `propus` entry on a draft root; the duplicate rule dropped the items of 9 accepted cards, access items 254 to 263, generation `fe533849e775` to `02e9234302f4`; and 8 more).
+
+- Final Opus review: no blocker in the tool layer; every number reproduced; output byte-identical under different `PYTHONHASHSEED` values. Fixed with tests: a malformed HTTP answer froze the refresh thread (an opted-out entry would stay served); an unknown tool name reached the log; `broad_question` recovery dropped the caller's filters; an empty slug suggested a failing call; the stop word `it` disabled the alias "IT"; the index fetch now ignores proxy variables; the A36 test now asserts on real values (ranked entries with an evidenced API address: 0).
+
+**Hard**
+- Wrong turn: the first run of baseline B gave answer 41/41, but P11 returned `ok` (refusals 1/2). The example questions put function words ("pot", "face") into the curated field `questions`, and they counted as evidence. The lead added general Romanian and English function words to the stop list. After it, the actual index stayed at 39/41 and B gave 41/41 with refusals 2/2. The pilot rankings moved slightly (P03 now ranks ro-alert first, P05 ranks civica first).
+- Lexical matching alone cannot refuse. A floor that rejects N01 (9.21) rejects every broad question: `floor_abs` 10 gives none 4/4 but broad 0/3 and answer 37.
+- The evidence rule does not check the requested data. U01, U07 and U08 of the evaluator's probes still pass as routes. Vocabulary is the cure.
+- Open from the final review: prefix5 phrase matching lets short one-word aliases capture unrelated words on B ("primarilor", "catalogul", "county", "manual de utilizare"); spec 5.4 says "at word borders". The designer decides before the owner accepts aliases.
+- 12 projects have fewer than 2 example questions after the removal of close rows.
+- Baseline `v0.94.0` had one failing test, `test_inventory_report.Coverage.test_the_tracked_files_are_current` (stale tracked file). The build left it unchanged.
+- The acceptance run had a second failure, `test_review_ui.Http.test_the_check_panel_...`: the test template pinned an older `inventar-concepte.json`. The template now resets `ina-alias.csv` to its header. `scripts/test_review_ui.py` passes (97 tests).
+
+**Decided**
+- Evidence rule on by default (`evidence_min=2`, curated fields only). Reason: refusals 0/2 to 2/2 and `none` 1/4 to 4/4. Cost of the alternative (lexical only): the target is missed. Cost of the rule: 2 routes lost, A13 and A25. The threshold and the half clause for short questions were chosen after the set was seen.
+- `prefix5` inflection. Reason: best of three variants and of lengths 4 to 6. Cost: words of 4 letters or fewer never match their longer forms; some collisions.
+- Start weights, bonuses and floors kept. Reason: 144 joint combinations give the same counts, so the start values sit on a plateau. Cost of changing them: a fit to 41 questions with no general reason.
+- Per-question filter rejected. Reason: it drops A28 and A30. Cost of keeping it: none; the gate decides the status only.
+- `--with-ina` needs `--with-inventory`; `generated` is the UTC build day, so the generation changes on most days (6 of 7 days). Reason: one clock for the reference date. Cost: pin `--reference-date` to rebuild a generation.
+- Only providers with an accepted `furnizori.csv` row enter the index (drops 1 relation). Reason: the owner decides provider names. Cost: one relation is missing until the owner accepts.
+- The other choices of the spec gaps are in section 10 of the report.
+- Removed the 31 example questions that were close to an evaluation question. Reason: the brief keeps evaluation wording out. Cost: 12 projects below 2 questions; no change on B (41/41, 4/4, 2/2, 3/3 before and after). Cost of keeping them: a leak of evaluation wording into the index.
+- Reported, not decided (sections 12 and 14 of the report): the spec line for the evidence rule; the two lost routes; the review of drafts (O3); the access gaps (O5); the O2 licence wording; the check of `sursa`; the limits of prefix5; the client run and the six independent questions; the stale inventory report.
+- Expect a small merge conflict in this file and in `BACKLOG.md`: the owner's checkout has staged edits that this branch does not contain.
+- No version bump and no tag in this step (the brief forbids it).
+
 ## 2026-12-04 — Baby INA implementation handoff
 
 **Done**

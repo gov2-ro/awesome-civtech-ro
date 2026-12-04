@@ -7,10 +7,12 @@ The page's folder is the entry's tab: site/proiect/, site/organizatie/, site/res
     python3 scripts/build.py
     python3 scripts/build.py --site-dir /tmp/civtech-v1                     # the same site, written elsewhere
     python3 scripts/build.py --data-dir data/taxonomy-v2/integrare --site-dir /tmp/civtech-v2 --allow-draft
+    python3 scripts/build.py --with-inventory --with-ina --reference-date 2026-12-04       # also site/ina/index.json (Baby INA), replayed for a fixed date
 
 --data-dir selects the data root (default: the public root, PUBLIC_ROOT in common.py; data/, the v1 layout, until the
 cutover). A taxonomy v2 root builds the v2 payload (schemaVersion 2). --site-dir writes every output, page deletion,
 asset stamp and image there: it first copies the template, assets and images of site/, so a preview never touches site/.
+--reference-date fixes the date that status, score and age use, for the site and for the Baby INA index (default: today).
 Only the public root may write site/ (the default --site-dir). A v2 public root always passes the publication gate:
 it needs accepted classifications and no open high-priority review item. Any other v2 root needs a separate --site-dir
 and --allow-draft; the preview then says that its classifications are proposals. --allow-draft never writes site/.
@@ -30,6 +32,7 @@ from datetime import date, datetime, timezone
 
 from pathlib import Path
 
+import common
 import entry_page
 from data_cards import cards_by_entry
 from common import (BOILERPLATE, DATA, DATA_GROUPS, NETWORK_ROLES, PUBLIC_ROOT, ROOT, SITE, coverage_line, data_schema, domain_of, kept_by_slug, label_coverage,
@@ -51,7 +54,7 @@ MOVED = {**dict.fromkeys(("statul-digital", "complet-online", "prima-cifra", "pe
                           "calendar-strategic", "orase-vii", "pacienti-medic", "cat-costa-un-vot", "cate-voturi-aduce-un-primar",
                           "generatiile-romaniei", "unul-din-100", "ce-face-statul-cu-1000-de-lei"), "proiect")}  # 2026-11-18
 DEFAULT_SHARE = {"src": "img/share.png", "w": 1106, "h": 558}
-GENERATED = ("data.json", "feed.xml", "llms.txt", "sitemap.xml", "indexnow.json", "inventar", "date", "entitati", *PAGE_KINDS)  # what a build writes; never copied from site/
+GENERATED = ("data.json", "feed.xml", "llms.txt", "sitemap.xml", "indexnow.json", "inventar", "date", "entitati", "ina", *PAGE_KINDS)  # what a build writes; never copied from site/
 
 
 def pick_desc(desc: str, prof: dict) -> tuple[str, str]:
@@ -145,7 +148,7 @@ def last_activity(p: dict, today: date | None = None) -> str:
         return p["updated"]
     cy = num(p.get("copyright_year"))
     fallback = f"{cy:04d}-01-01" if cy else ""
-    return fallback if fallback and fallback <= (today or date.today()).isoformat() else ""
+    return fallback if fallback and fallback <= (today or common.today()).isoformat() else ""
 
 
 def since(p: dict) -> tuple[str, str]:
@@ -374,7 +377,7 @@ def entry_pages(items: list[dict], site: Path = SITE, head: dict | None = None) 
     template = (site / "index.html").read_text(encoding="utf-8")
     for kind in {i["kind"] for i in items} | set(PAGE_KINDS):
         shutil.rmtree(site / kind, ignore_errors=True)
-    ctx = entry_page.Context(items, head, (site / "app.js").read_text(encoding="utf-8")) if head and "vocabulary" in head else None
+    ctx = entry_page.Context(items, head, (site / "app.js").read_text(encoding="utf-8"), today=common.today()) if head and "vocabulary" in head else None
     for i in items:
         slug, name, kind = i["slug"], i["name"], i["kind"]
         text = clip(i["desc"] or i["tagline"] or "", 200) or "Colecție de instrumente civice, date deschise și proiecte de bună guvernare din România."
@@ -831,12 +834,21 @@ def prepare_site(site: Path):
 
 
 def main():
+    try:
+        _main()
+    finally:
+        common.set_reference_date(None)  # the reference date belongs to one build
+
+
+def _main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--data-dir", type=Path, default=PUBLIC_ROOT, help="data root (default: the public root, PUBLIC_ROOT in common.py)")
     parser.add_argument("--site-dir", type=Path, default=SITE, help="output folder (default: site/, for the public root only)")
     parser.add_argument("--allow-draft", action="store_true", help="v2 preview: allow proposed classifications (never for site/)")
     parser.add_argument("--with-inventory", action="store_true", help="include the data inventories: /date/, /date/lista/ and inventar/*.json (v2 roots only)")
     parser.add_argument("--with-structure", action="store_true", help="include site structure, entity lookup and the data inventory (v2 roots only)")
+    parser.add_argument("--with-ina", action="store_true", help="include the Baby INA index, site/ina/index.json (v2 roots only; needs --with-inventory)")
+    parser.add_argument("--reference-date", type=date.fromisoformat, help="YYYY-MM-DD: the date that status, score and age use, for the site and the INA index (default: today)")
     parser.add_argument("--structure-store", type=Path, help="read an existing structure store instead of replaying tracked recipes")
     args = parser.parse_args()
     data_dir, site = args.data_dir.resolve(), args.site_dir.resolve()
@@ -852,6 +864,10 @@ def main():
         args.with_inventory = True
     if args.with_inventory and not v2:
         parser.error("--with-inventory needs a v2 root")
+    if args.with_ina and not args.with_inventory:
+        parser.error("--with-ina needs --with-inventory (the index reads the inventory projections)")
+    now = datetime.now(timezone.utc)  # the one clock reading of a build: `generated` of the site and of the INA index, and the default reference date
+    common.set_reference_date(args.reference_date or now.date())
     if site == SITE and data_dir != public and "v2" in (schema, data_schema(public)):
         # site/ belongs to the public root's schema: another v2 root, or a v1 root once the public root is v2, never writes it.
         raise SystemExit(f"{data_dir} is not the public root ({public}): a build from it writes to a separate --site-dir, and site/ stays the public site")
@@ -869,6 +885,7 @@ def main():
     if site != SITE:
         prepare_site(site)
     items, head = (items_v2 if v2 else items_v1)(data_dir, site)
+    projections = {}
     if args.with_inventory:
         from inventory_site import publish_preview, publish_finder
         projections = publish_preview(items, data_dir, site)
@@ -883,8 +900,12 @@ def main():
         head["structurePreview"] = True
     else:
         shutil.rmtree(site / "entitati", ignore_errors=True)
+    if args.with_ina:
+        import ina_index
+        ina = ina_index.publish(items, data_dir, site, projections, now.date().isoformat())
+    else:
+        shutil.rmtree(site / "ina", ignore_errors=True)
     checked = sorted({i["checked"] for i in items if i["checked"]})
-    now = datetime.now(timezone.utc)
     out = {"generated": now.isoformat(timespec="seconds"), "checked": checked[-1] if checked else ""}
     if v2:
         out = {"schemaVersion": head.pop("schemaVersion"), **out}
@@ -910,6 +931,8 @@ def main():
     print(f"wrote {len(items)} entries to {where}/data.json  {by}; {where}/feed.xml; {where}/llms.txt; {where}/sitemap.xml; {pages} entry pages and "
           f"{archives} archives in {where}/{{{','.join(PAGE_KINDS)}}}/" + (f"  [{out['schemaVersion']}{', draft' if out['draft'] else ''}]" if v2 else "")
           + f"; {coverage_line(coverage)}")
+    if args.with_ina:
+        print(f"wrote {len(ina['entries'])} entries to {where}/{ina_index.INDEX_PATH}  [generation {ina['generation']}, generated {ina['generated']}]")
 
 
 if __name__ == "__main__":
