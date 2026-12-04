@@ -14,9 +14,19 @@
     "propuneri-vocabular.csv",
     "catalogue.json",
     "relatii.csv",
-    "fise-date.csv"
+    "fise-date.csv",
+    "intrebari.csv"
   ],
   "headers": {
+    "intrebari.csv": [
+      "id",
+      "slug",
+      "intrebare",
+      "limba",
+      "stare",
+      "sursa",
+      "nota"
+    ],
     "fise-date.csv": [
       "id",
       "slug",

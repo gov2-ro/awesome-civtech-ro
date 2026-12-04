@@ -50,6 +50,8 @@ def setUpModule():
     shutil.copytree(REAL, TEMPLATE / 'taxonomy-v2', ignore=shutil.ignore_patterns('runs', '__pycache__', 'catalogue.json', 'surse', 'pagini'))
     # the pilot cards stay in the real file; the copy has no inventory scope, so a card there would be an error
     (TEMPLATE / 'taxonomy-v2' / 'integrare' / common.CARDS_FILE).write_text(','.join(common.CARD_COLS) + '\n', encoding='utf-8')
+    # the drafted aliases stay in the real file too; the copy pins an older variable dictionary, so a newer group target would be an error
+    (TEMPLATE / 'taxonomy-v2' / common.ina_alias_path().name).write_text(','.join(common.ALIAS_COLS) + '\n', encoding='utf-8')
     repo = Path(common.ROOT)
     for real in REAL_FILES[:3]:
         rel = real.relative_to(repo).as_posix()

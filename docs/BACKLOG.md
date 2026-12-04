@@ -539,7 +539,25 @@ and mention the untranslated keys `ep.seap-cpv-top.description`, `ep.seap-cpv-an
       - [ ] Before hosting, decide how long an index outage can delay an author's opt-out. The [deployment brief](briefs/baby-ina-deploy.md) proposes 24 hours.
       - [ ] Collect six independently worded user questions. Have a second reader label them before the builder runs the holdout. Score usable next steps with the first working MCP client.
       - [x] Owner, 2026-12-04: the evaluation set is accepted as a start; the recommendations O1 to O6 of the spec are accepted (host `api-civtech.gov2.ro/mcp`, licence sentence, bulk acceptance of drafts, all four sections, API links decided one by one, the call log not published); the opt-out by `ascuns` is confirmed.
-      - [ ] Build: [`briefs/baby-ina-build.md`](briefs/baby-ina-build.md) (index, checks, tool layer, adapters, evaluation, drafts). Builder: Opus.
+      - [x] Build: [`briefs/baby-ina-build.md`](briefs/baby-ina-build.md) (index, checks, tool layer, adapters, evaluation, drafts), 2026-12-05, local branch `baby-ina-build`, not yet committed. Report: [`reports/baby-ina-build.md`](reports/baby-ina-build.md). Actual index (generation `02e9234302f4`, 201 entries): answer 39/41, none 4/4, hidden 2/2, broad 3/3, target met. Pilot at tool level: discovery 10/10, usable next steps 10/10, refusals 2/2. Baseline B: 41/41, 4/4, 2/2, 3/3. `ina/check_server.py`: 26 of 26.
+      - [x] Designer: spec 5.4 and Appendix B state the evidence rule (2026-12-05; report section 15).
+      - [ ] Two answer questions fail on the actual index: A13 (court file) and A25 (road pothole). They need vocabulary; see section 6.2 of the report.
+      - [x] Owner: drafts accepted in bulk, minus weak rows, 2026-12-05: `intrebari.csv` 340 `acceptat` and 7 `respins`; `ina-alias.csv` 507 `acceptat` and 8 `respins` (report section 15).
+      - [x] Owner (O5), 2026-12-05: 16 typed links on 15 entries in `intrari.csv`; access items 263 to 274 (report section 15).
+      - [ ] Owner: the access links of `lista-firme`, `banii-nostri` and `statul-meu` stay untyped: the only address on record is an example call. Done on 2026-12-05 (owner): `ins-gov2` has `api:https://ins.gov2.ro/api.html` and `mcp:https://api-ins.gov2.ro/mcp`; `insseption` has `api:` on its reference page.
+      - [ ] Owner: confirm the typed links of `org-gov2` and `solomonar`; they rest on the inventory only. Done on 2026-12-05: the owner gave the `monitorul-ai` endpoint, `mcp:https://monitorul.ai/mcp/server`.
+      - [ ] Owner: read and accept the 27 proposed example questions Q348 to Q374 (16 of the 17 projects with fewer than 2 accepted questions; `sursa=model`, `stare=propus`). `bani-pierduti` has no description, so no question can come from the catalogue: write its description first.
+      - [ ] Designer: update the P09 key of the routing pilot. `insseption` now has a typed API address, so the client can give it.
+      - [x] Phrase rule decided, 2026-12-05: `hybrid` (a one-word phrase needs the exact folded word; two or more words can match on stems); setting `phrase_match` with 4 tests (report section 15).
+      - [ ] Designer: add a token-overlap warning to `validate.py`. The current warning catches only exact folded equality.
+      - [x] The six aliases that the phrase table cannot use (`how-to`, `MF`, `MJ`, `MO`, `IT`, `IA`) are `respins` (2026-12-05). The stop list still applies to both languages for every `lang`.
+      - [ ] Note for the deployment brief: behind a proxy that is not on 127.0.0.1, all clients share one rate-limit key. `get_project` for `sicap-ai` is 30,242 of 32,768 bytes; more accepted cards will trigger the shortening path.
+      - [ ] Owner: confirm the O2 licence sentence as it appears in the index (`licence.text`).
+      - [ ] Designer: should spec section 8 check the values of `sursa`? The build has no such check.
+      - [ ] Designer: the prefix5 limits (words of 4 letters or fewer; `department`/`departe`). A fourth variant is a spec change.
+      - [ ] Run the routing pilot through a real client (client advice is pending). Freeze the retrieval settings before scoring the six independent questions.
+      - [ ] Pre-existing defect at `v0.94.0`: `test_inventory_report.Coverage.test_the_tracked_files_are_current` fails (a tracked generated file is stale). Regenerate it with `scripts/inventory_report.py`.
+      - [ ] Merge: the owner's checkout has staged edits to `docs/ACTIVITY.md` and `docs/BACKLOG.md` (post-alpha review queue). Expect a small conflict.
       - [ ] Hosting: [`briefs/baby-ina-deploy.md`](briefs/baby-ina-deploy.md) (draft; waits for the build).
       - [ ] Version 2, places: read the per-UAT links of `ciulei` (`data/uat-links/`, 8 services, 16,339 observed rows) so that a locality in a question returns the direct page of each project. Needs a brief in `ciulei` and a spec section (spec section 10).
       - [ ] Report to the owner of `ciulei`: two `civtech_slug` values of `data/uat-links/services.csv` differ from the catalogue slugs (`cecumparaprimaria` → `ce-cumpara-primaria`, `romaniatransparenta` → `romania-transparenta`).

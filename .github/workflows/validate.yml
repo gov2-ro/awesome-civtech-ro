@@ -4,10 +4,10 @@ name: validate
 # The public source is the taxonomy v2 integration copy: its publication gate, build, package checks and tests block.
 on:
   pull_request:
-    paths: ["data/**", "scripts/**", "site/**", "site-v2/**", ".github/workflows/**"]
+    paths: ["data/**", "scripts/**", "site/**", "site-v2/**", "ina/**", ".github/workflows/**"]
   push:
     branches: [main]
-    paths: ["data/**", "scripts/**", "site/**", "site-v2/**", ".github/workflows/**"]
+    paths: ["data/**", "scripts/**", "site/**", "site-v2/**", "ina/**", ".github/workflows/**"]
   workflow_dispatch:
 
 permissions:
@@ -26,7 +26,12 @@ jobs:
       - name: Check the public data root with the publication gate
         run: python3 scripts/validate.py --publication
       - name: Build the public site
-        run: python3 scripts/build.py --with-inventory --with-structure
+        run: python3 scripts/build.py --with-inventory --with-structure --with-ina
+      - uses: astral-sh/setup-uv@v6
+      - name: Smoke check of the Baby INA server over stdio and HTTP, with the index that the build wrote
+        env:
+          INA_INDEX: site/ina/index.json
+        run: uv run ina/check_server.py
       - name: Unit tests (taxonomy v2, enrichment, Sheets and Form)
         run: python3 -m unittest discover -s scripts -p "test_*.py" -v
       - name: Check the v2 package and the integration copy

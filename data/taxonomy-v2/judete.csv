@@ -1,0 +1,43 @@
+cod,nume,nume_ascii,siruta,resedinta,regiune,nuts3
+AB,Alba,Alba,10,Alba Iulia,Regiunea CENTRU,RO121
+AR,Arad,Arad,29,Arad,Regiunea VEST,RO421
+AG,Argeș,Arges,38,Pitesti,Regiunea SUD-MUNTENIA,RO311
+BC,Bacău,Bacau,47,Bacau,Regiunea NORD-EST,RO211
+BH,Bihor,Bihor,56,Oradea,Regiunea NORD-VEST,RO111
+BN,Bistrița-Năsăud,Bistrita-Nasaud,65,Bistrita,Regiunea NORD-VEST,RO112
+BT,Botoșani,Botosani,74,Botosani,Regiunea NORD-EST,RO212
+BR,Brăila,Braila,92,Braila,Regiunea SUD-EST,RO221
+BV,Brașov,Brasov,83,Brasov,Regiunea CENTRU,RO122
+B,București,Bucuresti,403,Bucuresti,Regiunea BUCURESTI - ILFOV,RO321
+BZ,Buzău,Buzau,109,Buzau,Regiunea SUD-EST,RO222
+CL,Călărași,Calarasi,519,Calarasi,Regiunea SUD-MUNTENIA,RO312
+CS,Caraș-Severin,Caras-Severin,118,Resita,Regiunea VEST,RO422
+CJ,Cluj,Cluj,127,Cluj-Napoca,Regiunea NORD-VEST,RO113
+CT,Constanța,Constanta,136,Constanta,Regiunea SUD-EST,RO223
+CV,Covasna,Covasna,145,Sfantu Gheorghe,Regiunea CENTRU,RO123
+DB,Dâmbovița,Dambovita,154,Targoviste,Regiunea SUD-MUNTENIA,RO313
+DJ,Dolj,Dolj,163,Craiova,Regiunea SUD-VEST OLTENIA,RO411
+GL,Galați,Galati,172,Galati,Regiunea SUD-EST,RO224
+GR,Giurgiu,Giurgiu,528,Giurgiu,Regiunea SUD-MUNTENIA,RO314
+GJ,Gorj,Gorj,181,Targu Jiu,Regiunea SUD-VEST OLTENIA,RO412
+HR,Harghita,Harghita,190,Miercurea-Ciuc,Regiunea CENTRU,RO124
+HD,Hunedoara,Hunedoara,207,Deva,Regiunea VEST,RO423
+IL,Ialomița,Ialomita,216,Slobozia,Regiunea SUD-MUNTENIA,RO315
+IS,Iași,Iasi,225,Iasi,Regiunea NORD-EST,RO213
+IF,Ilfov,Ilfov,234,Bucuresti,Regiunea BUCURESTI - ILFOV,RO322
+MM,Maramureș,Maramures,243,Baia Mare,Regiunea NORD-VEST,RO114
+MH,Mehedinți,Mehedinti,252,Drobeta-Turnu Severin,Regiunea SUD-VEST OLTENIA,RO413
+MS,Mureș,Mures,261,Targu Mures,Regiunea CENTRU,RO125
+NT,Neamț,Neamt,270,Piatra-Neamt,Regiunea NORD-EST,RO214
+OT,Olt,Olt,289,Slatina,Regiunea SUD-VEST OLTENIA,RO414
+PH,Prahova,Prahova,298,Ploiesti,Regiunea SUD-MUNTENIA,RO316
+SJ,Sălaj,Salaj,314,Zalau,Regiunea NORD-VEST,RO116
+SM,Satu Mare,Satu Mare,305,Satu Mare,Regiunea NORD-VEST,RO115
+SB,Sibiu,Sibiu,323,Sibiu,Regiunea CENTRU,RO126
+SV,Suceava,Suceava,332,Suceava,Regiunea NORD-EST,RO215
+TR,Teleorman,Teleorman,341,Alexandria,Regiunea SUD-MUNTENIA,RO317
+TM,Timiș,Timis,350,Timisoara,Regiunea VEST,RO424
+TL,Tulcea,Tulcea,369,Tulcea,Regiunea SUD-EST,RO225
+VL,Vâlcea,Valcea,387,Ramnicu Valcea,Regiunea SUD-VEST OLTENIA,RO415
+VS,Vaslui,Vaslui,378,Vaslui,Regiunea NORD-EST,RO216
+VN,Vrancea,Vrancea,396,Focsani,Regiunea SUD-EST,RO226

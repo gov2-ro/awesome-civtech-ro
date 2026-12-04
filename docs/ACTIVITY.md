@@ -1,5 +1,92 @@
 # Activity
 
+## 2026-12-05 — Baby INA: links from the owner and 27 proposed questions
+
+**Done**
+- The owner gave the `monitorul-ai` MCP endpoint: `mcp:https://monitorul.ai/mcp/server` (it replaces `/mcp`, which is a page).
+- `ins-gov2` has `api:https://ins.gov2.ro/api.html` and `mcp:https://api-ins.gov2.ro/mcp`. The owner named four addresses and asked for a check. The lead fetched each one once: `api.html` is the documentation page, `/mcp` answers 405 to GET (a POST-only endpoint), `mcp-connect.html` is the setup guide, and `https://api-ins.gov2.ro/api/` answers 404.
+- `insseption`: the reference page in `linkuri` has the role `api:` (owner's decision).
+- 27 new example questions, Q348 to Q374, `propus`, for 16 projects with fewer than 2 accepted questions.
+- Index at reference date 2026-12-04: generation `3cb8ffb123ff`, 340 accepted example questions, 518 aliases. Evaluation: answer 41/41, none 4/4, hidden 2/2, broad 3/3. Pilot: P11 and P12 give `no_match`.
+
+**Hard**
+- A drafter wrote 33 questions. A word-overlap check against the evaluation set removed 4 (close to A21, A23, A24). The lead removed 2 more that go beyond the catalogue text.
+- `bani-pierduti` has no description, so it has no question.
+- The P09 key of the routing pilot says that `insseption` has no typed API address. This is no longer true.
+
+**Decided**
+- The 27 questions stay `propus`. Reason: only the owner sets `acceptat`, and the owner did not read these rows. Cost: the 16 projects keep one question, or none, in the index until then.
+- `lista-firme`, `banii-nostri` and `statul-meu` keep no `api:` link. Reason: the only address on record is an example call with an identifier. Cost: the index shows only their web page.
+
+## 2026-12-05 — Baby INA: owner's decisions and the accepted build
+
+Report: section 15 of [`reports/baby-ina-build.md`](reports/baby-ina-build.md). A second chunk on branch `baby-ina-build`, after the commit `1280fa2`.
+
+**Done**
+- Spec 5.4 and Appendix B state the evidence rule (the lead wrote both).
+- New setting `phrase_match` in `ina/tools.py` (`hybrid` default, `stem`, `exact`) with 4 tests. `scripts/test_ina.py` has 159 tests.
+- Accepted the drafts in bulk, minus weak rows. `intrebari.csv`: 340 `acceptat`, 7 `respins` (Q031, Q032, Q119, Q156, Q219, Q251, Q264). `ina-alias.csv`: 507 `acceptat`, 8 `respins`. `validate.py --publication`: 0 errors, 0 warnings.
+- Typed 16 access links on 15 entries in `intrari.csv`, each from a local file, no request. Access items in the index: 263 to 274.
+- Measured (reference date 2026-12-04; regression baseline):
+  - Accepted index: generation `6cc11983d91e`, 201 entries, 612,045 bytes, 340 questions, 518 aliases (507 + 11), 274 access items. Answer 41/41, none 4/4, hidden 2/2, broad 3/3. Target met. Two runs identical.
+  - Pilot: discovery 10/10, correct refusals 2/2. Usable next steps not re-scored on this index. Client advice pending.
+  - Phrase rules, before acceptance (actual index `3b3c151ca98b`, B `5dde02cab792`): all three values give the same counts (actual 39/41, 4/4, 2/2, 3/3; B 41/41, 4/4, 2/2, 3/3) and the same pilot statuses. `exact` and `hybrid` give the same first five on every pilot question. `stem` differs on P03 (actual) and on P01, P03, P06, P09, P10 (B).
+  - `get_project` for `sicap-ai`: 30,908 of 32,768 bytes.
+  - Unit discovery: The full unit discovery ran 1631 tests with 1 failure and 10 skipped. The failure is the pre-existing `test_inventory_report.Coverage.test_the_tracked_files_are_current`..
+
+**Hard**
+- After the 7 rejections, 17 projects have fewer than 2 accepted questions (2 with none: bani-pierduti, universitatile-romaniei).
+- The 41/41 is not an independent measure. The drafts came from the same catalogue facts as the evaluation set. The lead removed 31 close rows first. The six independent questions and the client run remain the real test.
+- The A36 test pinned a list of ranked entries. It now asserts the ranking and the API-address rule apart.
+
+**Decided** (owner, 2026-12-05)
+- Evidence rule accepted. Reason: refusals 0/2 to 2/2 and `none` 1/4 to 4/4. Cost of the alternative: the target is missed; the rule costs 2 routes on the actual index of the first build (A13, A25), which the accepted drafts restore.
+- Phrase matching `hybrid`. Reason: a one-word alias no longer captures unrelated words; counts and pilot statuses equal those of `stem`. Cost of `exact`: an inflected two-word form no longer matches its alias. Cost of `stem`: one-word aliases capture unrelated words. One lost match, not a route: A36 no longer matches the topic "Statistică" through "statistice".
+- Drafts accepted in bulk minus weak rows; `sursa` stays `model`. Reason: the owner's decision O3. Cost of rejecting more: fewer routes. Cost of accepting all: 7 weak questions and 8 weak or unusable aliases in the index.
+- One typed link for each role and entry. Reason: the site shows one link for each role. Cost: some second addresses stay untyped.
+- Skipped `ins-gov2`, `lista-firme`, `banii-nostri`, `statul-meu` (only an example call; the owner picks the address) and `insseption` (matched by inference). Three additions need the owner's confirmation: `monitorul-ai`, `org-gov2`, `solomonar`.
+
+## 2026-12-05 — Baby INA local build
+
+Report: [`reports/baby-ina-build.md`](reports/baby-ina-build.md). Start revision `v0.94.0`; branch `baby-ina-build`; nothing committed yet.
+
+**Done**
+- Built parts A to D of the brief: `intrebari.csv`, `ina-alias.csv` and `judete.csv` with their checks; `scripts/ina_index.py` and `build.py --with-ina`; `ina/tools.py` (four tools); `ina/server.py` (stdio and HTTP, `mcp==2.3.0`); `ina/check_server.py`; `ina/eval/run.py`.
+- Drafted part E: 347 example questions (145 projects; 70 with 3, 63 with 2, 11 with 1, 1 with none) and 515 aliases (362 concept, 131 variable group, 22 provider). All are `propus`. The owner reviews them (O3). The first set had 380 and 518 rows; the lead removed 31 questions that were close to an evaluation question, 2 without catalogue support and 3 aliases with a wrong sense.
+- Wrote the access-gap report: 69 candidate rows (high 20, medium 33, low 16). Each one is a decision of the owner on `intrari.csv` (O5).
+- Measured (reference date 2026-12-04; these numbers are the regression baseline):
+  - Actual index: generation `02e9234302f4`, 201 entries, 554,639 bytes, 0 questions, 11 aliases. Answer 39/41 (A13, A25 fail), none 4/4, hidden 2/2, broad 3/3. Target met.
+  - Lexical arm (`--set evidence_min=0`): answer 41/41, none 1/4 (N01 N02 N03 fail). Target missed.
+  - Inflection on baseline A (lexical): exact 37/41, prefix5 41/41, suffix 39/41.
+  - Routing pilot, tool level, actual index: discovery 10/10, usable next steps 10/10, correct refusals 2/2. Start values: 10/10, 10/10, 0/2. Client advice: pending.
+  - Baseline B (generation `5dde02cab792`, 347 questions, 526 aliases; `validate.py` on the copy: 0 errors, 1 warning): answer 41/41, none 4/4, hidden 2/2, broad 3/3; pilot discovery 10/10, refusals 2/2.
+  - `validate.py --publication`: 0 errors, 0 warnings. `ina/check_server.py`: 26 of 26 checks. Evaluation runs: identical (INA09). Unit discovery: 1627 tests, 1 failure (the pre-existing `test_inventory_report` one), 10 skipped; `test_ina.py` 155 tests, `test_ina_server.py` 47, both also on Python 3.12.
+- Part A review (Opus): 1 blocker and 9 other findings, all fixed with tests (a `propus` entry on a draft root; the duplicate rule dropped the items of 9 accepted cards, access items 254 to 263, generation `fe533849e775` to `02e9234302f4`; and 8 more).
+
+- Final Opus review: no blocker in the tool layer; every number reproduced; output byte-identical under different `PYTHONHASHSEED` values. Fixed with tests: a malformed HTTP answer froze the refresh thread (an opted-out entry would stay served); an unknown tool name reached the log; `broad_question` recovery dropped the caller's filters; an empty slug suggested a failing call; the stop word `it` disabled the alias "IT"; the index fetch now ignores proxy variables; the A36 test now asserts on real values (ranked entries with an evidenced API address: 0).
+
+**Hard**
+- Wrong turn: the first run of baseline B gave answer 41/41, but P11 returned `ok` (refusals 1/2). The example questions put function words ("pot", "face") into the curated field `questions`, and they counted as evidence. The lead added general Romanian and English function words to the stop list. After it, the actual index stayed at 39/41 and B gave 41/41 with refusals 2/2. The pilot rankings moved slightly (P03 now ranks ro-alert first, P05 ranks civica first).
+- Lexical matching alone cannot refuse. A floor that rejects N01 (9.21) rejects every broad question: `floor_abs` 10 gives none 4/4 but broad 0/3 and answer 37.
+- The evidence rule does not check the requested data. U01, U07 and U08 of the evaluator's probes still pass as routes. Vocabulary is the cure.
+- Open from the final review: prefix5 phrase matching lets short one-word aliases capture unrelated words on B ("primarilor", "catalogul", "county", "manual de utilizare"); spec 5.4 says "at word borders". The designer decides before the owner accepts aliases.
+- 12 projects have fewer than 2 example questions after the removal of close rows.
+- Baseline `v0.94.0` had one failing test, `test_inventory_report.Coverage.test_the_tracked_files_are_current` (stale tracked file). The build left it unchanged.
+- The acceptance run had a second failure, `test_review_ui.Http.test_the_check_panel_...`: the test template pinned an older `inventar-concepte.json`. The template now resets `ina-alias.csv` to its header. `scripts/test_review_ui.py` passes (97 tests).
+
+**Decided**
+- Evidence rule on by default (`evidence_min=2`, curated fields only). Reason: refusals 0/2 to 2/2 and `none` 1/4 to 4/4. Cost of the alternative (lexical only): the target is missed. Cost of the rule: 2 routes lost, A13 and A25. The threshold and the half clause for short questions were chosen after the set was seen.
+- `prefix5` inflection. Reason: best of three variants and of lengths 4 to 6. Cost: words of 4 letters or fewer never match their longer forms; some collisions.
+- Start weights, bonuses and floors kept. Reason: 144 joint combinations give the same counts, so the start values sit on a plateau. Cost of changing them: a fit to 41 questions with no general reason.
+- Per-question filter rejected. Reason: it drops A28 and A30. Cost of keeping it: none; the gate decides the status only.
+- `--with-ina` needs `--with-inventory`; `generated` is the UTC build day, so the generation changes on most days (6 of 7 days). Reason: one clock for the reference date. Cost: pin `--reference-date` to rebuild a generation.
+- Only providers with an accepted `furnizori.csv` row enter the index (drops 1 relation). Reason: the owner decides provider names. Cost: one relation is missing until the owner accepts.
+- The other choices of the spec gaps are in section 10 of the report.
+- Removed the 31 example questions that were close to an evaluation question. Reason: the brief keeps evaluation wording out. Cost: 12 projects below 2 questions; no change on B (41/41, 4/4, 2/2, 3/3 before and after). Cost of keeping them: a leak of evaluation wording into the index.
+- Reported, not decided (sections 12 and 14 of the report): the spec line for the evidence rule; the two lost routes; the review of drafts (O3); the access gaps (O5); the O2 licence wording; the check of `sursa`; the limits of prefix5; the client run and the six independent questions; the stale inventory report.
+- Expect a small merge conflict in this file and in `BACKLOG.md`: the owner's checkout has staged edits that this branch does not contain.
+- No version bump and no tag in this step (the brief forbids it).
+
 ## 2026-12-04 — Baby INA post-alpha review queued
 
 **Done** — Added six open checks to the [backlog](BACKLOG.md#baby-ina-post-alpha-review).
@@ -7,6 +94,7 @@
 **Hard** — The offline probe cannot measure client advice, refresh behaviour or service latency.
 
 **Decided** — Run those checks against the first working build. The logging review needs one hosted day of observations.
+
 
 ## 2026-12-04 — Baby INA implementation handoff
 

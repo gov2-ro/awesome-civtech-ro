@@ -159,6 +159,8 @@ Text folding, for the question and for the index text: lowercase, remove diacrit
 **Layer 1: reviewed phrases.** The server builds a phrase table from the index:
 topic labels and aliases, variable group labels and aliases, provider names, short names and aliases, and example questions.
 A phrase matches when the folded question contains it at word borders.
+A phrase of one word needs the exact folded word. A phrase of two or more words can match on the word stems of the chosen inflection variant (owner's decision, 2026-12-05).
+A phrase of stop words only, or of fewer than 3 letters, is not used.
 A longer phrase wins over a shorter phrase that it contains.
 A matched topic, variable or provider gives a bonus to each entry that carries it. A matched example question gives a larger bonus to its entry.
 
@@ -169,6 +171,10 @@ Romanian stop words and question words ("care", "cât", "unde", "cum", "ce", "es
 **Final order.** Relevance = BM25 + bonuses. Ties: a live entry before an archived or offline entry, then the catalogue `score`, then the slug.
 
 **No match.** When the best relevance is below a floor, the status is `no_match`. An entry below a second, relative floor (a share of the best relevance) is cut from the list.
+The status is also `no_match` when no entry of the list has evidence for the question (owner's decision, 2026-12-05).
+An entry has evidence when it carries a matched reviewed phrase, or when its curated fields hold at least two distinct content words of the question (half of the words for a question of one or two content words).
+The curated fields are the name, the tagline, the topics, the example questions, the providers, the variables, the data-set cards and the other facets. The description and the inventory keywords are mentions, not evidence.
+The rule decides the status only; it does not change the order of the list.
 
 **Reason of a match.** Each result carries `why`: the matched topics, variables, providers and example question, and the three strongest matched words with their field.
 
@@ -413,6 +419,27 @@ Read-only Python on the files named in section 3, at commit `88f4c7b`:
 `csv.DictReader` for the CSV files and `collections.Counter` on the state columns; `json.load` for `inventar-concepte.json` (`concepte[].stare`, `concepte[].selectors[].stare`, the union of `selectors[].projects`).
 The link and mark counts of the last row come from the exploration of the same commit (substring counts in `linkuri`, `formate` and `tehnologii`).
 
-## Appendix B. Measured values (filled at the review of the build)
+## Appendix B. Measured values
 
-Inflection variant, field weights, bonuses, the two floors, and the two baselines.
+Measured on 2026-12-04 and 2026-12-05, reference date 2026-12-04. The report [`docs/reports/baby-ina-build.md`](../reports/baby-ina-build.md) holds the method and every variant.
+
+| Setting | Value | Source |
+|---|---|---|
+| Inflection | `prefix5` | Measured: answer 41 (exact 37, suffix 39) on baseline A with lexical matching. |
+| Phrase matching | `hybrid` | Owner's decision, 2026-12-05 (section 5.4). `stem` and `exact` give the same counts on the set. |
+| Field weights | name 3; tagline, topics, example questions 2.5; providers, variables, cards 2; description 1; other facets 1; inventory keywords 0.5 | The start values. A joint grid of 144 points gave the same counts. |
+| Bonuses | topic, variable, provider 2; example question 4; place detail 1 | Start values; the example-question bonus was not tuned. |
+| Floors | absolute 3.0; relative 0.3 | Start values. A higher absolute floor breaks the broad questions. |
+| BM25 | `k1` 1.2, `b` 0.75 | Usual values. |
+| Broad question | more than 10 matches and at most two content words | Start value. |
+| Evidence rule | at least 2 distinct content words in the curated fields, or a matched reviewed phrase | Owner's decision, 2026-12-05 (section 5.4). |
+
+| Index | Generation | answer | none | hidden | broad | Pilot: discovery, refusals |
+|---|---|---|---|---|---|---|
+| Baseline A, lexical matching alone | `02e9234302f4` | 41/41 | 1/4 | 2/2 | 3/3 | 10/10, 0/2 |
+| Baseline A, with the evidence rule | `02e9234302f4` | 39/41 (A13, A25) | 4/4 | 2/2 | 3/3 | 10/10, 2/2 |
+| Baseline B, simulated (all drafts as accepted) | `5dde02cab792` | 41/41 | 4/4 | 2/2 | 3/3 | 10/10, 2/2 |
+| Accepted build (340 questions, 507 aliases, 16 typed links) | `6cc11983d91e` | 41/41 | 4/4 | 2/2 | 3/3 | 10/10, 2/2 |
+
+The access item carries one key more than section 6.3 shows: `restriction: {host, date}`, set when `automatedAccess` is `interzis`.
+The advice of a real client and the six independent questions are not measured yet.
