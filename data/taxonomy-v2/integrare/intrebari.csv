@@ -346,30 +346,30 @@ Q344,votdiaspora,Cum pot vota din străinătate la alegerile din 2024?,ro,accept
 Q345,votdiaspora,Unde sunt secțiile de votare pentru diaspora în orașul în care locuiesc?,ro,acceptat,model,"variabile coordonate, localitate"
 Q346,votez-info,Cum compar doi candidați la alegeri înainte să votez?,ro,acceptat,model,tagline; comparator candidați
 Q347,votez-info,"Unde găsesc profilul unui om politic, cu informații publice despre el?",ro,acceptat,model,tagline; profiluri personalități
-Q348,universitatile-romaniei,Câți studenți a avut Clujul în 1992 față de anul acesta?,ro,propus,model,"descriere: studenți pe orașe, 1992–2026"
-Q349,demoanaf,Cum verific dacă o firmă există după codul unic de înregistrare?,ro,propus,model,descriere: verifică firme după CUI
-Q350,domnule-primar,Ce probleme de infrastructură locală se semnalau cel mai des primarilor?,ro,propus,model,"subiecte: administrație publică, teritoriu"
-Q351,evermed,Ce clinici private din oraș au contract cu casa de asigurări de sănătate?,ro,propus,model,descriere: clinici private cu contract CNAS
-Q352,evermed,Ce documente îmi trebuie de la medicul de familie ca să merg la o clinică privată decontată?,ro,propus,model,descriere: trimitere de la medicul de familie
-Q353,harta-banilor-publici,Ce firme au câștigat cele mai multe contracte de achiziții publice și unde?,ro,propus,model,"tagline: achizițiile publice, pe hartă; offline"
-Q354,harta-banilor-publici,Cum se distribuiau geografic cheltuielile statului prin achiziții publice în trecut?,ro,propus,model,subiect: achiziții publice; format hartă
-Q355,harta-vaccinarii,Mai atinge vreun județ pragul de 95% la vaccinul ROR?,ro,propus,model,descriere: niciun județ nu atinge 95% la ROR
-Q356,harta-vaccinarii,De ce nu pot compara direct acoperirea vaccinală din 2024 cu cea din 2025?,ro,propus,model,descriere: metodă de calcul schimbată din 2025
-Q357,ia-statul-la-intrebari,Ce instituții primeau cele mai multe cereri de informații publice pe platformă?,ro,propus,model,tagline: cereri de informații publice
-Q358,imobile-rapps,Ce imobile ale statului sunt libere și propuse spre închiriere?,ro,propus,model,"descriere: imobile libere, propuse spre închiriere"
-Q359,imobile-rapps,Ce clădiri ale statului sunt propuse spre vânzare de administratorul lor?,ro,propus,model,descriere: imobile propuse spre vânzare
-Q360,mari-corupti,"Ce pedepse au primit persoanele condamnate pentru corupție, în ordinea gravității?",ro,propus,model,"subiecte: corupție, condamnări; vizualizare"
-Q361,multumesc,Ce parlamentari aveau cele mai multe voturi sau luări de cuvânt în Parlament?,ro,propus,model,subiect: activitate parlamentară; offline
-Q362,multumesc,Cum puteam urmări ce făcea alesul meu în Parlament?,ro,propus,model,capacitate: monitorizează; instituție: Parlament
-Q363,muzeul-coruptiei,Ce fel de test sau joc te învăța cum să recunoști un act de corupție?,ro,propus,model,formate: joc sau test; offline
-Q364,muzeul-coruptiei,Ce colecție de cazuri celebre de mită prezenta un muzeu virtual al corupției?,ro,propus,model,format: catalog sau colecție; offline
-Q365,nu-astepta-supereroi,Unde găseam adresa de e-mail sau telefonul consilierilor locali dintr-un oraș?,ro,propus,model,tagline: date de contact ale consilierilor locali
-Q366,nu-astepta-supereroi,"Existau liste cu toți consilierii locali aleși, pe primării?",ro,propus,model,subiect: reprezentanți aleși; registru
-Q367,piata-de-spaga,Cum anunțam anonim o dată când mi s-a cerut șpagă la un ghișeu?,ro,propus,model,capacitate: trimite sau urmărește o sesizare
-Q368,piata-de-spaga,Ce sume de mită erau raportate de cetățeni pentru servicii publice?,ro,propus,model,subiect: corupție; transparență; offline
-Q369,politicieni-corupti,Ce politicieni au fost achitați după ce fuseseră trimiși în judecată pentru corupție?,ro,propus,model,"descriere: cercetați, condamnați sau achitați"
-Q370,politicieni-corupti,Care este situația juridică a unui politician într-un dosar de abuz în serviciu?,ro,propus,model,descriere: situația juridică a fiecărui caz
-Q371,romania-fara-gropi,Cum urmăresc dacă groapa raportată de mine a fost reparată?,ro,propus,model,capacitate: trimite sau urmărește o sesizare
-Q372,romania-fara-gropi,Cum anunț autoritățile că un drum din localitate e plin de gropi?,ro,propus,model,subiect: infrastructură locală; drumuri
-Q373,sanatate-mintala,Ce ghid practic există pentru a gestiona un atac de panică?,ro,propus,model,format: ghid; subiect: sănătate mintală
-Q374,sanatate-mintala,Cum recunosc semnele depresiei și unde învăț ce pot face?,ro,propus,model,scop: informare și învățare; sănătate mintală
+Q348,universitatile-romaniei,Câți studenți a avut Clujul în 1992 față de anul acesta?,ro,acceptat,model,"descriere: studenți pe orașe, 1992–2026"
+Q349,demoanaf,Cum verific dacă o firmă există după codul unic de înregistrare?,ro,acceptat,model,descriere: verifică firme după CUI
+Q350,domnule-primar,Ce probleme de infrastructură locală se semnalau cel mai des primarilor?,ro,acceptat,model,"subiecte: administrație publică, teritoriu"
+Q351,evermed,Ce clinici private din oraș au contract cu casa de asigurări de sănătate?,ro,acceptat,model,descriere: clinici private cu contract CNAS
+Q352,evermed,Ce documente îmi trebuie de la medicul de familie ca să merg la o clinică privată decontată?,ro,acceptat,model,descriere: trimitere de la medicul de familie
+Q353,harta-banilor-publici,Ce firme au câștigat cele mai multe contracte de achiziții publice și unde?,ro,acceptat,model,"tagline: achizițiile publice, pe hartă; offline"
+Q354,harta-banilor-publici,Cum se distribuiau geografic cheltuielile statului prin achiziții publice în trecut?,ro,acceptat,model,subiect: achiziții publice; format hartă
+Q355,harta-vaccinarii,Mai atinge vreun județ pragul de 95% la vaccinul ROR?,ro,acceptat,model,descriere: niciun județ nu atinge 95% la ROR
+Q356,harta-vaccinarii,De ce nu pot compara direct acoperirea vaccinală din 2024 cu cea din 2025?,ro,acceptat,model,descriere: metodă de calcul schimbată din 2025
+Q357,ia-statul-la-intrebari,Ce instituții primeau cele mai multe cereri de informații publice pe platformă?,ro,acceptat,model,tagline: cereri de informații publice
+Q358,imobile-rapps,Ce imobile ale statului sunt libere și propuse spre închiriere?,ro,acceptat,model,"descriere: imobile libere, propuse spre închiriere"
+Q359,imobile-rapps,Ce clădiri ale statului sunt propuse spre vânzare de administratorul lor?,ro,acceptat,model,descriere: imobile propuse spre vânzare
+Q360,mari-corupti,"Ce pedepse au primit persoanele condamnate pentru corupție, în ordinea gravității?",ro,acceptat,model,"subiecte: corupție, condamnări; vizualizare"
+Q361,multumesc,Ce parlamentari aveau cele mai multe voturi sau luări de cuvânt în Parlament?,ro,acceptat,model,subiect: activitate parlamentară; offline
+Q362,multumesc,Cum puteam urmări ce făcea alesul meu în Parlament?,ro,acceptat,model,capacitate: monitorizează; instituție: Parlament
+Q363,muzeul-coruptiei,Ce fel de test sau joc te învăța cum să recunoști un act de corupție?,ro,acceptat,model,formate: joc sau test; offline
+Q364,muzeul-coruptiei,Ce colecție de cazuri celebre de mită prezenta un muzeu virtual al corupției?,ro,acceptat,model,format: catalog sau colecție; offline
+Q365,nu-astepta-supereroi,Unde găseam adresa de e-mail sau telefonul consilierilor locali dintr-un oraș?,ro,acceptat,model,tagline: date de contact ale consilierilor locali
+Q366,nu-astepta-supereroi,"Existau liste cu toți consilierii locali aleși, pe primării?",ro,acceptat,model,subiect: reprezentanți aleși; registru
+Q367,piata-de-spaga,Cum anunțam anonim o dată când mi s-a cerut șpagă la un ghișeu?,ro,acceptat,model,capacitate: trimite sau urmărește o sesizare
+Q368,piata-de-spaga,Ce sume de mită erau raportate de cetățeni pentru servicii publice?,ro,acceptat,model,subiect: corupție; transparență; offline
+Q369,politicieni-corupti,Ce politicieni au fost achitați după ce fuseseră trimiși în judecată pentru corupție?,ro,acceptat,model,"descriere: cercetați, condamnați sau achitați"
+Q370,politicieni-corupti,Care este situația juridică a unui politician într-un dosar de abuz în serviciu?,ro,acceptat,model,descriere: situația juridică a fiecărui caz
+Q371,romania-fara-gropi,Cum urmăresc dacă groapa raportată de mine a fost reparată?,ro,acceptat,model,capacitate: trimite sau urmărește o sesizare
+Q372,romania-fara-gropi,Cum anunț autoritățile că un drum din localitate e plin de gropi?,ro,acceptat,model,subiect: infrastructură locală; drumuri
+Q373,sanatate-mintala,Ce ghid practic există pentru a gestiona un atac de panică?,ro,acceptat,model,format: ghid; subiect: sănătate mintală
+Q374,sanatate-mintala,Cum recunosc semnele depresiei și unde învăț ce pot face?,ro,acceptat,model,scop: informare și învățare; sănătate mintală

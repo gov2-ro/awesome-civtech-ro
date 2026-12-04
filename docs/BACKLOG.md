@@ -546,7 +546,8 @@ and mention the untranslated keys `ep.seap-cpv-top.description`, `ep.seap-cpv-an
       - [x] Owner (O5), 2026-12-05: 16 typed links on 15 entries in `intrari.csv`; access items 263 to 274 (report section 15).
       - [ ] Owner: the access links of `lista-firme`, `banii-nostri` and `statul-meu` stay untyped: the only address on record is an example call. Done on 2026-12-05 (owner): `ins-gov2` has `api:https://ins.gov2.ro/api.html` and `mcp:https://api-ins.gov2.ro/mcp`; `insseption` has `api:` on its reference page.
       - [ ] Owner: confirm the typed links of `org-gov2` and `solomonar`; they rest on the inventory only. Done on 2026-12-05: the owner gave the `monitorul-ai` endpoint, `mcp:https://monitorul.ai/mcp/server`.
-      - [ ] Owner: read and accept the 27 proposed example questions Q348 to Q374 (16 of the 17 projects with fewer than 2 accepted questions; `sursa=model`, `stare=propus`). `bani-pierduti` has no description, so no question can come from the catalogue: write its description first.
+      - [x] Owner, 2026-12-05: the 27 example questions Q348 to Q374 are `acceptat` (16 projects). Index at reference date 2026-12-04: generation `2b854df9cc6a`, 367 example questions; answer 41/41, none 4/4, hidden 2/2, broad 3/3; the pilot refuses P11 and P12.
+      - [ ] Editor: `bani-pierduti` has no description, so no example question can come from the catalogue. Write its description first.
       - [ ] Designer: update the P09 key of the routing pilot. `insseption` now has a typed API address, so the client can give it.
       - [x] Phrase rule decided, 2026-12-05: `hybrid` (a one-word phrase needs the exact folded word; two or more words can match on stems); setting `phrase_match` with 4 tests (report section 15).
       - [ ] Designer: add a token-overlap warning to `validate.py`. The current warning catches only exact folded equality.
