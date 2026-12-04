@@ -34,12 +34,12 @@ Field-level meaning is thinner than group-level meaning. Source-declared field d
 
 ## 2. Coverage before and after
 
-The 192 projects and resources of the catalogue (the finder lists the 142 that are in scope):
+The 192 projects and resources of the catalogue (the finder lists the 141 that are in scope):
 
 | Measure | Baseline | Now |
 | --- | ---: | ---: |
-| Catalogue entries | 140 | 208 |
-| Projects / resources / organisations | 106 / 21 / 13 | 152 / 40 / 16 |
+| Catalogue entries | 140 | 209 |
+| Projects / resources / organisations | 106 / 21 / 13 | 152 / 40 / 17 |
 | Projects and resources (catalogue, hidden entries included) | 127 | 192 |
 | Entries with structured field evidence | 14 | 87 |
 | Projects/resources without extracted structured fields | 113 | 105 |
@@ -48,7 +48,7 @@ The 192 projects and resources of the catalogue (the finder lists the 142 that a
 | Source-scoped field records (paths, not variables) | 2,302 | 10,243 |
 | Schema declarations / sampled JSON paths / CSV headers / INS dimensions | 1,312 / 904 / 82 / 4 | 2,300 / 5,156 / 415 / 4 |
 | HTML control candidates / entries with candidates | 308 / 78 | 473 / 122 |
-| Partial / unconfirmed profiles (all 140 entries) | 78 / 62 | 154 / 54 |
+| Partial / unconfirmed profiles (all 140 entries) | 78 / 62 | 154 / 55 |
 | Accepted provider relations / entries with accepted providers | 26 / 11 | 222 / 77 |
 | Pending provider proposals (review items D132 and later) | 15 | 10 |
 | Proposed business-variable groups | 7 | 46 |
@@ -57,7 +57,7 @@ The 192 projects and resources of the catalogue (the finder lists the 142 that a
 
 Review state, counted from the tracked files. Provider items (`camp` `surse_date`): 118 in all; deschis 10, acceptat 94, respins 11, amanat 0, tehnic 3. Variable groups: 46 in all; propus 0, revizuit 46, respins 0, amanat 0. Group members (selectors): 236 in all; propus 0, confirmat 236, exclus 0.
 
-Scope of the data finder (`/date/`): 142 of the 186 public projects and resources are in scope. An entry is in scope when it is not inactive (`offline`, `arhivat`) and its `relatie_date` is `date-publice`, `date-proprii` or `calcul`. The finder leaves out 44: 27 without data (`fara-date`), 0 not assessed (empty value), 17 inactive (counted first: an inactive entry is never counted as another reason). 6 hidden entries (`ascuns`) are in no count of this paragraph.
+Scope of the data finder (`/date/`): 141 of the 185 public projects and resources are in scope. An entry is in scope when it is not inactive (`offline`, `arhivat`) and its `relatie_date` is `date-publice`, `date-proprii` or `calcul`. The finder leaves out 44: 27 without data (`fara-date`), 0 not assessed (empty value), 17 inactive (counted first: an inactive entry is never counted as another reason). 7 hidden entries (`ascuns`) are in no count of this paragraph.
 
 Field records by evidence type now: observat-in-esantion-json 5,156, declarat-in-schema 2,300, declarat-in-cod-sursa 1,328, neprecizat-in-antet-csv 415, exemplu-in-documentatie 364, antet-tabel-html 236, declarat-in-lista-baza 171, declarat-in-metadate 68, declarat-in-tabel-documentatie 53, declarat-in-documentatie-api 48, declarat-in-lista-documentatie 40, declarat-in-text-documentatie 36, utilizat-in-cod-pagina 28.
 
@@ -78,14 +78,14 @@ Coverage by measure, for the 192 projects and resources (`acoperire.csv` has the
 Totals add the per-entry counts. A source that several entries share counts once for each of them, so the field total here is higher than the number of distinct field records above.
 Denominators are defined in `docs/DATA-SCHEMA.md` (Coverage export). Entries without a structured source have an empty (unknown) measure count, not zero.
 
-All 208 catalogue entries (hidden entries included):
+All 209 catalogue entries (hidden entries included):
 
 | State | Entries |
 | --- | ---: |
 | blocat | 6 |
 | cu-surse-structurate | 87 |
 | fara-date | 27 |
-| in-afara-ariei | 16 |
+| in-afara-ariei | 17 |
 | inactiv | 19 |
 | investigat-fara-surse | 4 |
 | neevaluat | 2 |

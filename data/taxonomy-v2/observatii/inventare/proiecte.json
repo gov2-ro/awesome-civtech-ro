@@ -12184,6 +12184,26 @@
         "Nu s-a verificat un dicționar sau o schemă de date în această trecere.",
         "Colectarea statică nu a confirmat o pagină de documentare specifică proiectului."
       ]
+    },
+    {
+      "slug": "structured-world",
+      "nume": "Structured World",
+      "stare": "propunere",
+      "completitudine": "neconfirmat",
+      "scop": "Asociație pentru software open source, date deschise și infrastructură digitală",
+      "permite": [],
+      "formate_catalogate": [],
+      "baza_descrierii": {
+        "tabel": "intrari.csv",
+        "slug": "structured-world"
+      },
+      "intrari_utilizator": [],
+      "surse_structurate": [],
+      "campuri_din_surse": 0,
+      "lacune": [
+        "Inventar parțial. Controalele HTML și tipurile observate nu definesc întregul model de date.",
+        "Nu s-a verificat un dicționar sau o schemă de date în această trecere."
+      ]
     }
   ]
 }

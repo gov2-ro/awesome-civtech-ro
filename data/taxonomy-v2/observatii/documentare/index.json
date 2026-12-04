@@ -12655,6 +12655,94 @@
       ]
     },
     {
+      "slug": "structured-world",
+      "url": "https://sw.foundation/",
+      "state": "documentatie-gasita",
+      "inventory_completeness": "neanalizat",
+      "pages": [
+        {
+          "url": "https://sw.foundation/",
+          "final_url": "https://sw.foundation/",
+          "http_status": 200,
+          "fetched_at": "2026-12-04T19:49:09.506178+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "pagina",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Open source and open data non-profit | Structured World",
+          "sections": [],
+          "sha256": "c73ac5127ba1d11ff0f5c09990975882e47aa796be7334d2450585e356b74311",
+          "snapshot": "pagini/c702eadff5cdfa12e195aae0.json",
+          "text_chars": 1518
+        },
+        {
+          "url": "https://sw.foundation/llms.txt",
+          "final_url": "https://sw.foundation/llms.txt",
+          "http_status": 404,
+          "fetched_at": "2026-12-04T19:49:09.658535+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "llms",
+          "scope": "proiect"
+        },
+        {
+          "url": "https://sw.foundation/taxonomy",
+          "final_url": "https://sw.foundation/taxonomy",
+          "http_status": 200,
+          "fetched_at": "2026-12-04T19:49:09.892968+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "despre",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "structured.world: open data about products | Structured World",
+          "sections": [],
+          "sha256": "3ed8363a6722bff628301dea64364226699711ce93200bdf0e4be602d81389d6",
+          "snapshot": "pagini/0b4e134fa9881004f09a80c4.json",
+          "text_chars": 3943
+        },
+        {
+          "url": "https://sw.foundation/about",
+          "final_url": "https://sw.foundation/about",
+          "http_status": 200,
+          "fetched_at": "2026-12-04T19:49:10.131014+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "despre",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "About | Structured World",
+          "sections": [
+            {
+              "kind": "despre",
+              "heading": "About",
+              "url": "https://sw.foundation/about"
+            }
+          ],
+          "sha256": "11b0ed96a2bf91e9a5f9e06f6e529da57643c462688329a13bb56acdc4e29c84",
+          "snapshot": "pagini/01923b784db51cb920eec758.json",
+          "text_chars": 1380
+        },
+        {
+          "url": "https://sw.foundation/ro/about",
+          "final_url": "https://sw.foundation/ro/about",
+          "http_status": 200,
+          "fetched_at": "2026-12-04T19:49:10.302923+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "despre",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Despre | Structured World",
+          "sections": [],
+          "sha256": "842592a19bf06a5e1ecfd8505a764a86fe755036691ba67f37d45eae9b47f5df",
+          "snapshot": "pagini/afb23219b428b3f6323ee48a.json",
+          "text_chars": 1502
+        }
+      ]
+    },
+    {
       "slug": "tabela-gara-de-nord",
       "url": "https://tabelagn.online/",
       "state": "documentatie-gasita",
