@@ -183,6 +183,76 @@
       ]
     },
     {
+      "slug": "acelasi-drum-cu-trenul",
+      "url": "https://nicolaeurs.ro/trenul/",
+      "state": "documentatie-neconfirmata",
+      "inventory_completeness": "neanalizat",
+      "pages": [
+        {
+          "url": "https://nicolaeurs.ro/trenul/",
+          "final_url": "https://nicolaeurs.ro/trenul/",
+          "http_status": 200,
+          "fetched_at": "2026-12-02T16:53:02.714115+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "pagina",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Același drum cu trenul: cât dura drumul în 1914, 1974 și azi · România Interactivă",
+          "sections": [],
+          "sha256": "30f8325f559577587996802f18dd899700f6900c95609cd3c7db2c150b40bd2f",
+          "snapshot": "pagini/cf1cc7eaf6e904f2e9ad440d.json",
+          "text_chars": 5294
+        },
+        {
+          "url": "https://nicolaeurs.ro/trenul/llms.txt",
+          "final_url": "https://nicolaeurs.ro/trenul/llms.txt",
+          "http_status": 404,
+          "fetched_at": "2026-12-02T16:53:03.287264+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "llms",
+          "scope": "proiect"
+        },
+        {
+          "url": "https://nicolaeurs.ro/llms.txt",
+          "final_url": "https://nicolaeurs.ro/llms.txt",
+          "http_status": 200,
+          "fetched_at": "2026-12-02T16:53:03.872726+00:00",
+          "content_type": "text/plain",
+          "state": "colectat",
+          "kind": "llms",
+          "scope": "gazda-comuna",
+          "truncated": false,
+          "title": "",
+          "sections": [],
+          "sha256": "cd7bd81cee9af60686503d3e968cdc1eff16c84d8acff6e63f4fbc36075bafdd",
+          "snapshot": "pagini/86f9eb4e023bd0db2c3896a4.json",
+          "text_chars": 3947
+        },
+        {
+          "url": "https://nicolaeurs.ro/trenul/metodologie/",
+          "final_url": "https://nicolaeurs.ro/trenul/metodologie/",
+          "http_status": 404,
+          "fetched_at": "2026-12-02T16:53:04.190497+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "metodologie",
+          "scope": "proiect"
+        },
+        {
+          "url": "https://nicolaeurs.ro/trenul/despre/",
+          "final_url": "https://nicolaeurs.ro/trenul/despre/",
+          "http_status": 404,
+          "fetched_at": "2026-12-02T16:53:04.467508+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "despre",
+          "scope": "proiect"
+        }
+      ]
+    },
+    {
       "slug": "achizitii-directe-ti-2026",
       "url": "https://achizitii-directe-ti-2026.mariuscomper.uk/",
       "state": "documentatie-gasita",

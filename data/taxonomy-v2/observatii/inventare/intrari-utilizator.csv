@@ -468,3 +468,7 @@ tabela-gara-de-nord,from,time,,https://tabelagn.online/,/input_candidates/4,cont
 tabela-gara-de-nord,to,time,,https://tabelagn.online/,/input_candidates/5,control-html-candidat
 tabela-gara-de-nord,board,,,https://tabelagn.online/,/input_candidates/6,control-html-candidat
 tabela-gara-de-nord,f-switch,checkbox,,https://tabelagn.online/,/input_candidates/7,control-html-candidat
+acelasi-drum-cu-trenul,inA,,,https://nicolaeurs.ro/trenul/,/input_candidates/0,control-html-candidat
+acelasi-drum-cu-trenul,inB,,,https://nicolaeurs.ro/trenul/,/input_candidates/1,control-html-candidat
+acelasi-drum-cu-trenul,chg,checkbox,,https://nicolaeurs.ro/trenul/,/input_candidates/2,control-html-candidat
+acelasi-drum-cu-trenul,inG,,,https://nicolaeurs.ro/trenul/,/input_candidates/3,control-html-candidat

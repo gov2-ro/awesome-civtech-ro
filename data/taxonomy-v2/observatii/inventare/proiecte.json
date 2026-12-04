@@ -12100,6 +12100,90 @@
         "Inventar parțial. Controalele HTML și tipurile observate nu definesc întregul model de date.",
         "Nu s-a verificat un dicționar sau o schemă de date în această trecere."
       ]
+    },
+    {
+      "slug": "acelasi-drum-cu-trenul",
+      "nume": "Același drum cu trenul",
+      "stare": "propunere",
+      "completitudine": "partial",
+      "scop": "Cât dura drumul cu trenul între două gări, în nouă mersuri din 1914 până în 2026",
+      "permite": [
+        "Compară",
+        "Caută și consultă"
+      ],
+      "formate_catalogate": [
+        "Vizualizare de date",
+        "Hartă"
+      ],
+      "baza_descrierii": {
+        "tabel": "intrari.csv",
+        "slug": "acelasi-drum-cu-trenul"
+      },
+      "intrari_utilizator": [
+        {
+          "nume": "inA",
+          "rol": "control-utilizator",
+          "tip_control_html": null,
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://nicolaeurs.ro/trenul/",
+            "sha256": "30f8325f559577587996802f18dd899700f6900c95609cd3c7db2c150b40bd2f",
+            "sha256_lista_controale": "efc71a6eb899f422a34a88b2a25024aff2f551abd06cebae23e8c35695913e8e",
+            "pointer_snapshot": "/input_candidates/0",
+            "snapshot": "documentare/pagini/cf1cc7eaf6e904f2e9ad440d.json"
+          }
+        },
+        {
+          "nume": "inB",
+          "rol": "control-utilizator",
+          "tip_control_html": null,
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://nicolaeurs.ro/trenul/",
+            "sha256": "30f8325f559577587996802f18dd899700f6900c95609cd3c7db2c150b40bd2f",
+            "sha256_lista_controale": "efc71a6eb899f422a34a88b2a25024aff2f551abd06cebae23e8c35695913e8e",
+            "pointer_snapshot": "/input_candidates/1",
+            "snapshot": "documentare/pagini/cf1cc7eaf6e904f2e9ad440d.json"
+          }
+        },
+        {
+          "nume": "chg",
+          "rol": "control-utilizator",
+          "tip_control_html": "checkbox",
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://nicolaeurs.ro/trenul/",
+            "sha256": "30f8325f559577587996802f18dd899700f6900c95609cd3c7db2c150b40bd2f",
+            "sha256_lista_controale": "efc71a6eb899f422a34a88b2a25024aff2f551abd06cebae23e8c35695913e8e",
+            "pointer_snapshot": "/input_candidates/2",
+            "snapshot": "documentare/pagini/cf1cc7eaf6e904f2e9ad440d.json"
+          }
+        },
+        {
+          "nume": "inG",
+          "rol": "control-utilizator",
+          "tip_control_html": null,
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://nicolaeurs.ro/trenul/",
+            "sha256": "30f8325f559577587996802f18dd899700f6900c95609cd3c7db2c150b40bd2f",
+            "sha256_lista_controale": "efc71a6eb899f422a34a88b2a25024aff2f551abd06cebae23e8c35695913e8e",
+            "pointer_snapshot": "/input_candidates/3",
+            "snapshot": "documentare/pagini/cf1cc7eaf6e904f2e9ad440d.json"
+          }
+        }
+      ],
+      "surse_structurate": [],
+      "campuri_din_surse": 0,
+      "lacune": [
+        "Inventar parțial. Controalele HTML și tipurile observate nu definesc întregul model de date.",
+        "Nu s-a verificat un dicționar sau o schemă de date în această trecere.",
+        "Colectarea statică nu a confirmat o pagină de documentare specifică proiectului."
+      ]
     }
   ]
 }
