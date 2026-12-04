@@ -557,7 +557,7 @@ and mention the untranslated keys `ep.seap-cpv-top.description`, `ep.seap-cpv-an
       - [ ] Designer: the prefix5 limits (words of 4 letters or fewer; `department`/`departe`). A fourth variant is a spec change.
       - [ ] Run the routing pilot through a real client (client advice is pending). Freeze the retrieval settings before scoring the six independent questions.
       - [ ] Pre-existing defect at `v0.94.0`: `test_inventory_report.Coverage.test_the_tracked_files_are_current` fails (a tracked generated file is stale). Regenerate it with `scripts/inventory_report.py`.
-      - [ ] Merge: the owner's checkout has staged edits to `docs/ACTIVITY.md` and `docs/BACKLOG.md` (post-alpha review queue). Expect a small conflict.
+      - [x] Merge, 2026-12-05: `baby-ina-build` is merged into `baby-ina` (`072edfe`), local only. The post-alpha review queue was committed first (`2d8876f`); `ACTIVITY.md` keeps both texts.
       - [ ] Hosting: [`briefs/baby-ina-deploy.md`](briefs/baby-ina-deploy.md) (draft; waits for the build).
       - [ ] Version 2, places: read the per-UAT links of `ciulei` (`data/uat-links/`, 8 services, 16,339 observed rows) so that a locality in a question returns the direct page of each project. Needs a brief in `ciulei` and a spec section (spec section 10).
       - [ ] Report to the owner of `ciulei`: two `civtech_slug` values of `data/uat-links/services.csv` differ from the catalogue slugs (`cecumparaprimaria` → `ce-cumpara-primaria`, `romaniatransparenta` → `romania-transparenta`).
