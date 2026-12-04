@@ -1,6 +1,6 @@
 # Baby INA — ce este, pe scurt
 
-> **Stare la 2026-12-04: doar proiect.** Baby INA nu este construit și nu rulează nicăieri. Nu are încă o adresă publică.
+> **Stare la 2026-12-04: doar proiect.** Baby INA nu este construit și nu rulează nicăieri. Adresa aleasă, `https://api-civtech.gov2.ro/mcp`, nu funcționează încă.
 > Textul de mai jos descrie ce va face versiunea 1, după specificația [`docs/specs/baby-ina.md`](../specs/baby-ina.md).
 
 ## Ce este
@@ -51,13 +51,12 @@ Exemplele vin dintr-o listă de test în lucru. Lista nu este încă revizuită.
 Pe serverul public, Baby INA va înregistra fiecare întrebare primită și lista proiectelor date ca răspuns.
 Scopul este îmbunătățirea catalogului. Înregistrarea nu conține adresa IP și nici numele aplicației care întreabă.
 Furnizorul de găzduire poate păstra, un timp limitat, date despre conexiune.
-Jurnalul nu se publică: ⟦O6 — publicarea jurnalului, nedecisă; recomandarea este „nu”⟧.
+Jurnalul nu se publică.
 **Nu trimite date personale sau confidențiale în întrebări.**
 
 ## Mai departe
 
 - Cum alege proiectele și ce limite are: [`cum-functioneaza.md`](cum-functioneaza.md).
 - Nota pentru autorii proiectelor (în engleză): [`note-for-authors.md`](note-for-authors.md).
-- Adresa publică: ⟦O1 — adresa publică, nedecisă⟧.
-- Licența: ⟦O2 — fraza de licență, nedecisă⟧.
-- Publicarea jurnalului: ⟦O6 — nedecisă; recomandarea este „nu”⟧.
+- Adresa publică, după lansare: `https://api-civtech.gov2.ro/mcp`. Acum nu funcționează.
+- Licența: datele catalogului se pot refolosi conform EUPL v1.2. Fiecare răspuns poartă fraza „Source: CivTech România (civtech.gov2.ro), EUPL-1.2.”

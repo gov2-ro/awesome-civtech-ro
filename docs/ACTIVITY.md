@@ -21,6 +21,7 @@
 - `docs/baby-ina/cum-functioneaza.md` (Romanian): the data, the four tools, the matching, places, the access recipe, refusals, the call log, limits, what is not in version 1.
 - `docs/baby-ina/note-for-authors.md` (English): the note that the owner sends to each project's author.
 - Every fact comes from the spec at `cdb8159`. Each document says that nothing is built. O1 and O2 are placeholders.
+- After the owner's decisions (v0.93.0): the placeholders O1, O2 and O6 carry the decided values. The host `api-civtech.gov2.ro/mcp` is named as chosen and not working yet.
 
 **Hard**
 - The index also carries generated observations (status, score, inventory keywords), not only accepted facts. The documents say so.

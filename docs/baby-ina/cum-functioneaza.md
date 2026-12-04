@@ -122,7 +122,7 @@ Baby INA nu testează nicio adresă. Rețeta spune ce a înregistrat catalogul �
 - Jurnalul **nu** păstrează adresa IP, antetele cererii sau numele aplicației. Pentru o cerere respinsă ca invalidă sau din cauza aglomerării, păstrează doar mărimea și o amprentă (SHA-256) a argumentelor, nu textul.
 - Furnizorul de găzduire poate păstra, un timp limitat, date despre conexiune.
 - Un om citește jurnalul pentru a găsi sinonime și întrebări-exemplu noi. Niciun script nu mută o întrebare din jurnal în catalog.
-- Fișierul jurnalului nu se publică și nu intră în repository. O întrebare din jurnal devine publică doar ca rând în `intrebari.csv`, scris de un om și acceptat de proprietarul catalogului. ⟦O6 — publicarea jurnalului, nedecisă; recomandarea este „nu”⟧
+- Fișierul jurnalului nu se publică și nu intră în repository. O întrebare din jurnal devine publică doar ca rând în `intrebari.csv`, scris de un om și acceptat de proprietarul catalogului.
 
 ## 9. Limitele cunoscute
 
@@ -139,8 +139,7 @@ Baby INA nu testează nicio adresă. Rețeta spune ce a înregistrat catalogul �
 - **Căutarea cu embeddings.** Respinsă: un model la rulare costă și dă rezultate greu de testat.
 - **O pagină de chat.** Baby INA este pentru asistenți. Site-ul își păstrează căutarea.
 
-## Deciziile deschise
+## Adresa și licența
 
-- Adresa publică: ⟦O1 — adresa publică, nedecisă⟧.
-- Fraza de licență din răspunsuri: ⟦O2 — fraza de licență, nedecisă⟧.
-- Publicarea jurnalului: ⟦O6 — nedecisă; recomandarea este „nu”⟧.
+- Adresa publică, după lansare: `https://api-civtech.gov2.ro/mcp`. Acum nu funcționează.
+- Fraza de licență din fiecare răspuns și din instrucțiunile serverului: „Source: CivTech România (civtech.gov2.ro), EUPL-1.2.”

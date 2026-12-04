@@ -1,6 +1,6 @@
 # Baby INA — a note for the authors of catalogued projects
 
-> **State on 2026-12-04: design only.** Baby INA is not built, not hosted, and has no public address. This note describes the planned version 1.
+> **State on 2026-12-04: design only.** Baby INA is not built and not hosted. The chosen address, `https://api-civtech.gov2.ro/mcp`, does not work yet. This note describes the planned version 1.
 > The facts come from the spec, [`docs/specs/baby-ina.md`](../specs/baby-ina.md). When this note and the spec differ, the spec is correct.
 
 You receive this note because your project is an entry of the [CivTech România](https://civtech.gov2.ro/) catalogue.
@@ -67,7 +67,7 @@ The log does **not** keep an IP address, a request header or a client name. For 
 The hosting platform's access logs may keep connection metadata for a limited time.
 
 A person reads the log to find new synonyms and example questions for the catalogue. No script moves a logged question into the catalogue.
-The log file is not published and not committed. A logged question becomes public only as a row of `intrebari.csv` that a person wrote and the catalogue owner accepted. ⟦O6 — publication of the log, not decided; the recommendation is "no"⟧
+The log file is not published and not committed. A logged question becomes public only as a row of `intrebari.csv` that a person wrote and the catalogue owner accepted.
 The server tells every client this, and asks the client not to send personal or confidential information.
 
 ## 6. What it does not know
@@ -115,9 +115,8 @@ The first candidates are keyless open APIs and public MCP servers that the catal
 
 ## 10. Address and licence
 
-- Public address of the server: ⟦O1 — public host name, not decided⟧.
-- Licence sentence in each result: ⟦O2 — licence sentence, not decided⟧.
-- Publication of the call log: ⟦O6 — not decided; the recommendation is "no"⟧.
+- Public address of the server, after the launch: `https://api-civtech.gov2.ro/mcp`. It does not work now.
+- Licence sentence in each result and in the server instructions: "Source: CivTech România (civtech.gov2.ro), EUPL-1.2."
 
 ## More
 
