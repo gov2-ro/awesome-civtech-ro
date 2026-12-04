@@ -1,5 +1,33 @@
 # Activity
 
+## 2026-12-04 — Baby INA implementation handoff
+
+**Done**
+- Updated the product spec and build brief with index admission rules, a reproducible generation hash, per-address recipe tests and MCP checks in CI.
+- Put the 12-case routing pilot before editorial drafting. The accepted 50-question fixture stays the regression baseline.
+
+**Hard**
+- At the same catalogue revision, advancing the reference date by one day changed one score. The replay check now fixes the reference date.
+- The old brief applied the 85% target to simulated approvals. The accepted spec applies it to the actual index.
+
+**Decided**
+- Use one local build handoff. The six independent questions can arrive later. This lets the implementer measure the baseline immediately.
+- Left the maximum cache age for the owner before hosting. The proposal balances outage availability against delay in applying opt-outs.
+
+## 2026-12-04 — Baby INA routing pilot before development
+
+**Done**
+- Added 12 draft questions, a separate scoring key and a reproducible offline probe under `ina/eval/routing-pilot/`.
+- Checked the key against the 201-entry build at `b776add`. Discovery passed 10/10 cases. Abstention passed 0/2.
+
+**Hard**
+- A passport appointment request scored 8.50 and live emergency waiting times scored 7.86. An evidenced ONRC route scored 7.60.
+- No MCP implementation exists yet. The pilot could measure ranking and abstention only.
+
+**Decided**
+- Kept the accepted evaluation fixture separate. Two pilot questions predate Baby INA. The audit author wrote the other ten.
+- Reserved a separate six-question sample for human contributors. Tuning on that sample would consume its value as an independent check.
+
 ## 2026-12-04 — Baby INA: the owner's decisions (Fable, design session)
 
 **Done**

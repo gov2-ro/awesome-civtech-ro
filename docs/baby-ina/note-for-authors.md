@@ -48,7 +48,9 @@ The catalogue keeps a list of hosts that forbid automated access (`data/taxonomy
 When an address of your entry is on a listed host, the access recipe reports it as `interzis`, with the reason and the date.
 The server instructions tell the client not to request that address with a tool, and to give the address to the person instead.
 
-An address is `permis` only when an accepted data-set card declares an open API (no key) or a file download, and the host is not on the list. Every other address is `necunoscut`.
+The catalogue also checks your entry's main host. If that host is listed, the restriction applies to its recipe items, including external downloads. The recipe identifies the host that caused the restriction.
+
+An accepted card can mark a recorded address `permis` for an open API or file download once both host checks pass. Other unrestricted items are `necunoscut`.
 
 When a card says that you give the data on request (`la-cerere`), the recipe tells the person to ask your project. That item is `interzis` on a listed host and `necunoscut` otherwise. Its address can be empty.
 

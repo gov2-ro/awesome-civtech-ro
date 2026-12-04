@@ -23,6 +23,8 @@ The server reads the published index; a catalogue change needs no deploy.
 
 ### B. Steps on the VPS (the owner runs them, or approves each one)
 
+Before public hosting, the owner sets the longest outage during which a cached index may still serve entries. A hidden project can otherwise remain available throughout an index outage. Proposed starting value: 24 hours since the last successful validation of the remote index (a valid 200 or a matching 304). Persist that time with the cache. A process restart must preserve its age. If the owner adopts the bound, test expiration, unavailable responses and recovery before enabling traffic. The local build can proceed while this hosting decision is open.
+
 1. Create the DNS name and the tunnel route for the chosen host (decision O1).
 2. Create the service user, the folders and the environment file. Set `INA_ALLOWED_HOSTS`, `INA_CACHE_DIR`, `INA_LOG_CALLS=true` and `INA_LOG_DIR`.
 3. Run `deploy.sh`. Start the service.

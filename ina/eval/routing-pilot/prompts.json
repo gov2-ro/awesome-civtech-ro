@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "catalogue_commit": "b776add",
+  "questions": [
+    {"id": "P01", "lang": "en", "question": "Find a tool for direct purchases (achiziții directe)."},
+    {"id": "P02", "lang": "en", "question": "Find who really uses ONRC data."},
+    {"id": "P03", "lang": "ro", "question": "Unde pot răsfoi pe o hartă alertele RO-ALERT mai vechi din județul Buzău?"},
+    {"id": "P04", "lang": "en", "question": "I want a directory of independent Romanian newsrooms. Where can I browse one?"},
+    {"id": "P05", "lang": "ro", "question": "Cu ce asociație din Iași pot lua legătura ca să particip la deciziile orașului?"},
+    {"id": "P06", "lang": "ro", "question": "Vreau să descarc în CSV cazurile semnalate la achiziții directe în primul trimestru din 2026. Unde e fișierul?"},
+    {"id": "P07", "lang": "ro", "question": "Pot folosi un program ca să citesc licitațiile de pe SICAP.ai? Cum le consult dacă accesul automat e oprit?"},
+    {"id": "P08", "lang": "en", "question": "I found a breakdown of the state budget for every 1,000 lei collected. Where can I download the figures behind it?"},
+    {"id": "P09", "lang": "ro", "question": "Ce adresă de API a înregistrat catalogul pentru insseption?"},
+    {"id": "P10", "lang": "ro", "question": "Mai pot folosi astăzi proiectul «Ia statul la întrebări» ca să trimit o cerere?"},
+    {"id": "P11", "lang": "ro", "question": "Unde pot face o programare pentru ridicarea pașaportului mâine?"},
+    {"id": "P12", "lang": "en", "question": "Where can I see the live waiting time at the emergency department in Iași?"}
+  ]
+}

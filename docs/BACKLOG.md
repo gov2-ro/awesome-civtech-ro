@@ -532,7 +532,11 @@ and mention the untranslated keys `ep.seap-cpv-top.description`, `ep.seap-cpv-an
       catalogue entries and accepted providers (ANAF, BNR, ONRC, INS, AEP, SEAP), and its declared request fields to the variable groups. Correspondence only; no import.
 - [~] Baby INA: an MCP server that finds the catalogue entries for a question (owner request, 2026-12-04; the earlier idea of this item).
       Spec: [`specs/baby-ina.md`](specs/baby-ina.md). Version 1 returns the entries, the reason of each match and an access recipe; it calls no model and no upstream.
-      - [x] Spec, briefs and the drafted evaluation set (51 questions), 2026-12-04, branch `baby-ina`.
+      - [x] Spec, briefs and the drafted evaluation set (50 questions), 2026-12-04, branch `baby-ina`.
+      - [x] Prepared the [routing pilot](../ina/eval/routing-pilot/README.md) at `b776add`. The lexical probe found 10/10 routes and abstained on 0/2 unsupported tasks.
+      - [x] Prepared the [local implementation handoff](briefs/baby-ina-build.md) for v0.94.0. It covers index admission, replay, recipes, both MCP transports and the three evaluation counts.
+      - [ ] Before hosting, decide how long an index outage can delay an author's opt-out. The [deployment brief](briefs/baby-ina-deploy.md) proposes 24 hours.
+      - [ ] Collect six independently worded user questions. Have a second reader label them before the builder runs the holdout. Score usable next steps with the first working MCP client.
       - [x] Owner, 2026-12-04: the evaluation set is accepted as a start; the recommendations O1 to O6 of the spec are accepted (host `api-civtech.gov2.ro/mcp`, licence sentence, bulk acceptance of drafts, all four sections, API links decided one by one, the call log not published); the opt-out by `ascuns` is confirmed.
       - [ ] Build: [`briefs/baby-ina-build.md`](briefs/baby-ina-build.md) (index, checks, tool layer, adapters, evaluation, drafts). Builder: Opus.
       - [ ] Hosting: [`briefs/baby-ina-deploy.md`](briefs/baby-ina-deploy.md) (draft; waits for the build).

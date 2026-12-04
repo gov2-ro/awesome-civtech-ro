@@ -1,6 +1,7 @@
 # Spec: Baby INA — an MCP server that finds the project for a question
 
 Status: accepted 2026-12-04 (owner's answers in sections 11 and 12).
+The v0.94.0 handoff clarifies implementation and tests. Sections 11 and 12 record the owner's decisions.
 Briefs: [`docs/briefs/baby-ina-build.md`](../briefs/baby-ina-build.md) (the build), [`docs/briefs/baby-ina-deploy.md`](../briefs/baby-ina-deploy.md) (the hosting, draft).
 Source: the idea in `docs/BACKLOG.md`, section "Related catalogues". Branch: `baby-ina`.
 Measured at commit `88f4c7b` (2026-12-04). Appendix A gives the method.
@@ -62,7 +63,8 @@ A later version can return the answer for the projects that offer an API or an M
 ## 4. Principles
 
 1. **Catalogue facts only.** The index holds accepted facts: entries `acceptat`, cards `acceptat`, selectors `confirmat` of groups `revizuit`, providers `acceptat`, relations `acceptat`, aliases and example questions `acceptat`. A `propus` row never reaches the index.
-   The index also carries generated observations about an accepted entry, which no person accepts one by one: the site status, the dates `since` and `updated`, the `score` (from `observatii/profil.csv`) and the inventory keywords (from `observatii/inventare/`). They are the same values that the public site shows. A result names them as observations, with the check date.
+   The site vocabulary supplies the labels, codes and declared alternatives for accepted assignments. Its vocabulary lifecycle column is `statut`. At the baseline all 130 concept rows have `statut=propus`. Apply the site's vocabulary resolution rules to these dictionaries. Apply the editorial acceptance rules above to entry assignments, relations, providers, cards, groups, selectors, questions and new aliases.
+   The index also carries generated observations about an accepted entry: status, `since`, `updated`, score and inventory keywords. Preserve the entry's own check date. For a description taken from site metadata, preserve the site's `descSrc` value so clients can identify its source.
 2. **No model.** The server and the build never call a model. The same question and the same generation give the same result.
 3. **No upstream call in version 1.** The server requests one address only: the published index.
 4. **Every project is equal.** No code names a project. Each behaviour comes from catalogue data. This also holds for the owner's own projects.
@@ -90,7 +92,8 @@ ina/server.py  (package `mcp`, pinned; adapters: stdio and stateless Streamable 
 - A catalogue change reaches the server through the published index. The server needs no deploy for it.
 - The index holds plain text. The server folds the text and computes the BM25 statistics at load. With 201 documents this takes milliseconds.
 - `scripts/ina_index.py` reuses the loaders of `scripts/common.py`, `scripts/taxonomy_v2.py`, `scripts/data_cards.py`, `scripts/inventory_concepts.py` and `scripts/inventory_site.py`. It adds no second reader for a file that has one.
-- The index is byte-stable: the same inputs give the same bytes, except the field `generated`. `generation` is the first 12 hex characters of the SHA-256 of the content without `generated`.
+- The build takes one reference date for age-dependent scores and status. Default to the site's build date. Allow a fixed date for replay; use it for the site projection and the INA projection in the same build. Source files and reference date together are the inputs. Entry check dates come from observations.
+- To compute `generation`, omit the top-level `generated` and `generation` fields. Serialize the remaining object with sorted keys, deterministic arrays, compact separators, literal Unicode and UTF-8. Take the first 12 lowercase hex digits of SHA-256. Identical inputs give identical output bytes except for `generated`.
 
 ### 5.2 New hand-edited files
 
@@ -127,7 +130,7 @@ A third small file gives the county names: see section 5.5.
   "catalogue": "https://civtech.gov2.ro/", "licence": { … section 12 … },
   "entries": [ {
       "slug", "kind", "name", "tagline", "description", "url", "page",
-      "status", "since", "updated", "score",
+      "status", "since", "updated", "score", "checked", "descSrc",
       "subjects": [id], "topics": [id], "purposes": [id], "capabilities": [id], "formats": [id],
       "technologies": [id], "institutions": [id],
       "coverageLevel", "areas": [id], "dataDetail", "dataRelation",
@@ -139,7 +142,7 @@ A third small file gives the county names: see section 5.5.
       "keywords":  "inventory keywords, when the entry has an inventory" } ],
   "vocabulary": {
       "topics":    [ {"id", "scheme", "labelRo", "labelEn", "aliases": [{"text","lang"}], "broader": [id], "entries": n} ],
-      "variables": [ {"id", "label", "definition", "category", "family", "aliases": […], "entries": n} ],
+      "variables": [ {"id", "label", "definition", "category", "family", "ambiguities": […], "aliases": […], "entries": n} ],
       "providers": [ {"id", "name", "short", "type", "aliases": […], "entries": n} ],
       "accessKinds": [ {"code", "labelRo", "labelEn", "entries": n} ],
       "counties":  [ {"code", "name"} ] } }
@@ -147,6 +150,7 @@ A third small file gives the county names: see section 5.5.
 
 - `status`, `score`, `since` and `updated` use the same rules as the site (`common.status_of`; `score` and `since` in `build.py`). The index build calls those functions; it does not copy them.
 - `page` is the catalogue page `https://civtech.gov2.ro/<kind>/<slug>/`.
+- Include the site's area IDs and labels in `vocabulary.areas` for `get_project`. Preserve the source language where the catalogue supplies a label in one language only.
 
 ### 5.4 Retrieval
 
@@ -185,7 +189,7 @@ Locality names are not detected in version 1 (3,181 units, many shared names). S
 
 ### 5.6 Server
 
-- `ina/tools.py` — stdlib only. It loads an index from a path or a URL, validates the contract, and exposes `call_tool(name, arguments) -> envelope`. CI tests it with plain `python3`.
+- `ina/tools.py` validates and prepares a local index and exposes `call_tool(name, arguments) -> envelope`. It uses the standard library. The adapter owns remote fetching, conditional refresh and disk-cache recovery. Each call uses a single validated generation.
 - `ina/server.py` — a PEP 723 script with the package `mcp` pinned to an exact version. Two adapters over the same `call_tool`:
   `--stdio` (local use and tests) and `--http HOST:PORT` (stateless Streamable HTTP, JSON responses, path `/mcp`, POST and OPTIONS only).
 - The server runs no SQL, reads no file but the index and its saved copy, and fetches no URL but the index address.
@@ -241,6 +245,7 @@ All four tools are read-only (`readOnlyHint` true, `destructiveHint` false, `ide
 `data`: `total`, `results[]`, `constraints[]`, `refine`.
 One result: `slug`, `name`, `kind`, `tagline`, `page`, `url`, `status`, `why`, `dataRelation`, `providers[]` (names), `access[]` (kinds only, with `automatedAccess`), `placeDetail`.
 `refine` gives the most frequent topics, providers and access kinds among all matches, with counts. Each one is a ready filter.
+Apply explicit filters together before ranking. A filter-only call lists all eligible entries in the specified tie order. Compute totals and refinements before applying `limit`. Apply text relevance floors only to searches with content words. A place constraint alone supplies no evidence of topical relevance.
 When the matches are many and the question has at most two content words, the status stays `ok`, with the warning `broad_question` and one recovery item for each of the three top `refine` topics.
 
 **`get_project`** — one entry in full. Argument `slug`.
@@ -251,7 +256,7 @@ An unknown or hidden slug gives `error` / `unknown_slug`, with the same message 
 `data`: `label`, `definition`, `category`, `family`, `ambiguities`, and `entries[]`: `slug`, `name`, `fields[]` (the real field names), `page`.
 
 **`list_vocabulary`** — the valid filter values. Argument `kind`: `topics`, `variables`, `providers`, `access` or `counties`.
-`data`: `items[]` with `id`, `label`, `entries` (count), sorted by count.
+`data`: `items[]` with `id`, `label`, `entries` (count), sorted by descending count and then ID. For `counties`, return the 42 codes as IDs and their names as labels, sorted by ID. Omit the count because the catalogue cannot verify county coverage. County names support detection in a question.
 
 ### 6.3 Access recipe
 
@@ -271,9 +276,11 @@ Sources, in this order:
 2. Each typed link of `intrari.csv` with the role `api`, `mcp` or `date` (every link, not one for each role). `basis` is `legatura`.
 3. The entry's `url`, as `web`.
 
+Preserve the accepted card and its dataset ID even when its address is empty. In that case, offer the entry's separate `web` item for human navigation. A missing file or API URL stays empty. A declared API may point to documentation, as card S010 points to an OpenAPI description. Label a documented address accordingly. Never construct an operation URL from it. Map the typed link role `date` to `fisier` with basis `legatura`.
+
 `automatedAccess`:
-- `interzis` when `common.forbidden(url)` returns a row; `reason` carries the `motiv` and the date. The check runs for the item's URL and for the entry's `url`.
-- `permis` only when a card states `api` (open, no key) or `fisier` and the host is not listed.
+- `interzis` if either the item URL or the entry URL matches `common.forbidden`. Name the matching host, reason and date. For an external file of a listed entry, attribute the restriction to the entry host. Apply this check before the access-kind rules.
+- `permis` only for a nonempty address when an accepted card states `api` (open, no key) or `fisier` and both host checks pass.
 - `necunoscut` in every other case. `api-cheie` adds the warning that the person needs a key from the project.
 - `la-cerere` (a card whose data the provider gives on request) has `automatedAccess: interzis` when the host is listed, and `necunoscut` otherwise; the message says that the person must ask the project. Its `url` can be empty.
 
@@ -288,7 +295,7 @@ The `instructions` text, in English, states:
 1. The order: `find_projects` with the full question; then `get_project` for the entries of interest; `get_variable` for field names; `list_vocabulary` for filter values.
 2. Baby INA names projects. It does not answer the question. The client answers from the project, and cites the project and its catalogue page.
 3. An access item with `automatedAccess: interzis` must not be requested by a tool. The client gives the person the page address.
-4. `no_match` means that the catalogue has no entry. The client says so and does not invent a project.
+4. `no_match` means the search found no reliable route for this request. The client reports that limit. For a related project, describe only the action supported by the evidence.
 5. The catalogue is an independent project; it does not speak for the listed projects or for an institution. The server calls no model and no other service.
 6. The licence sentence (section 12).
 7. Only when the call log is on: the notice of section 7.
