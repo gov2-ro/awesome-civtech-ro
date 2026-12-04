@@ -12,7 +12,9 @@ Reference date of every measurement: 2026-12-04.
 - Part D: `ina/eval/run.py` and the retrieval settings, frozen after measurement.
 - Part E: drafts of example questions and aliases (all `propus`), baseline B and the access-gap report.
 
-**Index on the actual editorial states.** Generation `02e9234302f4`, 201 entries, 554,639 bytes, 0 example questions, 11 aliases (the `alternative_ro` of `concepte.csv`).
+**Two states of the build.** The numbers of sections 1 to 14 describe the first build, commit `1280fa2`. Section 15 describes the accepted build: the decisions of the owner of 2026-12-05, the accepted drafts and the typed access links. There the index has generation `6cc11983d91e`, the evaluation gives answer 41/41, and the pilot gives refusals 2/2.
+
+**Index on the actual editorial states (first build).** Generation `02e9234302f4`, 201 entries, 554,639 bytes, 0 example questions, 11 aliases (the `alternative_ro` of `concepte.csv`).
 
 **Evaluation (INA08), actual index.** The 85% target is met.
 
@@ -553,10 +555,10 @@ The spec did not fix these points. The builder chose a value for each one. The d
 
 ## 12. Outstanding decisions
 
-1. Spec 5.4 needs a line for the evidence rule (`evidence_min=2`, the list of curated fields, and `no_match` with a second cause). Appendix B needs the values. The builder did not edit the spec.
+1. Decided on 2026-12-05 (section 15): spec 5.4 and Appendix B now state the evidence rule. Earlier text: spec 5.4 needs a line for the evidence rule (`evidence_min=2`, the list of curated fields, and `no_match` with a second cause). Appendix B needs the values. The builder did not edit the spec.
 2. The two lost routes, A13 and A25, and their missing vocabulary (section 6.2). Accepting drafts that cover them is the cure; the designer decides whether to add vocabulary for them first.
-3. The owner reviews the drafts and accepts them in bulk (O3).
-4. Each access-gap candidate (section 9) is a decision on `intrari.csv` (O5).
+3. Decided on 2026-12-05 (section 15): the owner accepted the drafts in bulk, minus weak rows. Earlier text: the owner reviews the drafts and accepts them in bulk (O3).
+4. Partly decided on 2026-12-05 (section 15): 16 typed links on 15 entries. Five entries stay open. Earlier text: each access-gap candidate (section 9) is a decision on `intrari.csv` (O5).
 5. The owner confirms the wording of the O2 licence sentence.
 6. Add `sursa` to the checks of spec section 8?
 7. Limits of prefix5: words of 4 letters or fewer, and collisions (section 5.3). A fourth variant is a spec change.
@@ -564,7 +566,7 @@ The spec did not fix these points. The builder chose a value for each one. The d
 9. The stale tracked inventory report at the tag (section 11).
 10. The owner's checkout has staged edits to `docs/ACTIVITY.md` and `docs/BACKLOG.md` (section 11).
 11. A real check of the requested data (U01, U07, U08) needs vocabulary. Baseline B does not remove it.
-12. Phrase matching uses prefix5 stems, but spec 5.4 says "at word borders". The designer decides between exact-border phrase matching and a minimum alias length. The decision comes before the owner accepts aliases (section 14).
+12. Decided on 2026-12-05 (section 15): phrase matching is `hybrid`. Earlier text: phrase matching uses prefix5 stems, but spec 5.4 says "at word borders". The designer decides between exact-border phrase matching and a minimum alias length. The decision comes before the owner accepts aliases (section 14).
 13. The designer decides on a token-overlap warning in `validate.py`. The current warning catches only exact folded equality.
 14. An editor writes the questions of the 12 projects of section 8 that have fewer than 2.
 15. Other points of section 14: ignored short aliases, the shared stop list, the stop-word additions, the size of `get_project` for `sicap-ai`, the shared rate-limit key behind a proxy, and `RecursionError` on deep arguments.
@@ -612,3 +614,120 @@ The final acceptance run is in the scratchpad folder `acc2`: `validate.py --publ
 - (vi) Behind a proxy that is not on 127.0.0.1, all clients share one rate-limit key. This is a point for the deployment brief.
 - (vii) `call_tool` can raise `RecursionError` for arguments nested about 200,000 levels deep when called directly. Over MCP, the SDK refuses such input first.
 - (viii) The current duplicate warning in `validate.py` catches only exact folded equality. A token-overlap warning would catch drafts that are close to an evaluation question.
+
+## 15. Decisions of the owner (2026-12-05) and the accepted build
+
+This section is a second chunk on the branch, after commit `1280fa2`. Sections 1 to 14 stay as the record of the first build. Outputs of this chunk: the scratchpad folder `acc3` (final run) and `m` (measurements of the phrase rules). Reference date 2026-12-04.
+
+### 15.1 Decisions
+
+The owner accepted four recommendations of the lead on 2026-12-05.
+
+**(a) The evidence rule is accepted.** Spec 5.4 now states it. Appendix B holds the measured values. The lead wrote both.
+
+**(b) Phrase matching is "hybrid".**
+- A one-word phrase needs the exact folded word. A phrase of two or more words can match on stems.
+- The new setting is `phrase_match` in `ina/tools.py`, with the values `hybrid` (default), `stem` and `exact`.
+- New tests: `test_hybrid_matches_a_one_word_phrase_only_on_the_exact_word`, `test_hybrid_matches_a_phrase_of_two_words_on_stems`, `test_the_stem_value_keeps_the_old_capture_of_a_one_word_phrase`, `test_the_exact_value_needs_the_exact_words_in_every_phrase`.
+- Measured before the drafts were accepted, on the actual index with the new links (generation `3b3c151ca98b`) and on simulated B (generation `5dde02cab792`): all three values give the same counts. Actual index: answer 39/41 (A13, A25 fail), none 4/4, hidden 2/2, broad 3/3. B: 41/41, 4/4, 2/2, 3/3.
+- All three values give the same pilot statuses: P01 to P10 `ok`, P11 and P12 `no_match`.
+- `exact` and `hybrid` give the same first-five lists on all pilot questions. `stem` differs on P03 (actual index) and on P01, P03, P06, P09 and P10 (B).
+- One lost match, not a lost route: for A36, `stem` matched the topic "Statistică" through "statistice". `hybrid` does not.
+- Reason for `hybrid`: it removes the capture of unrelated words by one-word aliases (section 14, point i). Cost of the alternative `exact`: an inflected two-word form no longer matches its alias. Cost of `stem`: a one-word alias captures unrelated words.
+
+**(c) The drafts are accepted in bulk, minus weak rows.**
+- `intrebari.csv`: 340 rows `acceptat` and 7 rows `respins` (Q031, Q032, Q119, Q156, Q219, Q251, Q264). Each rejected row has its reason in `nota`. `sursa` stays `model`.
+- `ina-alias.csv`: 507 rows `acceptat` and 8 rows `respins`: "Camera Deputaților", "plângere", and six that the phrase table cannot use (`how-to`, `MF`, `MJ`, `MO`, `IT`, `IA`).
+- `validate.py --publication`: 0 errors, 0 warnings.
+- After the rejections, 17 projects have fewer than 2 accepted questions: bani-pierduti (0), universitatile-romaniei (0), and with 1 question each demoanaf, domnule-primar, evermed, harta-banilor-publici, harta-vaccinarii, ia-statul-la-intrebari, imobile-rapps, mari-corupti, multumesc, muzeul-coruptiei, nu-astepta-supereroi, piata-de-spaga, politicieni-corupti, romania-fara-gropi, sanatate-mintala. The distribution over the 145 projects is 69 with 3, 59 with 2, 15 with 1 and 2 with none.
+
+**(d) Access links (O5): 16 typed links on 15 entries in `intrari.csv`.** Each address is copied from a local file. No request was made.
+- Retyped (the address was already in `linkuri` without a role):
+  - `dosarjust`: `api:https://dosarjust.ro/api-docs` and `mcp:https://dosarjust.ro/mcp-server`.
+  - `leginoi`: `date:https://leginoi.ro/date-deschise/`.
+  - `lipseste`: `date:https://lipseste.ro/data/masuri.csv`.
+  - `uniranking-ro`: `date:https://romaniainteractiva.ro/UniRankingRO/data.json`.
+- Added:
+  - `ce-face-statul-cu-1000-de-lei`: date (card S041).
+  - `companii-de-stat`: api `https://companiidestat.ro/date/v1/openapi.json` (card S010).
+  - `data-expertforum`: date (card S014, a Google Sheets export). The entry is on a listed host, so the item stays `interzis`.
+  - `demoanaf`: api `https://demoanaf.ro/api-docs` (inventory).
+  - `igov`: date (card S012).
+  - `monitor-energie`: api `https://monitorenergie.ro/api/openapi.json` (inventory).
+  - `monitorul-ai`: mcp `https://monitorul.ai/mcp` (collected page title "MCP — Server pentru asistenți AI").
+  - `org-gov2`: date `https://org.gov2.ro/institutii.csv` (inventory).
+  - `prima-cifra`: date (card S042).
+  - `romania-transparenta`: api `https://api.romaniatransparenta.eu/v1/openapi.json` (card S034).
+  - `solomonar`: date `https://solomonar.vercel.app/data/v1/organizatii/_index.json` (inventory).
+- Skipped: `ins-gov2`, `lista-firme`, `banii-nostri` and `statul-meu` (the only address is an example call; the owner picks the address), and `insseption` (matched by inference).
+- One typed link for each role and entry, because the site shows one link for each role. So `lipseste` `analiza-370.json`, `uniranking-ro` `history.json` and the second addresses of `leginoi`, `dosarjust` and `demoanaf` stay untyped.
+- Three additions rest on the inventory or a page title only. The lead asked the owner to confirm them: `monitorul-ai` (is the address the server or a page about it?), `org-gov2` and `solomonar`.
+- Access items in the index: 263 to 274.
+
+### 15.2 The accepted build
+
+| item | value |
+|---|---|
+| generation | `6cc11983d91e` |
+| entries | 201 |
+| size | 612,045 bytes |
+| example questions | 340 |
+| aliases | 518 (507 accepted plus 11 from `alternative_ro`) |
+| access items | 274 |
+| `get_project` for `sicap-ai` | 30,908 of 32,768 bytes |
+
+**Evaluation (INA08, INA09), accepted index.**
+
+| kind | pass | failing |
+|---|---|---|
+| answer | 41/41 | none |
+| none | 4/4 | none |
+| hidden | 2/2 | none |
+| broad | 3/3 | none |
+
+The target is met. Zero-tolerance checks pass. Two runs are byte-identical (`cmp`).
+
+**Routing pilot, tool level, accepted index.**
+
+| measure | result |
+|---|---|
+| discovery | 10/10 |
+| correct refusals (P11, P12 `no_match`; best 8.01 and 8.54) | 2/2 |
+| usable next steps | not re-scored on this index |
+| client advice | pending (no client run) |
+
+Nobody re-scored the usable next steps. The evidence for P06, P07, P08, P09 and P10 comes from cards, host rules and status that did not change.
+
+First five results (from `acc3/pilot.txt`):
+
+| id | first results |
+|---|---|
+| P01 | achizitii-directe-ti-2026 (14.58), banii-nostri (13.93), sicap-ai (11.77), prima-cifra (8.25), solomonar (6.66) |
+| P02 | lista-firme (7.93), sicap-ai (7.91), harta-firmelor (7.45), registrul-firmelor (7.44), satul-care-se-stinge (7.42) |
+| P03 | ro-alert (14.02), hotarari (11.88), acelasi-drum-cu-trenul (10.61), harta-digitalizarii-primariilor (10.55), dosarjust (9.94) |
+| P04 | jurnalism-independent (10.66), gov2-ro (8.59), data-expertforum (6.72), context-politic (6.60), monitorul-ai (6.42) |
+| P05 | civica (9.29), calitate-aer-radauti (8.64), solomonar (8.06), romania-transparenta (6.77), curaj-inainte (6.74) |
+| P06 | achizitii-directe-ti-2026 (42.37), prima-cifra (14.18), lipseste (14.13), ultima-noapte-pib (13.78) (4 results) |
+| P07 | sicap-ai (18.52), romania-transparenta (14.81), banii-nostri (13.48), registrul-firmelor (12.51), statul-digital (12.23) |
+| P08 | ce-face-statul-cu-1000-de-lei (23.86), pe-datorie (14.23), antibunk (13.01), banii-nostri (12.70), romania-transparenta (12.60) |
+| P09 | insseption (14.62), lista-firme (12.68), sicap-ai (11.23), ro-api-hub (9.93), context-politic (8.01) |
+| P10 | ia-statul-la-intrebari (14.46), data-expertforum (11.82), lipseste (10.59), monitor-safe (8.53), romania-transparenta (7.63) |
+| P11 | none (`no_match`) |
+| P12 | none (`no_match`) |
+
+**Tests.**
+- `scripts/test_ina.py` has 159 tests. The A36 test no longer pins the list of ranked entries. It asserts the ranking and the API-address rule apart.
+- Full unit discovery: The full unit discovery ran 1631 tests with 1 failure and 10 skipped. The failure is the pre-existing `test_inventory_report.Coverage.test_the_tracked_files_are_current`..
+
+### 15.3 Limits
+
+- The evaluation set and the pilot were used for development.
+- With the drafts accepted, the 41/41 is not an independent measure. The drafters wrote the drafts from the same catalogue facts. The lead first removed 31 rows that were close to evaluation wording (section 8).
+- The six independent questions and the client run remain the real test.
+
+### 15.4 Still open
+
+- The four entries with an example call and `insseption` (access links).
+- The owner confirms `monitorul-ai`, `org-gov2` and `solomonar`.
+- Questions for the 17 projects of section 15.1 (c).
+- The O2 licence wording, the check of `sursa`, the token-overlap warning, the client pilot, the six independent questions, the stale inventory report and the deployment notes.

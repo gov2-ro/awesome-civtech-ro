@@ -1,5 +1,33 @@
 # Activity
 
+## 2026-12-05 — Baby INA: owner's decisions and the accepted build
+
+Report: section 15 of [`reports/baby-ina-build.md`](reports/baby-ina-build.md). A second chunk on branch `baby-ina-build`, after the commit `1280fa2`.
+
+**Done**
+- Spec 5.4 and Appendix B state the evidence rule (the lead wrote both).
+- New setting `phrase_match` in `ina/tools.py` (`hybrid` default, `stem`, `exact`) with 4 tests. `scripts/test_ina.py` has 159 tests.
+- Accepted the drafts in bulk, minus weak rows. `intrebari.csv`: 340 `acceptat`, 7 `respins` (Q031, Q032, Q119, Q156, Q219, Q251, Q264). `ina-alias.csv`: 507 `acceptat`, 8 `respins`. `validate.py --publication`: 0 errors, 0 warnings.
+- Typed 16 access links on 15 entries in `intrari.csv`, each from a local file, no request. Access items in the index: 263 to 274.
+- Measured (reference date 2026-12-04; regression baseline):
+  - Accepted index: generation `6cc11983d91e`, 201 entries, 612,045 bytes, 340 questions, 518 aliases (507 + 11), 274 access items. Answer 41/41, none 4/4, hidden 2/2, broad 3/3. Target met. Two runs identical.
+  - Pilot: discovery 10/10, correct refusals 2/2. Usable next steps not re-scored on this index. Client advice pending.
+  - Phrase rules, before acceptance (actual index `3b3c151ca98b`, B `5dde02cab792`): all three values give the same counts (actual 39/41, 4/4, 2/2, 3/3; B 41/41, 4/4, 2/2, 3/3) and the same pilot statuses. `exact` and `hybrid` give the same first five on every pilot question. `stem` differs on P03 (actual) and on P01, P03, P06, P09, P10 (B).
+  - `get_project` for `sicap-ai`: 30,908 of 32,768 bytes.
+  - Unit discovery: The full unit discovery ran 1631 tests with 1 failure and 10 skipped. The failure is the pre-existing `test_inventory_report.Coverage.test_the_tracked_files_are_current`..
+
+**Hard**
+- After the 7 rejections, 17 projects have fewer than 2 accepted questions (2 with none: bani-pierduti, universitatile-romaniei).
+- The 41/41 is not an independent measure. The drafts came from the same catalogue facts as the evaluation set. The lead removed 31 close rows first. The six independent questions and the client run remain the real test.
+- The A36 test pinned a list of ranked entries. It now asserts the ranking and the API-address rule apart.
+
+**Decided** (owner, 2026-12-05)
+- Evidence rule accepted. Reason: refusals 0/2 to 2/2 and `none` 1/4 to 4/4. Cost of the alternative: the target is missed; the rule costs 2 routes on the actual index of the first build (A13, A25), which the accepted drafts restore.
+- Phrase matching `hybrid`. Reason: a one-word alias no longer captures unrelated words; counts and pilot statuses equal those of `stem`. Cost of `exact`: an inflected two-word form no longer matches its alias. Cost of `stem`: one-word aliases capture unrelated words. One lost match, not a route: A36 no longer matches the topic "Statistică" through "statistice".
+- Drafts accepted in bulk minus weak rows; `sursa` stays `model`. Reason: the owner's decision O3. Cost of rejecting more: fewer routes. Cost of accepting all: 7 weak questions and 8 weak or unusable aliases in the index.
+- One typed link for each role and entry. Reason: the site shows one link for each role. Cost: some second addresses stay untyped.
+- Skipped `ins-gov2`, `lista-firme`, `banii-nostri`, `statul-meu` (only an example call; the owner picks the address) and `insseption` (matched by inference). Three additions need the owner's confirmation: `monitorul-ai`, `org-gov2`, `solomonar`.
+
 ## 2026-12-05 — Baby INA local build
 
 Report: [`reports/baby-ina-build.md`](reports/baby-ina-build.md). Start revision `v0.94.0`; branch `baby-ina-build`; nothing committed yet.

@@ -54,6 +54,7 @@ DEFAULT_WEIGHTS = {  # spec 5.4 for the first nine; `facets` (purposes, capabili
 # their field names, data-set cards, example questions). A word that only the description or the inventory keywords hold is a mention, not evidence.
 EVIDENCE_FIELDS = ("name", "tagline", "topics", "questions", "providers", "variables", "datasets", "facets")
 INFLECTIONS = ("exact", "prefix5", "suffix")
+PHRASE_MATCHES = ("hybrid", "stem", "exact")
 
 STOP_WORDS = frozenset("""
 a al ale am ar are as asta au aceasta acest acesta aceste acum ai ati ca cand care cat cate cati ce cei cel cele cine cu cum da de deci din dintre
@@ -137,6 +138,7 @@ class Settings:
     - The weights, bonuses, floors, `k1` and `b` keep the start values of the spec: every combination of a joint grid around them gives the same counts.
       `bonus_question` 4.0 is not measured (baseline A has no accepted example question). `many_matches` 10 is not measured."""
     inflection: str = "prefix5"
+    phrase_match: str = "hybrid"  # reviewed phrases: `hybrid` one word exact, two or more words on stems; `stem` all on stems; `exact` all exact
     weights: dict = field(default_factory=lambda: dict(DEFAULT_WEIGHTS))
     bonus_topic: float = 2.0
     bonus_variable: float = 2.0
@@ -154,6 +156,8 @@ class Settings:
     def __post_init__(self):
         if self.inflection not in INFLECTIONS:
             raise ValueError(f"inflection must be one of {INFLECTIONS}")
+        if self.phrase_match not in PHRASE_MATCHES:
+            raise ValueError(f"phrase_match must be one of {PHRASE_MATCHES}")
         unknown = set(self.weights) - set(FIELDS)
         if unknown:
             raise ValueError(f"unknown field weights: {sorted(unknown)}")
@@ -463,6 +467,13 @@ class Catalogue:
         self.avg = {f: (sum(v.values()) / len(v) if v else 1.0) for f, v in self.flen.items()}
         self.n = len(self.entries)
 
+    def phrase_key(self, words) -> tuple:
+        """The words of a phrase, or of a stretch of the question, as the key of the phrase table (see `Settings.phrase_match`)."""
+        mode = self.settings.phrase_match
+        if mode == "exact" or (mode == "hybrid" and len(words) == 1):
+            return tuple(words)
+        return tuple(self.stem(w) for w in words)
+
     def _prepare_phrases(self):
         """{stem tuple: [(type, id, text)]} of the reviewed phrases: topic labels and aliases, variable labels and aliases, provider names, short names and
         aliases, and example questions."""
@@ -470,7 +481,7 @@ class Catalogue:
 
         def add(kind, ident, text):
             raw = self.tokens(text)
-            stems = tuple(self.stem(t) for t in raw)
+            stems = self.phrase_key(raw)
             if not stems or sum(map(len, raw)) < 3 or all(t in STOP_WORDS for t in raw):
                 return
             if (kind, ident, text) not in table[stems]:
@@ -536,11 +547,10 @@ class Catalogue:
 
     def match_phrases(self, words: list[str]) -> list[dict]:
         """The reviewed phrases that the folded question contains at word borders; a phrase inside a longer matched phrase is dropped."""
-        stems = [self.stem(w) for w in words]
         spans = []
-        for i in range(len(stems)):
-            for j in range(i + 1, min(len(stems), i + self.phrase_max) + 1):
-                for kind, ident, text in self.phrases.get(tuple(stems[i:j]), ()):
+        for i in range(len(words)):
+            for j in range(i + 1, min(len(words), i + self.phrase_max) + 1):
+                for kind, ident, text in self.phrases.get(self.phrase_key(words[i:j]), ()):
                     spans.append((i, j, kind, ident, text))
         kept = [s for s in spans if not any(o[0] <= s[0] and s[1] <= o[1] and o[1] - o[0] > s[1] - s[0] for o in spans)]
         seen, out = set(), []

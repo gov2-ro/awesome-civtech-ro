@@ -1,348 +1,348 @@
 id,slug,intrebare,limba,stare,sursa,nota
-Q001,465,Cum pot afla adresa de e-mail sau telefonul unui deputat sau senator din legislatura actuală?,ro,propus,model,tagline; descriere
-Q002,465,Care parlamentari nu își publică datele de contact pe site-ul oficial al Parlamentului?,ro,propus,model,descriere; disponibilitatea datelor de contact
-Q003,7-ani-de-acasa,"Ce a însemnat pentru România să facă parte din Uniunea Europeană în primii ani, explicat pe înțelesul tuturor?",ro,propus,model,subiecte; scop educație civică
-Q004,7-ani-de-acasa,Unde pot învăța cum votez la alegerile europene și ce face Uniunea Europeană pentru cetățeni?,ro,propus,model,"subiecte; vot, afaceri europene"
-Q005,acelasi-drum-cu-trenul,"Cât dura drumul cu trenul între două gări din România acum o sută de ani, față de azi?",ro,propus,model,tagline; descriere
-Q006,acelasi-drum-cu-trenul,Care este viteza medie a trenurilor de călători din România în mersurile vechi față de 2026?,ro,propus,model,descriere; viteza medie
-Q007,acelasi-drum-cu-trenul,Unde văd pe hartă ce gări sunt legate direct printr-un tren?,ro,propus,model,descriere; harta gărilor
-Q008,achizitii-directe-ti-2026,Ce achiziții directe din primul trimestru din 2026 par suspecte și merită verificate?,ro,propus,model,tagline; descriere
-Q009,achizitii-directe-ti-2026,Care autorități contractante au cheltuit cele mai mari sume pe achiziții directe în T1 2026?,ro,propus,model,descriere; variabila autoritatea contractantă
-Q010,achizitii-directe-ti-2026,Pot descărca în CSV lista contractelor cu același furnizor sau cu valori mari?,ro,propus,model,descriere; set S006
-Q011,aerlive,Cât de poluat este aerul în București în ultimele zile?,ro,propus,model,tagline; descriere
-Q012,aerlive,Cum pot primi un senzor de particule PM ca să măsor aerul de lângă casa mea?,ro,propus,model,descriere; senzori pentru cetățeni
-Q013,aerlive,Unde găsesc date despre calitatea aerului în Ilfov?,ro,propus,model,tagline; acoperire locală
-Q014,afacut,Cât a primit localitatea mea din bani publici pentru investiții și cât s-a decontat până acum?,ro,propus,model,tagline; descriere
-Q015,afacut,Unde văd documentele care raportează sumele alocate pentru proiectele din comuna mea?,ro,propus,model,descriere; documente și surse
-Q016,afacut,Cum compar sumele solicitate la decontare cu cele alocate pentru investițiile dintr-un județ?,ro,propus,model,descriere; variabila Județ
-Q017,ai-aflat,"Cum pot afla pe înțelesul meu ce spune o lege din România, fără limbaj juridic greoi?",ro,propus,model,tagline; descriere
-Q018,ai-aflat,"Ce drepturi am conform legislației, explicate simplu de un asistent?",ro,propus,model,descriere; scop apărarea drepturilor
-Q019,amscapat,Câte dosare de corupție s-au prescris în România și care au fost achitările?,ro,propus,model,"tagline; prescripții, achitări"
-Q020,amscapat,Unde găsesc lista condamnărilor din dosarele DNA și DIICOT?,ro,propus,model,"descriere; surse DNA, DIICOT"
-Q021,amscapat,Cum aflu dacă un caz de corupție a ajuns la condamnare sau a scăpat prin prescripție?,ro,propus,model,tagline; cazuri de corupție
-Q022,ani-de-pensie,În ce lună mă pensionez după Legea 360/2023 dacă știu luna în care m-am născut?,ro,propus,model,tagline; descriere
-Q023,ani-de-pensie,Câți ani de pensie are în medie o femeie după vârsta de 65 de ani în România?,ro,propus,model,descriere; valori medii
-Q024,ani-de-pensie,Câți ani de după pensionare sunt fără limitări de activitate pentru un bărbat?,ro,propus,model,descriere; ani fără limitări
-Q025,antibunk,Cum recunosc un cont fals de Facebook sau un bot care răspândește propagandă?,ro,propus,model,descriere; ghiduri boți și troli
-Q026,antibunk,Unde găsesc statistici despre dezinformarea pe Facebook în România?,ro,propus,model,descriere; statistici dezinformare
-Q027,antibunk,Cum îmi dau seama dacă o imagine sau un text a fost generat cu inteligență artificială?,ro,propus,model,descriere; ghid conținut AI
-Q028,bani-partide,Cine a donat bani unui partid politic și cât a donat?,ro,propus,model,descriere; variabila Donație primită
-Q029,bani-partide,Cât a primit fiecare partid ca subvenție de la stat într-un an electoral?,ro,propus,model,descriere; variabila Subvenție
-Q030,bani-partide,Cum arată veniturile și cheltuielile unui partid în campania electorală din ultimii ani?,ro,propus,model,descriere; finanțarea campaniilor
-Q031,bani-pierduti,Unde pot vedea pe grafice cum s-au risipit banii din bugetul public în anii trecuți?,ro,propus,model,subiecte; format vizualizare
-Q032,bani-pierduti,Care au fost cazurile de bani publici pierduți documentate cu vizualizări de date?,ro,propus,model,subiecte; scop transparență
-Q033,banii-nostri,"Cât a cheltuit o primărie pe achiziții directe în SEAP, după CUI?",ro,propus,model,card S007; variabila CUI
-Q034,banii-nostri,Unde pot vedea cum se cheltuie bugetul de stat și cine finanțează partidele politice?,ro,propus,model,"tagline; buget, finanțare politică"
-Q035,banii-nostri,Ce achiziții directe pe un anumit cod CPV a făcut o autoritate publică?,ro,propus,model,variabila Cod CPV; card S007
-Q036,barometrul-digital,Cât de sigure sunt site-urile instituțiilor publice din România din punct de vedere cibernetic?,ro,propus,model,tagline; descriere
-Q037,barometrul-digital,Ce note au primit site-urile instituțiilor la securitate și cum s-au calculat?,ro,propus,model,descriere; note și metodologie
-Q038,bateriefotovoltaica,Oferta instalatorului pentru o baterie fotovoltaică de 10 kWh are un preț corect?,ro,propus,model,descriere; calculator preț
-Q039,bateriefotovoltaica,Cât primesc de la AFM prin grantul Casa Verde pentru baterii și cum se punctează dosarul?,ro,propus,model,descriere; grant și punctaj AFM
-Q040,bateriefotovoltaica,De ce nu mi se plătește surplusul de energie ca prosumator?,ro,propus,model,descriere; pagina surplus prosumatori
-Q041,biografia-localitatii,Cum s-a schimbat populația orașului meu de-a lungul anilor și când au avut loc schimbările mari?,ro,propus,model,tagline; variabila Populație
-Q042,biografia-localitatii,Câți kilometri de drumuri sau străzi are comuna mea și cum a evoluat numărul locuințelor?,ro,propus,model,"variabile; drumuri, locuințe"
-Q043,biografia-localitatii,"Vreau o imagine statistică rapidă a unei comune: vârstă, sex și momentele în care s-a schimbat ceva.",ro,propus,model,"descriere; grupa de vârstă, sex"
-Q044,bucuresti-help,Cum fac o sesizare la primărie pentru o groapă din drum doar cu o poză?,ro,propus,model,tagline; descriere
-Q045,bucuresti-help,Cum scriu rapid o reclamație pentru o mașină parcată ilegal sau pentru gunoi nestrâns?,ro,propus,model,"descriere; parcări, salubritate"
-Q046,bucuresti-help,Cum anunț instituția responsabilă că nu merge iluminatul stradal în Capitală?,ro,propus,model,descriere; iluminat; acoperire locală
-Q047,bucuresti-verde,Cum sesizez Poliția Locală despre un copac tăiat fără aviz în București?,ro,propus,model,descriere; sesizare tăieri
-Q048,bucuresti-verde,Unde văd pe hartă cazurile de arbori tăiați sau toaletați în oraș?,ro,propus,model,descriere; hartă interactivă
-Q049,bucuresti-verde,Cum documentez o tăiere de arbori cu fotografii și locație GPS?,ro,propus,model,descriere; fotografii și GPS
-Q050,bula-ta,Există un joc în care ghicesc cifre despre cum trăiesc românii și le compar cu media UE?,ro,propus,model,tagline; descriere
-Q051,bula-ta,Cum aflu dacă văd România mai roz sau mai sumbră decât este în realitate?,ro,propus,model,descriere; scor final
-Q052,bula-ta,"Unde văd cifrele oficiale INS și Eurostat despre viața românilor, sub formă de test?",ro,propus,model,"descriere; furnizori INS, Eurostat"
-Q053,calitate-aer-radauti,"Cât este nivelul de PM2,5 în Rădăuți acum?",ro,propus,model,"variabilă PM2,5; timp real"
-Q054,calitate-aer-radauti,"Unde văd grafice cu temperatura, umiditatea și viteza vântului din orașul Rădăuți?",ro,propus,model,variabile; vizualizare
-Q055,calitate-aer-radauti,"Cum pot arăta primăriei că aerul din oraș este poluat, cu date publice?",ro,propus,model,descriere; cer măsuri autorităților
-Q056,cat-de-tare,Cât de mare este hazardul seismic oficial în localitatea mea?,ro,propus,model,tagline; descriere
-Q057,cat-de-tare,Pot compara riscul de cutremur dintre două orașe sau comune din țară?,ro,propus,model,capabilitate Compară; descriere
-Q058,cat-de-tare,Ce valoare de accelerație a terenului are un județ după normativul din 2026 pentru cutremure?,ro,propus,model,descriere; RTC 18-2026
-Q059,ce-cumpara-primaria,Cât cheltuiește primăria din localitatea mea pe drumuri și iluminat public?,ro,propus,model,descriere; categorii de achiziții
-Q060,ce-cumpara-primaria,Pot compara cheltuielile cu hrana la școală dintre primăria mea și alte primării de mărime similară?,ro,propus,model,descriere; capabilitate compară
-Q061,ce-cumpara-primaria,Ce achiziții publice a făcut primăria orașului meu și câți locuitori are localitatea?,ro,propus,model,tagline; card S009; variabila populație
-Q062,ce-fac-politicienii,"Unde găsesc cronologia declarațiilor unui politician român, cu sursele citate?",ro,propus,model,tagline; cronologie cu surse
-Q063,ce-fac-politicienii,Ce a promis și ce a făcut efectiv un politician în funcție?,ro,propus,model,descriere; declarații și fapte
-Q064,ce-zice-legea,Unde găsesc un ghid pe înțelesul tuturor despre drepturile mele prevăzute de lege?,ro,propus,model,subiecte; format ghid
-Q065,ce-zice-legea,"Cum aflu ce spune legea într-o situație concretă, explicat simplu?",ro,propus,model,subiecte legislație; scop apărarea drepturilor
-Q066,centrul-pentru-cariere,Unde găsesc ghiduri pentru alegerea unei cariere și pentru căutarea unui loc de muncă?,ro,propus,model,subiecte; format ghid
-Q067,centrul-pentru-cariere,Am nevoie de un catalog cu resurse ca să mă pregătesc pentru ocuparea unui job.,ro,propus,model,format catalog; ocupare
-Q068,chatcodfiscal,Unde pot citi articolele din Codul fiscal și Codul de procedură fiscală și le pot cita exact?,ro,propus,model,descriere; 62 de acte normative
-Q069,chatcodfiscal,Cum las un asistent AI să caute în legislația fiscală și a muncii și să-mi indice articolul?,ro,propus,model,descriere; server MCP
-Q070,chatcodfiscal,"Unde găsesc textul Codului muncii și al altor legi, preluat de pe legislatie.just.ro?",ro,propus,model,"descriere; Codul muncii, sursa"
-Q071,chitanta-orasului,Cât din salariul meu ajunge la bugetul local al orașului unde locuiesc?,ro,propus,model,descriere; calculator contribuție
-Q072,chitanta-orasului,Pe ce domenii a cheltuit primăria orașului meu în 2025 și cât din buget s-a plătit efectiv?,ro,propus,model,descriere; 17 domenii; execuție
-Q073,chitanta-orasului,Cât din cheltuielile primăriei poate decide consiliul local și cât este impus?,ro,propus,model,descriere; cheltuieli decise de consiliu
-Q074,civia,Cum scriu o sesizare către primărie și o trimit pe email instituției competente?,ro,propus,model,descriere; sesizare cu AI
-Q075,civia,"În cât timp trebuie să răspundă primăria la o sesizare, conform OG 27/2002?",ro,propus,model,descriere; termen legal
-Q076,civia,Unde găsesc adresele de contact ale primăriilor și clasamentul instituțiilor după răspunsuri?,ro,propus,model,"descriere; 453 instituții, clasament"
-Q077,civicom,Unde pot porni sau susține o petiție ori un protest pentru o cauză din orașul meu?,ro,propus,model,tagline; descriere
-Q078,civicom,Cum găsesc un eveniment caritabil sau o acțiune comunitară la care să particip?,ro,propus,model,descriere; evenimente caritabile
-Q079,civicom,Cum îmi fac ONG-ul vizibil și strâng sprijin pentru un boicot sau o campanie?,ro,propus,model,descriere; ONG verificat
-Q080,civiti,Cum pot trimite pe email o petiție către primărie pentru iluminatul defect de pe stradă?,ro,propus,model,descriere; petiție și iluminat
-Q081,civiti,Pot vota sesizarea unui vecin ca primăria să o rezolve mai repede?,ro,propus,model,descriere; vot și presiune colectivă
-Q082,codurbanism,Ce reguli de urbanism se aplică terenului meu după legea nouă din 2026?,ro,propus,model,tagline; descriere
-Q083,codurbanism,Ce se întâmplă cu un dosar de autorizare început înainte de intrarea în vigoare a noului cod al urbanismului?,ro,propus,model,descriere; tranziția dosarelor
-Q084,codurbanism,Ce diferențe sunt între noua lege a urbanismului și legile vechi?,ro,propus,model,descriere; comparații cu legile vechi
-Q085,companii-de-stat,"Unde văd cifra de afaceri, profitul net și numărul de salariați ale unei companii de stat după CUI?",ro,propus,model,"card S010; variabile CUI, profit net"
-Q086,companii-de-stat,Câte companii de stat sunt pe județ și ce datorii totale au?,ro,propus,model,"variabile județ, datorii totale"
-Q087,companii-publice-ro,Câte companii de stat sunt în fiecare județ și ce cod CAEN au?,ro,propus,model,"variabile Județ, Cod CAEN"
-Q088,companii-publice-ro,Unde pot compara rezultatele financiare ale firmelor deținute de stat de la an la an?,ro,propus,model,capabilități; an de referință
-Q089,companii-publice-ro,Cum caut o companie de stat după CUI și îi văd datele de la Ministerul Finanțelor?,ro,propus,model,variabila CUI; furnizor MF
-Q090,context-politic,Ce subiecte politice sunt acoperite azi de cele mai multe redacții din România?,ro,propus,model,descriere; ordonare după redacții
-Q091,context-politic,"Unde citesc pe scurt știrile politice zilnice, grupate pe instituții?",ro,propus,model,tagline; descriere
-Q092,context-politic,Există un flux RSS sau un raport JSON cu știrile politice adunate din mai multe publicații?,ro,propus,model,descriere; RSS și JSON
-Q093,corpusul-cotroceni,Ce expresii folosește președintele României cel mai des în discursuri?,ro,propus,model,descriere; corpus discursuri
-Q094,corpusul-cotroceni,De câte ori apare un anumit cuvânt în discursurile președinților după 1989?,ro,propus,model,descriere; căutare cuvânt
-Q095,corpusul-cotroceni,Cum compar vocabularul și stilul retoric al președinților României?,ro,propus,model,descriere; analize vocabular
-Q096,cotele-dunarii,Care sunt cele mai discutate subiecte din presa românească în ultimele ore?,ro,propus,model,tagline; descriere
-Q097,cotele-dunarii,"Cât are acum Dunărea la cota de pe sectorul românesc, după buletinul hidrologic?",ro,propus,model,descriere; cotele INHGA
-Q098,data-expertforum,Unde găsesc un tabel cu migrația alegătorilor între localități la alegerile locale din 2020?,ro,propus,model,card S016; migrație alegători
-Q099,data-expertforum,Câte femei și câți bărbați au fost candidați la parlamentare în 2020?,ro,propus,model,card S014; genul candidaților
-Q100,data-expertforum,Ce bani din Fondul de rezervă a primit fiecare localitate în 2021?,ro,propus,model,card S021; alocări fond de rezervă
-Q101,de-obste,"Cum ar putea arăta o platformă unică pentru serviciile publice digitale, mai simplă pentru cetățeni?",ro,propus,model,tagline; descriere prototip
-Q102,de-obste,Există un exemplu de portal demonstrativ pentru accesul cetățenilor la servicii publice online?,ro,propus,model,descriere; prototip demonstrativ
-Q103,declic,Unde pot semna petiții civice și susține campanii online în România?,ro,propus,model,tagline; capacitate petiții
-Q104,declic,Cum pornesc o campanie civică și adun semnături pentru o cauză?,ro,propus,model,tagline; capacitate advocacy
-Q105,demoanaf,Unde aflu IBAN-ul de trezorerie pentru plata unui impozit local?,ro,propus,model,tagline; IBAN trezorerie
-Q106,despre-femicid,Câte femei au fost ucise de partener sau fost partener în România și în ce județe?,ro,propus,model,tagline; variabila Județ
-Q107,despre-femicid,Pot descărca datele despre cazurile de femicid din presă pentru o analiză?,ro,propus,model,descriere; set de date oferit
-Q108,despre-femicid,"Ce tipare se observă în cazurile de femicid din țară, după statisticile și graficele existente?",ro,propus,model,"descriere; statistici, tipare"
-Q109,destraja,Cum pot trimite o opinie la Senat despre un proiect de lege și primi alerte pe e-mail?,ro,propus,model,"descriere; formular, alerte"
-Q110,destraja,Care proiecte de lege sunt considerate riscante de modelele AI și unde nu sunt de acord?,ro,propus,model,descriere; scor de risc
-Q111,dignitas,Cum verific dacă o afirmație a unui politician român este adevărată?,ro,propus,model,descriere; fact-checking
-Q112,dignitas,Unde găsesc verificări făcute în comun de cetățeni pentru declarații politice?,ro,propus,model,descriere; fact-checking colaborativ
-Q113,dimineata,"Unde găsesc articole de jurnalism civic despre Sibiu, cu sursele consultate?",ro,propus,model,tagline; descriere
-Q114,dimineata,Cum aflu ce surse a folosit un site de știri și cum își face procesul editorial?,ro,propus,model,tagline; surse publicate
-Q115,dimineata,Există un buletin săptămânal cu informații din surse oficiale despre Sibiu și România?,ro,propus,model,descriere; buletin săptămânal
-Q116,distanta-spital,Cât de departe este satul meu de cea mai apropiată unitate de primiri urgențe?,ro,propus,model,tagline; distanță localitate
-Q117,distanta-spital,Ce localități din județul meu sunt la peste 50 km de un spital cu urgențe?,ro,propus,model,descriere; inele de 10 km
-Q118,distanta-spital,Câte unități de primiri urgențe există în România și unde sunt?,ro,propus,model,descriere; 171 unități
-Q119,domnule-primar,Cum se trimitea o sesizare către primăria din localitate pe platformele civice mai vechi?,ro,propus,model,tagline; capabilitate sesizare; arhivat
-Q120,domnule-primar,Ce tip de probleme locale raportau cetățenii primarilor prin sesizări online?,ro,propus,model,subiecte; administrație locală; arhivat
-Q121,dosarjust,Pot căuta dosare din instanțele României fără reclame și cu persoanele anonimizate?,ro,propus,model,tagline; descriere
-Q122,dosarjust,Există o API sau statistici despre dosarele din instanțe pe care le pot folosi în aplicația mea?,ro,propus,model,descriere; API REST; statistici
-Q123,drepturi-civile,Ce drepturi am când vorbesc cu o autoritate publică sau cu polițiștii?,ro,propus,model,tagline; ghid drepturi
-Q124,drepturi-civile,Unde găsesc un ghid despre cum îmi apăr drepturile în relația cu statul?,ro,propus,model,tagline; ghid arhivat
-Q125,dupa-cutremur,Care clădiri din București sunt vulnerabile la cutremur?,ro,propus,model,tagline; descriere
-Q126,dupa-cutremur,Ce străzi din București ar putea fi blocate de dărâmături după un cutremur?,ro,propus,model,tagline; descriere
-Q127,dupa-cutremur,Unde descarc date deschise despre clădirile expuse riscului seismic din capitală?,ro,propus,model,descriere; set de date oferit
-Q128,e-cutremur,Ce trebuie să fac în timpul unui cutremur și cum mă pregătesc acasă?,ro,propus,model,subiect cutremure; ghid
-Q129,e-cutremur,Unde găsesc un ghid de pregătire pentru riscul seismic în România?,ro,propus,model,scop pregătire pentru riscuri
-Q130,econtractauto,"Cum fac online contractul de vânzare-cumpărare pentru o mașină folosită, fără să merg la notar?",ro,propus,model,tagline; descriere
-Q131,econtractauto,Pot încărca buletinul și talonul ca să se completeze automat contractul de înstrăinare a unui vehicul?,ro,propus,model,descriere; CI și talon
-Q132,europescope,Cât de des sunt prezenți la vot eurodeputații și cu cine colaborează?,ro,propus,model,"descriere; prezență, colaborări"
-Q133,europescope,Ce poziție a luat România în Consiliul UE pe un anumit dosar legislativ?,ro,propus,model,descriere; poziții state membre
-Q134,evermed,Pot face analize sau consultații la o clinică privată fără coplată dacă am trimitere?,ro,propus,model,"descriere; trimitere, fără coplată"
-Q135,executii-bugetare,Cât a cheltuit primăria localității mele în ultimii ani și pe ce categorii de cheltuieli?,ro,propus,model,descriere; execuții pe categorii
-Q136,executii-bugetare,Cum văd veniturile și cheltuielile unei primării după CUI sau după județ?,ro,propus,model,"descriere; variabile CUI, județ"
-Q137,executii-bugetare,Unde compar execuția bugetară a mai multor autorități locale de la un an la altul?,ro,propus,model,descriere; ani și localități
-Q138,factual,Este adevărat ce a spus un politician într-o declarație publică?,ro,propus,model,tagline; fact-checking
-Q139,factual,Unde găsesc verificări de fapte pentru declarațiile oamenilor politici?,ro,propus,model,tagline; verifică fapte
-Q140,geamanul-european,"Ce regiune din Europa seamănă cel mai mult cu județul meu ca venit, ocupare și vârstă?",ro,propus,model,tagline; descriere
-Q141,geamanul-european,Cum se compară PIB-ul pe locuitor și densitatea unui județ cu regiunile din alte țări UE?,ro,propus,model,"descriere; PIB, densitate"
-Q142,geamanul-european,Cât de mare e șomajul și câți au studii superioare în regiunea mea față de restul Uniunii Europene?,ro,propus,model,"descriere; șomaj, studii, Eurostat"
-Q143,ghiceste-bugetul,Pot testa cât de bine știu de unde își ia banii orașul meu și pe ce îi cheltuiește?,ro,propus,model,tagline; quiz opt întrebări
-Q144,ghiceste-bugetul,"Care sunt cifrele reale ale bugetului unui municipiu sau oraș din 2025, după ce ghicesc?",ro,propus,model,descriere; cifre Forexebug
-Q145,gio,"Ce relații între persoane, firme și instituții din România sunt citate în videourile publice ale lui Valeriu Nicolae?",ro,propus,model,descriere; subiectul propriu
-Q146,gio,Cum găsesc minutul exact din video unde apare o afirmație despre o firmă?,ro,propus,model,descriere; citat și minut
-Q147,guverne-dupa-1989,Cât a durat fiecare guvern al României după 1989 și cum s-a încheiat?,ro,propus,model,tagline; descriere
-Q148,guverne-dupa-1989,Care partide au fost în coaliție la guvernare și cât timp a guvernat fiecare?,ro,propus,model,descriere; coaliții și partide
-Q149,guverne-dupa-1989,Câte moțiuni de cenzură au fost adoptate după 1989 și cu ce voturi?,ro,propus,model,descriere; moțiuni de cenzură
-Q150,guverneaza-daca-poti,Cum pot simula cum este să conduci România ca prim-ministru timp de patru ani?,ro,propus,model,descriere; joc de simulare
-Q151,guverneaza-daca-poti,Ce se întâmplă cu deficitul și datoria publică dacă măresc pensiile și tai taxele?,ro,propus,model,"descriere; deficit, datorie"
-Q152,guverneaza-daca-poti,Cu ce premier de după 1989 seamăn după politicile pe care le aleg?,ro,propus,model,descriere; rezultat final
-Q153,guvernezi,Există un joc în care sunt prim-ministru și aflu cu ce politician român semăn?,ro,propus,model,tagline; descriere
-Q154,guvernezi,Cum pot învăța jucându-mă cum se face bugetul țării și cum se iau decizii de guvernare?,ro,propus,model,"descriere; buget, justiție, crize"
-Q155,harta-banilor-publici,Unde pot vedea pe hartă unde s-au dus banii din achizițiile publice?,ro,propus,model,tagline; format hartă
-Q156,harta-banilor-publici,"Ce contracte de achiziții publice au fost făcute în județul meu, afișate geografic?",ro,propus,model,subiecte; achiziții publice; hartă
-Q157,harta-firmelor,Cine sunt acționarii și administratorii unei firme și ce contracte publice a câștigat?,ro,propus,model,"descriere; acționari, contracte"
-Q158,harta-firmelor,"Cum verific un partener de afaceri înainte de o colaborare: insolvență, bilanțuri, stare fiscală?",ro,propus,model,"carduri S044, S047, S048"
-Q159,harta-firmelor,Câte firme noi s-au înființat într-un an și câte au deschis insolvență?,ro,propus,model,"carduri S043, S047"
-Q160,harta-notelor,Care școli și localități au cea mai mare promovabilitate la bacalaureat?,ro,propus,model,tagline; descriere
-Q161,harta-notelor,Cum a evoluat promovabilitatea la Evaluarea Națională în județul meu din 2018 încoace?,ro,propus,model,descriere; evoluție în timp
-Q162,harta-notelor,Unde văd media la bac pe școli și compar rezultatele dintre localități?,ro,propus,model,descriere; medii și comparații
-Q163,harta-politicii,Unde găsesc o hartă care arată cum se împarte politica în România?,ro,propus,model,subiect guvernare; scop informare
-Q164,harta-politicii,"Cum văd pe hartă informații despre politica din țară, așa cum erau documentate înainte?",ro,propus,model,stare offline; acoperire națională
-Q165,harta-taierilor,"Unde se tăiau păduri în România, după harta documentată de civici?",ro,propus,model,subiecte; format hartă; arhivat
-Q166,harta-taierilor,"Ce zone din țară au fost afectate de defrișări, potrivit hărții păstrate în arhivă?",ro,propus,model,subiecte; păduri; arhivat
-Q167,harta-vaccinarii,Care județe au cea mai mică acoperire cu vaccin hexavalent la 18 luni?,ro,propus,model,descriere; hexavalent 18 luni
-Q168,hoover,Cum pot căuta rapid cuvinte și nume într-o colecție mare de documente?,ro,propus,model,tagline; motor de căutare
-Q169,hoover,Ce motor de căutare exista pentru colecții mari de documente?,ro,propus,model,"tagline; arhivat, istoric"
-Q170,hotarari,Cum aflu ce hotărâri a adoptat primăria mea pe un anumit subiect?,ro,propus,model,descriere; căutare după subiect
-Q171,hotarari,Pot primi o alertă când apare o hotărâre nouă a consiliului local?,ro,propus,model,capacitate primește alerte
-Q172,ia-statul-la-intrebari,Ce cereri de informații publice au trimis cetățenii către instituții înainte?,ro,propus,model,stare arhivat; solicită informații
-Q173,igov,"Cum au evoluat profitul, cifra de afaceri și datoriile companiilor de stat în ultimii zece ani?",ro,propus,model,"descriere; set S012, variabile"
-Q174,igov,"Ce preocupări apar cel mai des în presa locală și națională din România, pe o hartă?",ro,propus,model,descriere; harta preocupărilor
-Q175,igov,"Unde găsesc rapoarte verificabile despre cheltuielile publice, cu sursele la vedere?",ro,propus,model,tagline; descriere
-Q176,igov-analiza-presei,Care sunt temele cele mai prezente în presa românească în ultima lună?,ro,propus,model,descriere; evoluția temelor
-Q177,igov-analiza-presei,Ce publicații preiau știrile altora și cât scrie presa locală din județul meu?,ro,propus,model,descriere; cine preia pe cine; județ
-Q178,igov-analiza-presei,Pot exporta în CSV știrile colectate pe o temă și o perioadă anume?,ro,propus,model,descriere; filtre; export CSV
-Q179,imobile-rapps,Cum aflu dacă o clădire a statului este în litigiu sau în renovare?,ro,propus,model,"descriere; litigiu, renovare"
-Q180,ineter,"Unde văd într-un singur loc comunicatele Guvernului, Parlamentului și ministerelor?",ro,propus,model,tagline; descriere
-Q181,ineter,Cum urmăresc în ordine cronologică ce publică prefecturile și primăriile?,ro,propus,model,descriere; flux cronologic
-Q182,ineter,"Există un flux unic cu știrile instituțiilor statului, fără texte rescrise de AI?",ro,propus,model,descriere; fără rescriere AI
-Q183,ins-gov2,Care este populația fiecărui județ pe grupe de vârstă și sexe?,ro,propus,model,"variabile populație, vârstă, sex"
-Q184,ins-gov2,Câte locuințe există într-o localitate și cum a evoluat numărul lor în timp?,ro,propus,model,variabilă locuințe existente
-Q185,ins-gov2,Unde văd lungimea drumurilor și a străzilor dintr-un județ după datele INS?,ro,propus,model,variabilă lungime drumuri
-Q186,insseption,"Câți oameni lucrează și câți locuiesc într-un județ, pe baza cifrelor INS, ca grafic sau hartă?",ro,propus,model,"descriere; populație, locuri de muncă"
-Q187,insseption,"Există un API gratuit, fără cheie, pentru datele din TEMPO-Online ale INS?",ro,propus,model,descriere; API HTTPS JSON
-Q188,insseption,Pot pune o întrebare în limbaj obișnuit despre statistica oficială și primi un răspuns cu grafic?,ro,propus,model,tagline; limbaj obișnuit
-Q189,jailando,Care politicieni români au fost condamnați la închisoare?,ro,propus,model,tagline
-Q190,jailando,Unde găsesc o listă cu condamnările definitive ale foștilor aleși?,ro,propus,model,subiecte; condamnări
-Q191,judetul-tau-in-8-recensaminte,În ce an a avut un județ cea mai mare populație și cât a pierdut față de 1948?,ro,propus,model,"descriere; an de vârf, pierdere"
-Q192,judetul-tau-in-8-recensaminte,Cum s-a schimbat împărțirea populației între oraș și sat în județe din 1948 până în 2011?,ro,propus,model,descriere; urban și rural
-Q193,leginoi,Ce șanse are o inițiativă legislativă din Parlament să fie adoptată și cum au votat parlamentarii?,ro,propus,model,"descriere; parcurs, voturi, șanse"
-Q194,leginoi,Unde urmăresc o lege de la propunere până la publicarea în Monitorul Oficial?,ro,propus,model,tagline; descriere
-Q195,leginoi,Pot descărca în CSV sau JSON datele despre legi și voturi din Parlament?,ro,propus,model,descriere; CSV și JSON
-Q196,lipseste,Ce măsuri din Programul de guvernare 2026–2028 nu au țintă și termen clare?,ro,propus,model,descriere; 370 de măsuri
-Q197,lipseste,Cine este responsabil și cum se finanțează o măsură din programul de guvernare?,ro,propus,model,descriere; grila de opt întrebări
-Q198,lipseste,Unde descarc în CSV lista măsurilor din programul guvernului?,ro,propus,model,descriere; CSV și JSON
-Q199,lista-firme,Cum caut o firmă după CUI și aflu adresa și reprezentanții legali?,ro,propus,model,descriere; variabila CUI
-Q200,lista-firme,Ce cod CAEN are o firmă și în ce localitate este înregistrată?,ro,propus,model,"descriere; variabile CAEN, Localitate"
-Q201,lista-firme,Unde găsesc un API JSON pentru datele firmelor din registrul comerțului și de la fisc?,ro,propus,model,"descriere; API, ONRC și ANAF"
-Q202,mari-corupti,Care sunt marii corupți condamnați în România și pentru ce fapte?,ro,propus,model,"subiecte; corupție, condamnări"
-Q203,monarh-ai,Cum se identifică materialele cu potențial de manipulare de pe TikTok în România?,ro,propus,model,tagline; descriere
-Q204,monarh-ai,Cine urmărește dezinformarea de pe TikTok și pregătește analize cu surse?,ro,propus,model,descriere; analize cu surse
-Q205,monitor-cetatenie,"Cât durează în medie soluționarea unei cereri de cetățenie, pe categorii legale?",ro,propus,model,descriere; timpi de așteptare
-Q206,monitor-cetatenie,Cum a evoluat în timp procesarea dosarelor de cetățenie?,ro,propus,model,descriere; evoluția procesării
-Q207,monitor-energie,Cât produce România acum în sistemul energetic național?,ro,propus,model,descriere; producție live
-Q208,monitor-energie,Cât import și export de energie electrică are România în acest moment?,ro,propus,model,"descriere; import, export, fluxuri"
-Q209,monitor-safe,Pe ce se cheltuiesc miliardele de euro primite de România prin programul SAFE pentru apărare?,ro,propus,model,tagline; descriere
-Q210,monitor-safe,Ce contracte au fost semnate în programul SAFE și cine sunt furnizorii?,ro,propus,model,set S029; furnizori
-Q211,monitor-safe,Care proiecte SAFE nu au încă un contract semnat și în ce stadiu sunt?,ro,propus,model,set S030; stadiul implementării
-Q212,monitor-social,Cum arată sărăcia și excluziunea socială în România față de alte țări europene?,ro,propus,model,tagline; furnizor Eurostat
-Q213,monitor-social,Cum a evoluat situația socială pe grupe de vârstă și sexe în ultimii ani?,ro,propus,model,"variabile grupa de vârstă, sex, an"
-Q214,monitorul-ai,"Cum au votat parlamentarii unui grup politic la o lege: pentru, împotrivă sau abțineri?",ro,propus,model,"variabile voturi, grup politic"
-Q215,monitorul-ai,Unde pot citi interpelările și întrebările scrise ale unui parlamentar?,ro,propus,model,"descriere; interpelări, întrebări"
-Q216,monitorul-ai-integritate,Ce arată analiza declarațiilor de avere și de interese din România?,ro,propus,model,tagline; descriere
-Q217,monitorul-ai-integritate,Unde văd date de ansamblu despre declarațiile de avere ale oficialilor?,ro,propus,model,descriere; vizualizare de date
-Q218,multumesc,Unde puteam vedea o vizualizare a activității deputaților și senatorilor?,ro,propus,model,stare offline; vizualizare date
-Q219,muzeul-coruptiei,Ce exponate și povești despre corupție din România documenta fostul muzeu online?,ro,propus,model,subiect Corupție; catalog; offline
-Q220,muzeul-coruptiei,Cum era jocul educativ despre corupție care a existat în acest muzeu virtual?,ro,propus,model,format joc sau test; offline
-Q221,nedrept,"Care sunt cazurile în care statul a acționat împotriva unor persoane, în ordine cronologică?",ro,propus,model,descriere; axă a timpului
-Q222,nedrept,Ce fapte și surse oficiale documentează abuzurile instituțiilor într-un caz anume?,ro,propus,model,descriere; fapte cu sursă
-Q223,nedrept,Unde pot compara intervențiile instanțelor și ale altor instituții în cazuri de nedreptate?,ro,propus,model,descriere; intervenții; instanță
-Q224,nu-astepta-supereroi,Cum puteam contacta un consilier local ales în primărie?,ro,propus,model,tagline; consilieri locali
-Q225,observatori-votcorect,Cum devin observator electoral și ce trebuie să știu în ziua votului?,ro,propus,model,subiecte alegeri; format ghid
-Q226,observatori-votcorect,Unde găsesc un ghid pentru observatorii de la secțiile de votare?,ro,propus,model,subiecte vot; format ghid
-Q227,onesti-city,Ce anunțuri a publicat Primăria Onești săptămâna aceasta?,ro,propus,model,descriere; anunțuri primărie
-Q228,onesti-city,Cum semnalez o problemă din oraș pe o hartă publică?,ro,propus,model,descriere; sesizări pe hartă
-Q229,onesti-city,"Unde citesc știri locale din Onești într-un singur loc, pe telefon?",ro,propus,model,tagline; aplicație mobilă
-Q230,onorata-instanta,Cum se compară instanțele din țară după numărul de dosare raportat la populație?,ro,propus,model,capabilități; variabila Populație
-Q231,onorata-instanta,"Ce date oficiale există despre activitatea tribunalelor și a judecătoriilor, de la CSM și Ministerul Justiției?",ro,propus,model,"furnizori CSM, Ministerul Justiției"
-Q232,open-budget,Unde pot vedea pe grafice cum se adună și se cheltuie bugetul de stat?,ro,propus,model,subiecte; vizualizare buget public
-Q233,open-budget,"Cât se încasează din impozite și taxe în România, explicat vizual?",ro,propus,model,subiecte; fiscalitate
-Q234,orase-digitale,Care sunt cele mai bune orașe din România la servicii online ale primăriei?,ro,propus,model,"descriere; clasament, servicii online"
-Q235,orase-digitale,"Cum stă site-ul primăriei orașului meu la securitate, conținut și participare, față de alte orașe?",ro,propus,model,"descriere; categorii, comparator"
-Q236,orase-digitale,"Unde descarc în CSV indicatorii de e-guvernare locală pentru orașe, din 2020 până în 2026?",ro,propus,model,"descriere; CSV, trei valuri"
-Q237,org-gov2,Unde găsesc site-ul și datele de contact ale unei instituții publice după CUI?,ro,propus,model,tagline; descriere
-Q238,org-gov2,Care sunt companiile de stat din România și unde se află în structura statului?,ro,propus,model,descriere; companii de stat
-Q239,org-gov2,Pot descărca în CSV lista tuturor instituțiilor publice din România?,ro,propus,model,descriere; descărcare CSV
-Q240,pagubiti,Câți oameni au dat în judecată aceeași firmă în dosare separate?,ro,propus,model,descriere; valuri de procese
-Q241,pagubiti,Ce acțiuni colective au pornit asociațiile împotriva unei instituții?,ro,propus,model,descriere; acțiuni colective
-Q242,pagubiti,Cum caut în instanțe procesele de masă după numele pârâtului?,ro,propus,model,tagline; după pârât
-Q243,palavre,Care redacție a publicat prima o știre și care a preluat-o după aceea?,ro,propus,model,tagline; descriere
-Q244,palavre,Cât din comunicatele oficiale ajunge copiat în articolele din presă?,ro,propus,model,descriere; comunicarea oficială
-Q245,palavre,Cât text nou are un articol față de ce a scris deja altă redacție în aceeași zi?,ro,propus,model,tagline; text nou
-Q246,parc-auto-judete,Câte mașini electrice și diesel sunt înmatriculate pe județe și cum s-a schimbat din 2012?,ro,propus,model,descriere; combustibil; serie 2012-2025
-Q247,parc-auto-judete,Care sunt cele mai populare mărci și modele de mașini din județul meu?,ro,propus,model,descriere; mărci și modele
-Q248,parlament-transparent,Ce informații despre activitatea parlamentarilor documenta un site de transparență?,ro,propus,model,"subiecte; offline, istoric"
-Q249,parlament-transparent,Cum urmăream activitatea Parlamentului României înainte de închiderea acestui site?,ro,propus,model,subiecte; instituție Parlament
-Q250,piata-de-spaga,Unde puteau cetățenii să raporteze cazurile de șpagă din instituțiile publice?,ro,propus,model,subiect corupție; capacitate sesizare
-Q251,piata-de-spaga,Ce cazuri de corupție și mită adunea o platformă civică din sesizările cetățenilor?,ro,propus,model,subiect corupție; stare offline
-Q252,political-colours,"Ce culoare politică au primarii din județul meu, pe hartă?",ro,propus,model,tagline; primari pe hartă
-Q253,political-colours,Ce partide conduceau primăriile din România la momentul documentat?,ro,propus,model,stare arhivat; partide politice
-Q254,politicieni-corupti,"Pot vedea politicienii implicați în dosare de corupție, grupați pe partid?",ro,propus,model,variabila Partid politic
-Q255,portal-just-modern,Cum caut ușor un dosar și termenele de judecată dintr-o instanță?,ro,propus,model,tagline; descriere
-Q256,portal-just-modern,Cum urmăresc evoluția unui proces și primesc notificări la fiecare schimbare?,ro,propus,model,descriere; notificări
-Q257,portal-just-modern,Unde găsesc ghiduri practice pentru cetățeni despre mersul la tribunal?,ro,propus,model,descriere; ghiduri practice
-Q258,posturi-gov2,Ce posturi vacante există în instituțiile publice din județul meu?,ro,propus,model,tagline; variabila Județ
-Q259,posturi-gov2,Unde găsesc anunțuri de angajare la stat?,ro,propus,model,descriere; anunțuri sector public
-Q260,presspay,Cum susțin lunar presa independentă fără să mă abonez la fiecare publicație?,ro,propus,model,tagline; descriere
-Q261,presspay,Cum se împart banii dintre publicații în funcție de articolele apreciate?,ro,propus,model,descriere; împărțire proporțională
-Q262,presspay,De la câți lei pe lună pot sprijini ziarele independente din România?,ro,propus,model,descriere; de la 50 de lei
-Q263,primar-pentru-un-an,Cum pot simula bugetul orașului meu pe 2026 fără să rămân pe minus?,ro,propus,model,descriere; joc de buget
-Q264,primar-pentru-un-an,"Cât a plătit primăria mea în 2025, după raportările la Ministerul Finanțelor?",ro,propus,model,descriere; plăți reale 2025
-Q265,primar-pentru-un-an,Ce se întâmplă dacă tai cheltuieli sau mă împrumut ca primar?,ro,propus,model,descriere; reacția locuitorilor
-Q266,radar-digital,"Cum raportez o postare problematică de pe Facebook, TikTok sau X către rețeaua socială?",ro,propus,model,descriere; ghid de raportare
-Q267,radar-digital,Unde pot semnala conținut dăunător din rețelele sociale ca să fie analizat și centralizat?,ro,propus,model,tagline; platformă comunitară
-Q268,reciclare-arad,Când se ridică gunoiul de la mine din Arad?,ro,propus,model,"nume; furnizori Primăria Arad, RETIM"
-Q269,reciclare-arad,Ce zile sunt colectate separat deșeurile reciclabile în Arad?,ro,propus,model,subiecte; deșeuri și reciclare
-Q270,redirectioneaza,Cum completez online formularul 230 pentru a redirecționa impozitul pe doi ani?,ro,propus,model,"descriere; formular 230, doi ani"
-Q271,redirectioneaza,Unde caut organizațiile care colectează redirecționări din impozit?,ro,propus,model,capabilități; registru ONG
-Q272,registrul-firmelor,Cum aflu cifra de afaceri și profitul net al unei firme după CUI?,ro,propus,model,"tagline; variabile cifră de afaceri, CUI"
-Q273,registrul-firmelor,Unde văd starea fiscală și activitățile autorizate ale unei companii din România?,ro,propus,model,descriere; stare fiscală
-Q274,registrul-firmelor,Câți salariați are o firmă și în ce localitate este înregistrată?,ro,propus,model,"variabile număr de salariați, localitate"
-Q275,rezultate-vot,Care a fost rata de prezență la vot într-o localitate la ultimele alegeri?,ro,propus,model,variabilă rata de prezență
-Q276,rezultate-vot,Câte voturi nule și valabil exprimate au fost la un scrutin?,ro,propus,model,"variabile voturi nule, valabile"
-Q277,rezultate-vot,Câți alegători erau înscriși în listele permanente și câți au votat?,ro,propus,model,"variabile alegători înscriși, prezenți"
-Q278,ro-api-hub,"Ce API-uri publice au ANAF, BNR sau ONRC și cum mă autentific la ele?",ro,propus,model,"descriere; instituții, autentificare"
-Q279,ro-api-hub,"Unde găsesc un API de la curieri sau bănci cu PSD2, cu exemple și mediu de test?",ro,propus,model,"descriere; servicii private, sandbox"
-Q280,ro-api-hub,"Există un catalog cu API-urile românești, citibil de scripturi și agenți AI?",ro,propus,model,descriere; catalog.json
-Q281,romania-fara-gropi,Unde pot semnala o groapă de pe un drum din țară către autoritatea responsabilă?,ro,propus,model,tagline; infrastructură locală; acoperire națională
-Q282,romania-in-puncte,Ce procente au luat candidații la consiliul județean în 2024?,ro,propus,model,descriere; procente candidați
-Q283,romania-in-puncte,Unde văd pe hartă rezultatele alegerilor locale din 9 iunie 2024 pe localități?,ro,propus,model,tagline; hartă
-Q284,romania-in-viata-ta,"Cum s-a schimbat România, în cifre, de la anul în care m-am născut?",ro,propus,model,tagline; descriere
-Q285,romania-in-viata-ta,Cum au evoluat prețurile și populația țării din ziua nașterii mele?,ro,propus,model,"descriere; populație, prețuri"
-Q286,romania-in-viata-ta,Pot face un poster de story cu graficele despre schimbările din România din viața mea?,ro,propus,model,descriere; poster descărcabil
-Q287,romania-interactiva,Cum stă primăria mea la digitalizare față de alte administrații locale?,ro,propus,model,descriere; digitalizare locală
-Q288,romania-interactiva,"Unde pot compara orașele din România după date oficiale, într-un clasament?",ro,propus,model,"descriere; clasamente, orașe"
-Q289,romania-interactiva,Câte căsătorii și divorțuri au fost într-un județ în ultimii ani?,ro,propus,model,"variabile căsătorii, divorțuri"
-Q290,romania-transparenta,Cine conduce o companie de stat și ce bilanț a avut în ultimii ani?,ro,propus,model,"seturi S034, S035"
-Q291,romania-transparenta,"Ce firme au datorii la stat, după lista publicată de fisc?",ro,propus,model,set S039; datornicii
-Q292,romania-transparenta,"Unde găsesc lista ministerelor și a primăriilor, cu județul și codul SIRUTA?",ro,propus,model,"seturi S038, S040; SIRUTA"
-Q293,sanatate-mintala,Cum mă pot informa și exersa tehnici de ajutor pentru stări de stres?,ro,propus,model,capabilitate învață sau exersează
-Q294,satul-care-se-stinge,Câte case goale și câți copii sub 15 ani are o comună?,ro,propus,model,"descriere; case goale, copii"
-Q295,satul-care-se-stinge,"Unde descarc setul de date curățat despre sate, cu licență deschisă?",ro,propus,model,"descriere; GitHub, CC BY 4.0"
-Q296,scoala-pentru-democratie,Unde găsesc un curs de educație civică și democrație pentru elevi?,ro,propus,model,subiecte educație civică; format curs
-Q297,scoala-pentru-democratie,Cum învăț ce înseamnă democrația și participarea civică printr-un atelier?,ro,propus,model,"scopuri învățare, participare civică"
-Q298,semnal-razboiul-hibrid,"Ce atacuri cu drone, sabotaje sau spionaj rusesc au fost în România?",ro,propus,model,descriere; 25 incidente în România
-Q299,semnal-razboiul-hibrid,Unde găsesc o hartă cu incidentele de război hibrid din Europa din 2014 încoace?,ro,propus,model,tagline; 177 incidente
-Q300,semnal-razboiul-hibrid,"Ce atacuri cibernetice atribuite Rusiei au fost documentate, cu sursa?",ro,propus,model,descriere; atacuri cibernetice
-Q301,sicap-ai,Cum caut licitațiile publice și achizițiile directe făcute de o primărie?,ro,propus,model,"seturi S001, S002; autoritate contractantă"
-Q302,sicap-ai,Câte contracte cu statul a câștigat o firmă și ce profit și cifră de afaceri are?,ro,propus,model,"seturi S004, S005; variabile"
-Q303,sicap-ai,Pot interoga licitațiile din e-licitatie.ro printr-un API sau cu un asistent AI?,ro,propus,model,"descriere; API, widget, MCP"
-Q304,solomonar,Ce firme sau contracte publice are legate de el un politician după declarația de avere?,ro,propus,model,descriere; graf persoană-firmă
-Q305,solomonar,"Pot descărca declarații de avere și de interese ca date, nu doar să le caut?",ro,propus,model,"descriere; set de date; JSON, API"
-Q306,sondaje-romania,"Ce arată ultimele sondaje INSCOP, CURS și IRES despre intenția de vot?",ro,propus,model,descriere; furnizori sondaje
-Q307,sondaje-romania,Cum ar arăta o coaliție de guvernare în Parlamentul actual după sondaje?,ro,propus,model,descriere; simulator coaliții
-Q308,sondaje-romania,Care este media ponderată a sondajelor pentru fiecare partid?,ro,propus,model,descriere; medii ponderate
-Q309,sondajele-romaniei,Care e media ponderată a sondajelor pentru alegerile parlamentare?,ro,propus,model,tagline; descriere
-Q310,sondajele-romaniei,Care institute de sondare au fost cele mai precise la alegerile din România?,ro,propus,model,descriere; clasament institute
-Q311,sondajele-romaniei,"Unde văd sondajele din 2004 încoace, cu eșantionul și institutul care le-a făcut?",ro,propus,model,"descriere; eșantion, institut"
-Q312,speranta-viata-judete,Cât mai puțin trăiesc bărbații față de femei în mediul rural?,ro,propus,model,descriere; pe sexe și medii
-Q313,speranta-viata-judete,Cum stă România față de țările UE la speranța de viață?,ro,propus,model,descriere; comparație Eurostat
-Q314,statul-meu,Cum funcționează un joc online în care conduc o țară inventată și răspund zilnic la întrebări?,ro,propus,model,tagline; descriere
-Q315,statul-meu,"Unde găsesc rezultate de sondaj despre ce cred oamenii despre politică, ca date deschise?",ro,propus,model,"descriere; barometru, CC BY 4.0"
-Q316,testvot,Cu care dintre candidații la prezidențiale se potrivesc cel mai mult ideile mele?,ro,propus,model,tagline; descriere
-Q317,testvot,Există un test care îmi arată ce poziții politice am față de candidații la președinție?,ro,propus,model,tagline; test de afinitate
-Q318,textdelege,Ce text avea un articol din Codul civil înainte de ultima modificare?,ro,propus,model,descriere; versiuni în timp
-Q319,textdelege,Ce act a modificat un articol din Constituție sau dintr-un cod?,ro,propus,model,descriere; actul modificator
-Q320,textdelege,Unde pot citi un cod abrogat al României?,ro,propus,model,descriere; coduri abrogate
-Q321,tipizatul,Unde găsesc formularul tipizat de la primărie ca să-l completez pe calculator?,ro,propus,model,tagline; descriere
-Q322,tipizatul,Cum completez un formular al unei instituții publice și îl descarc în PDF?,ro,propus,model,descriere; PDF gata de imprimat
-Q323,tipizatul,"Există formulare tipizate pentru școli sau spitale, fără cont și fără taxe?",ro,propus,model,descriere; instituții și condiții
-Q324,transparenta-eu,Unde urmăresc proiectele legislative aflate în dezbatere?,ro,propus,model,descriere; legislație monitorizată
-Q325,transparenta-eu,Cum caut dosare din instanțe și datele financiare ale unei firme după CUI?,ro,propus,model,descriere; justiție; variabila CUI
-Q326,unde-locuiesc,În ce oraș mare din România mi-ar fi mai bine să locuiesc dacă vreau tren direct spre alte orașe?,ro,propus,model,tagline; legături feroviare
-Q327,unde-locuiesc,Cum compar populația și conexiunile de tren ale unor orașe după Recensământul din 2021?,ro,propus,model,descriere; Recensământ 2021
-Q328,unde-locuiesc-romanii,Câți oameni locuiesc într-o zonă inundabilă din România?,ro,propus,model,descriere; exemplu întrebare
-Q329,unde-locuiesc-romanii,"Cum arată pe hartă distribuția populației în țară, fără să știu GIS?",ro,propus,model,tagline; descriere
-Q330,uniranking-ro,Ce loc ocupă universitățile românești în clasamentele QS și Times Higher Education?,ro,propus,model,"descriere; clasamente QS, THE"
-Q331,uniranking-ro,Cum a evoluat clasamentul unei universități românești între 2021 și 2026?,ro,propus,model,tagline; evoluție 2021–2026
-Q332,uniranking-ro,Pot combina clasamentele internaționale cu ponderile mele și compara cu metodologia Ministerului Educației?,ro,propus,model,"descriere; ponderi, metodologie"
-Q333,verifica-psiholog,Cum verific dacă un psiholog are drept de liberă practică?,ro,propus,model,descriere; psihologi autorizați CPR
-Q334,verifica-psiholog,Câți psihologi autorizați există în județul meu?,ro,propus,model,variabila Județ; registru
-Q335,verifica-psiholog,Unde văd certificatele unui psiholog înainte de prima ședință de terapie?,ro,propus,model,descriere; certificate
-Q336,vichub-data,"Cum a evoluat parcul auto din România, arătat în grafice și hărți?",ro,propus,model,descriere; parcul auto
-Q337,vichub-data,Unde pot vedea rezultatele alegerilor și bugetul de stat în vizualizări interactive?,ro,propus,model,"descriere; alegeri, buget"
-Q338,vichub-data,"Cum s-a schimbat populația țării și ce date publice există despre sănătate, pe hartă?",ro,propus,model,"descriere; populație, sănătate"
-Q339,vocea-cartierului-tau,Cum semnalez o problemă din cartierul meu din Craiova și văd ce răspunde primăria?,ro,propus,model,descriere; sesizări Craiova
-Q340,vocea-cartierului-tau,Unde văd pe hartă problemele raportate de cetățeni în Craiova și termenele promise de autorități?,ro,propus,model,descriere; hartă; termene
-Q341,vocea-cartierului-tau,Pot urmări un dosar de monitorizare al unei sesizări până primesc răspuns de la instituție?,ro,propus,model,descriere; dosare de monitorizare
-Q342,votcorect,Unde pot depune o sesizare despre nereguli la vot?,ro,propus,model,descriere; sesizări alegeri
-Q343,votcorect,Cui pun o întrebare despre cum votez la alegeri?,ro,propus,model,descriere; răspunde la întrebări
-Q344,votdiaspora,Cum pot vota din străinătate la alegerile din 2024?,ro,propus,model,descriere; alegeri 2024
-Q345,votdiaspora,Unde sunt secțiile de votare pentru diaspora în orașul în care locuiesc?,ro,propus,model,"variabile coordonate, localitate"
-Q346,votez-info,Cum compar doi candidați la alegeri înainte să votez?,ro,propus,model,tagline; comparator candidați
-Q347,votez-info,"Unde găsesc profilul unui om politic, cu informații publice despre el?",ro,propus,model,tagline; profiluri personalități
+Q001,465,Cum pot afla adresa de e-mail sau telefonul unui deputat sau senator din legislatura actuală?,ro,acceptat,model,tagline; descriere
+Q002,465,Care parlamentari nu își publică datele de contact pe site-ul oficial al Parlamentului?,ro,acceptat,model,descriere; disponibilitatea datelor de contact
+Q003,7-ani-de-acasa,"Ce a însemnat pentru România să facă parte din Uniunea Europeană în primii ani, explicat pe înțelesul tuturor?",ro,acceptat,model,subiecte; scop educație civică
+Q004,7-ani-de-acasa,Unde pot învăța cum votez la alegerile europene și ce face Uniunea Europeană pentru cetățeni?,ro,acceptat,model,"subiecte; vot, afaceri europene"
+Q005,acelasi-drum-cu-trenul,"Cât dura drumul cu trenul între două gări din România acum o sută de ani, față de azi?",ro,acceptat,model,tagline; descriere
+Q006,acelasi-drum-cu-trenul,Care este viteza medie a trenurilor de călători din România în mersurile vechi față de 2026?,ro,acceptat,model,descriere; viteza medie
+Q007,acelasi-drum-cu-trenul,Unde văd pe hartă ce gări sunt legate direct printr-un tren?,ro,acceptat,model,descriere; harta gărilor
+Q008,achizitii-directe-ti-2026,Ce achiziții directe din primul trimestru din 2026 par suspecte și merită verificate?,ro,acceptat,model,tagline; descriere
+Q009,achizitii-directe-ti-2026,Care autorități contractante au cheltuit cele mai mari sume pe achiziții directe în T1 2026?,ro,acceptat,model,descriere; variabila autoritatea contractantă
+Q010,achizitii-directe-ti-2026,Pot descărca în CSV lista contractelor cu același furnizor sau cu valori mari?,ro,acceptat,model,descriere; set S006
+Q011,aerlive,Cât de poluat este aerul în București în ultimele zile?,ro,acceptat,model,tagline; descriere
+Q012,aerlive,Cum pot primi un senzor de particule PM ca să măsor aerul de lângă casa mea?,ro,acceptat,model,descriere; senzori pentru cetățeni
+Q013,aerlive,Unde găsesc date despre calitatea aerului în Ilfov?,ro,acceptat,model,tagline; acoperire locală
+Q014,afacut,Cât a primit localitatea mea din bani publici pentru investiții și cât s-a decontat până acum?,ro,acceptat,model,tagline; descriere
+Q015,afacut,Unde văd documentele care raportează sumele alocate pentru proiectele din comuna mea?,ro,acceptat,model,descriere; documente și surse
+Q016,afacut,Cum compar sumele solicitate la decontare cu cele alocate pentru investițiile dintr-un județ?,ro,acceptat,model,descriere; variabila Județ
+Q017,ai-aflat,"Cum pot afla pe înțelesul meu ce spune o lege din România, fără limbaj juridic greoi?",ro,acceptat,model,tagline; descriere
+Q018,ai-aflat,"Ce drepturi am conform legislației, explicate simplu de un asistent?",ro,acceptat,model,descriere; scop apărarea drepturilor
+Q019,amscapat,Câte dosare de corupție s-au prescris în România și care au fost achitările?,ro,acceptat,model,"tagline; prescripții, achitări"
+Q020,amscapat,Unde găsesc lista condamnărilor din dosarele DNA și DIICOT?,ro,acceptat,model,"descriere; surse DNA, DIICOT"
+Q021,amscapat,Cum aflu dacă un caz de corupție a ajuns la condamnare sau a scăpat prin prescripție?,ro,acceptat,model,tagline; cazuri de corupție
+Q022,ani-de-pensie,În ce lună mă pensionez după Legea 360/2023 dacă știu luna în care m-am născut?,ro,acceptat,model,tagline; descriere
+Q023,ani-de-pensie,Câți ani de pensie are în medie o femeie după vârsta de 65 de ani în România?,ro,acceptat,model,descriere; valori medii
+Q024,ani-de-pensie,Câți ani de după pensionare sunt fără limitări de activitate pentru un bărbat?,ro,acceptat,model,descriere; ani fără limitări
+Q025,antibunk,Cum recunosc un cont fals de Facebook sau un bot care răspândește propagandă?,ro,acceptat,model,descriere; ghiduri boți și troli
+Q026,antibunk,Unde găsesc statistici despre dezinformarea pe Facebook în România?,ro,acceptat,model,descriere; statistici dezinformare
+Q027,antibunk,Cum îmi dau seama dacă o imagine sau un text a fost generat cu inteligență artificială?,ro,acceptat,model,descriere; ghid conținut AI
+Q028,bani-partide,Cine a donat bani unui partid politic și cât a donat?,ro,acceptat,model,descriere; variabila Donație primită
+Q029,bani-partide,Cât a primit fiecare partid ca subvenție de la stat într-un an electoral?,ro,acceptat,model,descriere; variabila Subvenție
+Q030,bani-partide,Cum arată veniturile și cheltuielile unui partid în campania electorală din ultimii ani?,ro,acceptat,model,descriere; finanțarea campaniilor
+Q031,bani-pierduti,Unde pot vedea pe grafice cum s-au risipit banii din bugetul public în anii trecuți?,ro,respins,model,subiecte; format vizualizare; respins 2026-12-05: intrarea nu are descriere care să susțină întrebarea
+Q032,bani-pierduti,Care au fost cazurile de bani publici pierduți documentate cu vizualizări de date?,ro,respins,model,subiecte; scop transparență; respins 2026-12-05: intrarea nu are descriere care să susțină întrebarea
+Q033,banii-nostri,"Cât a cheltuit o primărie pe achiziții directe în SEAP, după CUI?",ro,acceptat,model,card S007; variabila CUI
+Q034,banii-nostri,Unde pot vedea cum se cheltuie bugetul de stat și cine finanțează partidele politice?,ro,acceptat,model,"tagline; buget, finanțare politică"
+Q035,banii-nostri,Ce achiziții directe pe un anumit cod CPV a făcut o autoritate publică?,ro,acceptat,model,variabila Cod CPV; card S007
+Q036,barometrul-digital,Cât de sigure sunt site-urile instituțiilor publice din România din punct de vedere cibernetic?,ro,acceptat,model,tagline; descriere
+Q037,barometrul-digital,Ce note au primit site-urile instituțiilor la securitate și cum s-au calculat?,ro,acceptat,model,descriere; note și metodologie
+Q038,bateriefotovoltaica,Oferta instalatorului pentru o baterie fotovoltaică de 10 kWh are un preț corect?,ro,acceptat,model,descriere; calculator preț
+Q039,bateriefotovoltaica,Cât primesc de la AFM prin grantul Casa Verde pentru baterii și cum se punctează dosarul?,ro,acceptat,model,descriere; grant și punctaj AFM
+Q040,bateriefotovoltaica,De ce nu mi se plătește surplusul de energie ca prosumator?,ro,acceptat,model,descriere; pagina surplus prosumatori
+Q041,biografia-localitatii,Cum s-a schimbat populația orașului meu de-a lungul anilor și când au avut loc schimbările mari?,ro,acceptat,model,tagline; variabila Populație
+Q042,biografia-localitatii,Câți kilometri de drumuri sau străzi are comuna mea și cum a evoluat numărul locuințelor?,ro,acceptat,model,"variabile; drumuri, locuințe"
+Q043,biografia-localitatii,"Vreau o imagine statistică rapidă a unei comune: vârstă, sex și momentele în care s-a schimbat ceva.",ro,acceptat,model,"descriere; grupa de vârstă, sex"
+Q044,bucuresti-help,Cum fac o sesizare la primărie pentru o groapă din drum doar cu o poză?,ro,acceptat,model,tagline; descriere
+Q045,bucuresti-help,Cum scriu rapid o reclamație pentru o mașină parcată ilegal sau pentru gunoi nestrâns?,ro,acceptat,model,"descriere; parcări, salubritate"
+Q046,bucuresti-help,Cum anunț instituția responsabilă că nu merge iluminatul stradal în Capitală?,ro,acceptat,model,descriere; iluminat; acoperire locală
+Q047,bucuresti-verde,Cum sesizez Poliția Locală despre un copac tăiat fără aviz în București?,ro,acceptat,model,descriere; sesizare tăieri
+Q048,bucuresti-verde,Unde văd pe hartă cazurile de arbori tăiați sau toaletați în oraș?,ro,acceptat,model,descriere; hartă interactivă
+Q049,bucuresti-verde,Cum documentez o tăiere de arbori cu fotografii și locație GPS?,ro,acceptat,model,descriere; fotografii și GPS
+Q050,bula-ta,Există un joc în care ghicesc cifre despre cum trăiesc românii și le compar cu media UE?,ro,acceptat,model,tagline; descriere
+Q051,bula-ta,Cum aflu dacă văd România mai roz sau mai sumbră decât este în realitate?,ro,acceptat,model,descriere; scor final
+Q052,bula-ta,"Unde văd cifrele oficiale INS și Eurostat despre viața românilor, sub formă de test?",ro,acceptat,model,"descriere; furnizori INS, Eurostat"
+Q053,calitate-aer-radauti,"Cât este nivelul de PM2,5 în Rădăuți acum?",ro,acceptat,model,"variabilă PM2,5; timp real"
+Q054,calitate-aer-radauti,"Unde văd grafice cu temperatura, umiditatea și viteza vântului din orașul Rădăuți?",ro,acceptat,model,variabile; vizualizare
+Q055,calitate-aer-radauti,"Cum pot arăta primăriei că aerul din oraș este poluat, cu date publice?",ro,acceptat,model,descriere; cer măsuri autorităților
+Q056,cat-de-tare,Cât de mare este hazardul seismic oficial în localitatea mea?,ro,acceptat,model,tagline; descriere
+Q057,cat-de-tare,Pot compara riscul de cutremur dintre două orașe sau comune din țară?,ro,acceptat,model,capabilitate Compară; descriere
+Q058,cat-de-tare,Ce valoare de accelerație a terenului are un județ după normativul din 2026 pentru cutremure?,ro,acceptat,model,descriere; RTC 18-2026
+Q059,ce-cumpara-primaria,Cât cheltuiește primăria din localitatea mea pe drumuri și iluminat public?,ro,acceptat,model,descriere; categorii de achiziții
+Q060,ce-cumpara-primaria,Pot compara cheltuielile cu hrana la școală dintre primăria mea și alte primării de mărime similară?,ro,acceptat,model,descriere; capabilitate compară
+Q061,ce-cumpara-primaria,Ce achiziții publice a făcut primăria orașului meu și câți locuitori are localitatea?,ro,acceptat,model,tagline; card S009; variabila populație
+Q062,ce-fac-politicienii,"Unde găsesc cronologia declarațiilor unui politician român, cu sursele citate?",ro,acceptat,model,tagline; cronologie cu surse
+Q063,ce-fac-politicienii,Ce a promis și ce a făcut efectiv un politician în funcție?,ro,acceptat,model,descriere; declarații și fapte
+Q064,ce-zice-legea,Unde găsesc un ghid pe înțelesul tuturor despre drepturile mele prevăzute de lege?,ro,acceptat,model,subiecte; format ghid
+Q065,ce-zice-legea,"Cum aflu ce spune legea într-o situație concretă, explicat simplu?",ro,acceptat,model,subiecte legislație; scop apărarea drepturilor
+Q066,centrul-pentru-cariere,Unde găsesc ghiduri pentru alegerea unei cariere și pentru căutarea unui loc de muncă?,ro,acceptat,model,subiecte; format ghid
+Q067,centrul-pentru-cariere,Am nevoie de un catalog cu resurse ca să mă pregătesc pentru ocuparea unui job.,ro,acceptat,model,format catalog; ocupare
+Q068,chatcodfiscal,Unde pot citi articolele din Codul fiscal și Codul de procedură fiscală și le pot cita exact?,ro,acceptat,model,descriere; 62 de acte normative
+Q069,chatcodfiscal,Cum las un asistent AI să caute în legislația fiscală și a muncii și să-mi indice articolul?,ro,acceptat,model,descriere; server MCP
+Q070,chatcodfiscal,"Unde găsesc textul Codului muncii și al altor legi, preluat de pe legislatie.just.ro?",ro,acceptat,model,"descriere; Codul muncii, sursa"
+Q071,chitanta-orasului,Cât din salariul meu ajunge la bugetul local al orașului unde locuiesc?,ro,acceptat,model,descriere; calculator contribuție
+Q072,chitanta-orasului,Pe ce domenii a cheltuit primăria orașului meu în 2025 și cât din buget s-a plătit efectiv?,ro,acceptat,model,descriere; 17 domenii; execuție
+Q073,chitanta-orasului,Cât din cheltuielile primăriei poate decide consiliul local și cât este impus?,ro,acceptat,model,descriere; cheltuieli decise de consiliu
+Q074,civia,Cum scriu o sesizare către primărie și o trimit pe email instituției competente?,ro,acceptat,model,descriere; sesizare cu AI
+Q075,civia,"În cât timp trebuie să răspundă primăria la o sesizare, conform OG 27/2002?",ro,acceptat,model,descriere; termen legal
+Q076,civia,Unde găsesc adresele de contact ale primăriilor și clasamentul instituțiilor după răspunsuri?,ro,acceptat,model,"descriere; 453 instituții, clasament"
+Q077,civicom,Unde pot porni sau susține o petiție ori un protest pentru o cauză din orașul meu?,ro,acceptat,model,tagline; descriere
+Q078,civicom,Cum găsesc un eveniment caritabil sau o acțiune comunitară la care să particip?,ro,acceptat,model,descriere; evenimente caritabile
+Q079,civicom,Cum îmi fac ONG-ul vizibil și strâng sprijin pentru un boicot sau o campanie?,ro,acceptat,model,descriere; ONG verificat
+Q080,civiti,Cum pot trimite pe email o petiție către primărie pentru iluminatul defect de pe stradă?,ro,acceptat,model,descriere; petiție și iluminat
+Q081,civiti,Pot vota sesizarea unui vecin ca primăria să o rezolve mai repede?,ro,acceptat,model,descriere; vot și presiune colectivă
+Q082,codurbanism,Ce reguli de urbanism se aplică terenului meu după legea nouă din 2026?,ro,acceptat,model,tagline; descriere
+Q083,codurbanism,Ce se întâmplă cu un dosar de autorizare început înainte de intrarea în vigoare a noului cod al urbanismului?,ro,acceptat,model,descriere; tranziția dosarelor
+Q084,codurbanism,Ce diferențe sunt între noua lege a urbanismului și legile vechi?,ro,acceptat,model,descriere; comparații cu legile vechi
+Q085,companii-de-stat,"Unde văd cifra de afaceri, profitul net și numărul de salariați ale unei companii de stat după CUI?",ro,acceptat,model,"card S010; variabile CUI, profit net"
+Q086,companii-de-stat,Câte companii de stat sunt pe județ și ce datorii totale au?,ro,acceptat,model,"variabile județ, datorii totale"
+Q087,companii-publice-ro,Câte companii de stat sunt în fiecare județ și ce cod CAEN au?,ro,acceptat,model,"variabile Județ, Cod CAEN"
+Q088,companii-publice-ro,Unde pot compara rezultatele financiare ale firmelor deținute de stat de la an la an?,ro,acceptat,model,capabilități; an de referință
+Q089,companii-publice-ro,Cum caut o companie de stat după CUI și îi văd datele de la Ministerul Finanțelor?,ro,acceptat,model,variabila CUI; furnizor MF
+Q090,context-politic,Ce subiecte politice sunt acoperite azi de cele mai multe redacții din România?,ro,acceptat,model,descriere; ordonare după redacții
+Q091,context-politic,"Unde citesc pe scurt știrile politice zilnice, grupate pe instituții?",ro,acceptat,model,tagline; descriere
+Q092,context-politic,Există un flux RSS sau un raport JSON cu știrile politice adunate din mai multe publicații?,ro,acceptat,model,descriere; RSS și JSON
+Q093,corpusul-cotroceni,Ce expresii folosește președintele României cel mai des în discursuri?,ro,acceptat,model,descriere; corpus discursuri
+Q094,corpusul-cotroceni,De câte ori apare un anumit cuvânt în discursurile președinților după 1989?,ro,acceptat,model,descriere; căutare cuvânt
+Q095,corpusul-cotroceni,Cum compar vocabularul și stilul retoric al președinților României?,ro,acceptat,model,descriere; analize vocabular
+Q096,cotele-dunarii,Care sunt cele mai discutate subiecte din presa românească în ultimele ore?,ro,acceptat,model,tagline; descriere
+Q097,cotele-dunarii,"Cât are acum Dunărea la cota de pe sectorul românesc, după buletinul hidrologic?",ro,acceptat,model,descriere; cotele INHGA
+Q098,data-expertforum,Unde găsesc un tabel cu migrația alegătorilor între localități la alegerile locale din 2020?,ro,acceptat,model,card S016; migrație alegători
+Q099,data-expertforum,Câte femei și câți bărbați au fost candidați la parlamentare în 2020?,ro,acceptat,model,card S014; genul candidaților
+Q100,data-expertforum,Ce bani din Fondul de rezervă a primit fiecare localitate în 2021?,ro,acceptat,model,card S021; alocări fond de rezervă
+Q101,de-obste,"Cum ar putea arăta o platformă unică pentru serviciile publice digitale, mai simplă pentru cetățeni?",ro,acceptat,model,tagline; descriere prototip
+Q102,de-obste,Există un exemplu de portal demonstrativ pentru accesul cetățenilor la servicii publice online?,ro,acceptat,model,descriere; prototip demonstrativ
+Q103,declic,Unde pot semna petiții civice și susține campanii online în România?,ro,acceptat,model,tagline; capacitate petiții
+Q104,declic,Cum pornesc o campanie civică și adun semnături pentru o cauză?,ro,acceptat,model,tagline; capacitate advocacy
+Q105,demoanaf,Unde aflu IBAN-ul de trezorerie pentru plata unui impozit local?,ro,acceptat,model,tagline; IBAN trezorerie
+Q106,despre-femicid,Câte femei au fost ucise de partener sau fost partener în România și în ce județe?,ro,acceptat,model,tagline; variabila Județ
+Q107,despre-femicid,Pot descărca datele despre cazurile de femicid din presă pentru o analiză?,ro,acceptat,model,descriere; set de date oferit
+Q108,despre-femicid,"Ce tipare se observă în cazurile de femicid din țară, după statisticile și graficele existente?",ro,acceptat,model,"descriere; statistici, tipare"
+Q109,destraja,Cum pot trimite o opinie la Senat despre un proiect de lege și primi alerte pe e-mail?,ro,acceptat,model,"descriere; formular, alerte"
+Q110,destraja,Care proiecte de lege sunt considerate riscante de modelele AI și unde nu sunt de acord?,ro,acceptat,model,descriere; scor de risc
+Q111,dignitas,Cum verific dacă o afirmație a unui politician român este adevărată?,ro,acceptat,model,descriere; fact-checking
+Q112,dignitas,Unde găsesc verificări făcute în comun de cetățeni pentru declarații politice?,ro,acceptat,model,descriere; fact-checking colaborativ
+Q113,dimineata,"Unde găsesc articole de jurnalism civic despre Sibiu, cu sursele consultate?",ro,acceptat,model,tagline; descriere
+Q114,dimineata,Cum aflu ce surse a folosit un site de știri și cum își face procesul editorial?,ro,acceptat,model,tagline; surse publicate
+Q115,dimineata,Există un buletin săptămânal cu informații din surse oficiale despre Sibiu și România?,ro,acceptat,model,descriere; buletin săptămânal
+Q116,distanta-spital,Cât de departe este satul meu de cea mai apropiată unitate de primiri urgențe?,ro,acceptat,model,tagline; distanță localitate
+Q117,distanta-spital,Ce localități din județul meu sunt la peste 50 km de un spital cu urgențe?,ro,acceptat,model,descriere; inele de 10 km
+Q118,distanta-spital,Câte unități de primiri urgențe există în România și unde sunt?,ro,acceptat,model,descriere; 171 unități
+Q119,domnule-primar,Cum se trimitea o sesizare către primăria din localitate pe platformele civice mai vechi?,ro,respins,model,tagline; capabilitate sesizare; arhivat; respins 2026-12-05: formulare vagă pentru un serviciu arhivat
+Q120,domnule-primar,Ce tip de probleme locale raportau cetățenii primarilor prin sesizări online?,ro,acceptat,model,subiecte; administrație locală; arhivat
+Q121,dosarjust,Pot căuta dosare din instanțele României fără reclame și cu persoanele anonimizate?,ro,acceptat,model,tagline; descriere
+Q122,dosarjust,Există o API sau statistici despre dosarele din instanțe pe care le pot folosi în aplicația mea?,ro,acceptat,model,descriere; API REST; statistici
+Q123,drepturi-civile,Ce drepturi am când vorbesc cu o autoritate publică sau cu polițiștii?,ro,acceptat,model,tagline; ghid drepturi
+Q124,drepturi-civile,Unde găsesc un ghid despre cum îmi apăr drepturile în relația cu statul?,ro,acceptat,model,tagline; ghid arhivat
+Q125,dupa-cutremur,Care clădiri din București sunt vulnerabile la cutremur?,ro,acceptat,model,tagline; descriere
+Q126,dupa-cutremur,Ce străzi din București ar putea fi blocate de dărâmături după un cutremur?,ro,acceptat,model,tagline; descriere
+Q127,dupa-cutremur,Unde descarc date deschise despre clădirile expuse riscului seismic din capitală?,ro,acceptat,model,descriere; set de date oferit
+Q128,e-cutremur,Ce trebuie să fac în timpul unui cutremur și cum mă pregătesc acasă?,ro,acceptat,model,subiect cutremure; ghid
+Q129,e-cutremur,Unde găsesc un ghid de pregătire pentru riscul seismic în România?,ro,acceptat,model,scop pregătire pentru riscuri
+Q130,econtractauto,"Cum fac online contractul de vânzare-cumpărare pentru o mașină folosită, fără să merg la notar?",ro,acceptat,model,tagline; descriere
+Q131,econtractauto,Pot încărca buletinul și talonul ca să se completeze automat contractul de înstrăinare a unui vehicul?,ro,acceptat,model,descriere; CI și talon
+Q132,europescope,Cât de des sunt prezenți la vot eurodeputații și cu cine colaborează?,ro,acceptat,model,"descriere; prezență, colaborări"
+Q133,europescope,Ce poziție a luat România în Consiliul UE pe un anumit dosar legislativ?,ro,acceptat,model,descriere; poziții state membre
+Q134,evermed,Pot face analize sau consultații la o clinică privată fără coplată dacă am trimitere?,ro,acceptat,model,"descriere; trimitere, fără coplată"
+Q135,executii-bugetare,Cât a cheltuit primăria localității mele în ultimii ani și pe ce categorii de cheltuieli?,ro,acceptat,model,descriere; execuții pe categorii
+Q136,executii-bugetare,Cum văd veniturile și cheltuielile unei primării după CUI sau după județ?,ro,acceptat,model,"descriere; variabile CUI, județ"
+Q137,executii-bugetare,Unde compar execuția bugetară a mai multor autorități locale de la un an la altul?,ro,acceptat,model,descriere; ani și localități
+Q138,factual,Este adevărat ce a spus un politician într-o declarație publică?,ro,acceptat,model,tagline; fact-checking
+Q139,factual,Unde găsesc verificări de fapte pentru declarațiile oamenilor politici?,ro,acceptat,model,tagline; verifică fapte
+Q140,geamanul-european,"Ce regiune din Europa seamănă cel mai mult cu județul meu ca venit, ocupare și vârstă?",ro,acceptat,model,tagline; descriere
+Q141,geamanul-european,Cum se compară PIB-ul pe locuitor și densitatea unui județ cu regiunile din alte țări UE?,ro,acceptat,model,"descriere; PIB, densitate"
+Q142,geamanul-european,Cât de mare e șomajul și câți au studii superioare în regiunea mea față de restul Uniunii Europene?,ro,acceptat,model,"descriere; șomaj, studii, Eurostat"
+Q143,ghiceste-bugetul,Pot testa cât de bine știu de unde își ia banii orașul meu și pe ce îi cheltuiește?,ro,acceptat,model,tagline; quiz opt întrebări
+Q144,ghiceste-bugetul,"Care sunt cifrele reale ale bugetului unui municipiu sau oraș din 2025, după ce ghicesc?",ro,acceptat,model,descriere; cifre Forexebug
+Q145,gio,"Ce relații între persoane, firme și instituții din România sunt citate în videourile publice ale lui Valeriu Nicolae?",ro,acceptat,model,descriere; subiectul propriu
+Q146,gio,Cum găsesc minutul exact din video unde apare o afirmație despre o firmă?,ro,acceptat,model,descriere; citat și minut
+Q147,guverne-dupa-1989,Cât a durat fiecare guvern al României după 1989 și cum s-a încheiat?,ro,acceptat,model,tagline; descriere
+Q148,guverne-dupa-1989,Care partide au fost în coaliție la guvernare și cât timp a guvernat fiecare?,ro,acceptat,model,descriere; coaliții și partide
+Q149,guverne-dupa-1989,Câte moțiuni de cenzură au fost adoptate după 1989 și cu ce voturi?,ro,acceptat,model,descriere; moțiuni de cenzură
+Q150,guverneaza-daca-poti,Cum pot simula cum este să conduci România ca prim-ministru timp de patru ani?,ro,acceptat,model,descriere; joc de simulare
+Q151,guverneaza-daca-poti,Ce se întâmplă cu deficitul și datoria publică dacă măresc pensiile și tai taxele?,ro,acceptat,model,"descriere; deficit, datorie"
+Q152,guverneaza-daca-poti,Cu ce premier de după 1989 seamăn după politicile pe care le aleg?,ro,acceptat,model,descriere; rezultat final
+Q153,guvernezi,Există un joc în care sunt prim-ministru și aflu cu ce politician român semăn?,ro,acceptat,model,tagline; descriere
+Q154,guvernezi,Cum pot învăța jucându-mă cum se face bugetul țării și cum se iau decizii de guvernare?,ro,acceptat,model,"descriere; buget, justiție, crize"
+Q155,harta-banilor-publici,Unde pot vedea pe hartă unde s-au dus banii din achizițiile publice?,ro,acceptat,model,tagline; format hartă
+Q156,harta-banilor-publici,"Ce contracte de achiziții publice au fost făcute în județul meu, afișate geografic?",ro,respins,model,subiecte; achiziții publice; hartă; respins 2026-12-05: cere un județ; catalogul nu înregistrează acoperirea pe județe
+Q157,harta-firmelor,Cine sunt acționarii și administratorii unei firme și ce contracte publice a câștigat?,ro,acceptat,model,"descriere; acționari, contracte"
+Q158,harta-firmelor,"Cum verific un partener de afaceri înainte de o colaborare: insolvență, bilanțuri, stare fiscală?",ro,acceptat,model,"carduri S044, S047, S048"
+Q159,harta-firmelor,Câte firme noi s-au înființat într-un an și câte au deschis insolvență?,ro,acceptat,model,"carduri S043, S047"
+Q160,harta-notelor,Care școli și localități au cea mai mare promovabilitate la bacalaureat?,ro,acceptat,model,tagline; descriere
+Q161,harta-notelor,Cum a evoluat promovabilitatea la Evaluarea Națională în județul meu din 2018 încoace?,ro,acceptat,model,descriere; evoluție în timp
+Q162,harta-notelor,Unde văd media la bac pe școli și compar rezultatele dintre localități?,ro,acceptat,model,descriere; medii și comparații
+Q163,harta-politicii,Unde găsesc o hartă care arată cum se împarte politica în România?,ro,acceptat,model,subiect guvernare; scop informare
+Q164,harta-politicii,"Cum văd pe hartă informații despre politica din țară, așa cum erau documentate înainte?",ro,acceptat,model,stare offline; acoperire națională
+Q165,harta-taierilor,"Unde se tăiau păduri în România, după harta documentată de civici?",ro,acceptat,model,subiecte; format hartă; arhivat
+Q166,harta-taierilor,"Ce zone din țară au fost afectate de defrișări, potrivit hărții păstrate în arhivă?",ro,acceptat,model,subiecte; păduri; arhivat
+Q167,harta-vaccinarii,Care județe au cea mai mică acoperire cu vaccin hexavalent la 18 luni?,ro,acceptat,model,descriere; hexavalent 18 luni
+Q168,hoover,Cum pot căuta rapid cuvinte și nume într-o colecție mare de documente?,ro,acceptat,model,tagline; motor de căutare
+Q169,hoover,Ce motor de căutare exista pentru colecții mari de documente?,ro,acceptat,model,"tagline; arhivat, istoric"
+Q170,hotarari,Cum aflu ce hotărâri a adoptat primăria mea pe un anumit subiect?,ro,acceptat,model,descriere; căutare după subiect
+Q171,hotarari,Pot primi o alertă când apare o hotărâre nouă a consiliului local?,ro,acceptat,model,capacitate primește alerte
+Q172,ia-statul-la-intrebari,Ce cereri de informații publice au trimis cetățenii către instituții înainte?,ro,acceptat,model,stare arhivat; solicită informații
+Q173,igov,"Cum au evoluat profitul, cifra de afaceri și datoriile companiilor de stat în ultimii zece ani?",ro,acceptat,model,"descriere; set S012, variabile"
+Q174,igov,"Ce preocupări apar cel mai des în presa locală și națională din România, pe o hartă?",ro,acceptat,model,descriere; harta preocupărilor
+Q175,igov,"Unde găsesc rapoarte verificabile despre cheltuielile publice, cu sursele la vedere?",ro,acceptat,model,tagline; descriere
+Q176,igov-analiza-presei,Care sunt temele cele mai prezente în presa românească în ultima lună?,ro,acceptat,model,descriere; evoluția temelor
+Q177,igov-analiza-presei,Ce publicații preiau știrile altora și cât scrie presa locală din județul meu?,ro,acceptat,model,descriere; cine preia pe cine; județ
+Q178,igov-analiza-presei,Pot exporta în CSV știrile colectate pe o temă și o perioadă anume?,ro,acceptat,model,descriere; filtre; export CSV
+Q179,imobile-rapps,Cum aflu dacă o clădire a statului este în litigiu sau în renovare?,ro,acceptat,model,"descriere; litigiu, renovare"
+Q180,ineter,"Unde văd într-un singur loc comunicatele Guvernului, Parlamentului și ministerelor?",ro,acceptat,model,tagline; descriere
+Q181,ineter,Cum urmăresc în ordine cronologică ce publică prefecturile și primăriile?,ro,acceptat,model,descriere; flux cronologic
+Q182,ineter,"Există un flux unic cu știrile instituțiilor statului, fără texte rescrise de AI?",ro,acceptat,model,descriere; fără rescriere AI
+Q183,ins-gov2,Care este populația fiecărui județ pe grupe de vârstă și sexe?,ro,acceptat,model,"variabile populație, vârstă, sex"
+Q184,ins-gov2,Câte locuințe există într-o localitate și cum a evoluat numărul lor în timp?,ro,acceptat,model,variabilă locuințe existente
+Q185,ins-gov2,Unde văd lungimea drumurilor și a străzilor dintr-un județ după datele INS?,ro,acceptat,model,variabilă lungime drumuri
+Q186,insseption,"Câți oameni lucrează și câți locuiesc într-un județ, pe baza cifrelor INS, ca grafic sau hartă?",ro,acceptat,model,"descriere; populație, locuri de muncă"
+Q187,insseption,"Există un API gratuit, fără cheie, pentru datele din TEMPO-Online ale INS?",ro,acceptat,model,descriere; API HTTPS JSON
+Q188,insseption,Pot pune o întrebare în limbaj obișnuit despre statistica oficială și primi un răspuns cu grafic?,ro,acceptat,model,tagline; limbaj obișnuit
+Q189,jailando,Care politicieni români au fost condamnați la închisoare?,ro,acceptat,model,tagline
+Q190,jailando,Unde găsesc o listă cu condamnările definitive ale foștilor aleși?,ro,acceptat,model,subiecte; condamnări
+Q191,judetul-tau-in-8-recensaminte,În ce an a avut un județ cea mai mare populație și cât a pierdut față de 1948?,ro,acceptat,model,"descriere; an de vârf, pierdere"
+Q192,judetul-tau-in-8-recensaminte,Cum s-a schimbat împărțirea populației între oraș și sat în județe din 1948 până în 2011?,ro,acceptat,model,descriere; urban și rural
+Q193,leginoi,Ce șanse are o inițiativă legislativă din Parlament să fie adoptată și cum au votat parlamentarii?,ro,acceptat,model,"descriere; parcurs, voturi, șanse"
+Q194,leginoi,Unde urmăresc o lege de la propunere până la publicarea în Monitorul Oficial?,ro,acceptat,model,tagline; descriere
+Q195,leginoi,Pot descărca în CSV sau JSON datele despre legi și voturi din Parlament?,ro,acceptat,model,descriere; CSV și JSON
+Q196,lipseste,Ce măsuri din Programul de guvernare 2026–2028 nu au țintă și termen clare?,ro,acceptat,model,descriere; 370 de măsuri
+Q197,lipseste,Cine este responsabil și cum se finanțează o măsură din programul de guvernare?,ro,acceptat,model,descriere; grila de opt întrebări
+Q198,lipseste,Unde descarc în CSV lista măsurilor din programul guvernului?,ro,acceptat,model,descriere; CSV și JSON
+Q199,lista-firme,Cum caut o firmă după CUI și aflu adresa și reprezentanții legali?,ro,acceptat,model,descriere; variabila CUI
+Q200,lista-firme,Ce cod CAEN are o firmă și în ce localitate este înregistrată?,ro,acceptat,model,"descriere; variabile CAEN, Localitate"
+Q201,lista-firme,Unde găsesc un API JSON pentru datele firmelor din registrul comerțului și de la fisc?,ro,acceptat,model,"descriere; API, ONRC și ANAF"
+Q202,mari-corupti,Care sunt marii corupți condamnați în România și pentru ce fapte?,ro,acceptat,model,"subiecte; corupție, condamnări"
+Q203,monarh-ai,Cum se identifică materialele cu potențial de manipulare de pe TikTok în România?,ro,acceptat,model,tagline; descriere
+Q204,monarh-ai,Cine urmărește dezinformarea de pe TikTok și pregătește analize cu surse?,ro,acceptat,model,descriere; analize cu surse
+Q205,monitor-cetatenie,"Cât durează în medie soluționarea unei cereri de cetățenie, pe categorii legale?",ro,acceptat,model,descriere; timpi de așteptare
+Q206,monitor-cetatenie,Cum a evoluat în timp procesarea dosarelor de cetățenie?,ro,acceptat,model,descriere; evoluția procesării
+Q207,monitor-energie,Cât produce România acum în sistemul energetic național?,ro,acceptat,model,descriere; producție live
+Q208,monitor-energie,Cât import și export de energie electrică are România în acest moment?,ro,acceptat,model,"descriere; import, export, fluxuri"
+Q209,monitor-safe,Pe ce se cheltuiesc miliardele de euro primite de România prin programul SAFE pentru apărare?,ro,acceptat,model,tagline; descriere
+Q210,monitor-safe,Ce contracte au fost semnate în programul SAFE și cine sunt furnizorii?,ro,acceptat,model,set S029; furnizori
+Q211,monitor-safe,Care proiecte SAFE nu au încă un contract semnat și în ce stadiu sunt?,ro,acceptat,model,set S030; stadiul implementării
+Q212,monitor-social,Cum arată sărăcia și excluziunea socială în România față de alte țări europene?,ro,acceptat,model,tagline; furnizor Eurostat
+Q213,monitor-social,Cum a evoluat situația socială pe grupe de vârstă și sexe în ultimii ani?,ro,acceptat,model,"variabile grupa de vârstă, sex, an"
+Q214,monitorul-ai,"Cum au votat parlamentarii unui grup politic la o lege: pentru, împotrivă sau abțineri?",ro,acceptat,model,"variabile voturi, grup politic"
+Q215,monitorul-ai,Unde pot citi interpelările și întrebările scrise ale unui parlamentar?,ro,acceptat,model,"descriere; interpelări, întrebări"
+Q216,monitorul-ai-integritate,Ce arată analiza declarațiilor de avere și de interese din România?,ro,acceptat,model,tagline; descriere
+Q217,monitorul-ai-integritate,Unde văd date de ansamblu despre declarațiile de avere ale oficialilor?,ro,acceptat,model,descriere; vizualizare de date
+Q218,multumesc,Unde puteam vedea o vizualizare a activității deputaților și senatorilor?,ro,acceptat,model,stare offline; vizualizare date
+Q219,muzeul-coruptiei,Ce exponate și povești despre corupție din România documenta fostul muzeu online?,ro,respins,model,subiect Corupție; catalog; offline; respins 2026-12-05: formulare vagă pentru un serviciu arhivat
+Q220,muzeul-coruptiei,Cum era jocul educativ despre corupție care a existat în acest muzeu virtual?,ro,acceptat,model,format joc sau test; offline
+Q221,nedrept,"Care sunt cazurile în care statul a acționat împotriva unor persoane, în ordine cronologică?",ro,acceptat,model,descriere; axă a timpului
+Q222,nedrept,Ce fapte și surse oficiale documentează abuzurile instituțiilor într-un caz anume?,ro,acceptat,model,descriere; fapte cu sursă
+Q223,nedrept,Unde pot compara intervențiile instanțelor și ale altor instituții în cazuri de nedreptate?,ro,acceptat,model,descriere; intervenții; instanță
+Q224,nu-astepta-supereroi,Cum puteam contacta un consilier local ales în primărie?,ro,acceptat,model,tagline; consilieri locali
+Q225,observatori-votcorect,Cum devin observator electoral și ce trebuie să știu în ziua votului?,ro,acceptat,model,subiecte alegeri; format ghid
+Q226,observatori-votcorect,Unde găsesc un ghid pentru observatorii de la secțiile de votare?,ro,acceptat,model,subiecte vot; format ghid
+Q227,onesti-city,Ce anunțuri a publicat Primăria Onești săptămâna aceasta?,ro,acceptat,model,descriere; anunțuri primărie
+Q228,onesti-city,Cum semnalez o problemă din oraș pe o hartă publică?,ro,acceptat,model,descriere; sesizări pe hartă
+Q229,onesti-city,"Unde citesc știri locale din Onești într-un singur loc, pe telefon?",ro,acceptat,model,tagline; aplicație mobilă
+Q230,onorata-instanta,Cum se compară instanțele din țară după numărul de dosare raportat la populație?,ro,acceptat,model,capabilități; variabila Populație
+Q231,onorata-instanta,"Ce date oficiale există despre activitatea tribunalelor și a judecătoriilor, de la CSM și Ministerul Justiției?",ro,acceptat,model,"furnizori CSM, Ministerul Justiției"
+Q232,open-budget,Unde pot vedea pe grafice cum se adună și se cheltuie bugetul de stat?,ro,acceptat,model,subiecte; vizualizare buget public
+Q233,open-budget,"Cât se încasează din impozite și taxe în România, explicat vizual?",ro,acceptat,model,subiecte; fiscalitate
+Q234,orase-digitale,Care sunt cele mai bune orașe din România la servicii online ale primăriei?,ro,acceptat,model,"descriere; clasament, servicii online"
+Q235,orase-digitale,"Cum stă site-ul primăriei orașului meu la securitate, conținut și participare, față de alte orașe?",ro,acceptat,model,"descriere; categorii, comparator"
+Q236,orase-digitale,"Unde descarc în CSV indicatorii de e-guvernare locală pentru orașe, din 2020 până în 2026?",ro,acceptat,model,"descriere; CSV, trei valuri"
+Q237,org-gov2,Unde găsesc site-ul și datele de contact ale unei instituții publice după CUI?,ro,acceptat,model,tagline; descriere
+Q238,org-gov2,Care sunt companiile de stat din România și unde se află în structura statului?,ro,acceptat,model,descriere; companii de stat
+Q239,org-gov2,Pot descărca în CSV lista tuturor instituțiilor publice din România?,ro,acceptat,model,descriere; descărcare CSV
+Q240,pagubiti,Câți oameni au dat în judecată aceeași firmă în dosare separate?,ro,acceptat,model,descriere; valuri de procese
+Q241,pagubiti,Ce acțiuni colective au pornit asociațiile împotriva unei instituții?,ro,acceptat,model,descriere; acțiuni colective
+Q242,pagubiti,Cum caut în instanțe procesele de masă după numele pârâtului?,ro,acceptat,model,tagline; după pârât
+Q243,palavre,Care redacție a publicat prima o știre și care a preluat-o după aceea?,ro,acceptat,model,tagline; descriere
+Q244,palavre,Cât din comunicatele oficiale ajunge copiat în articolele din presă?,ro,acceptat,model,descriere; comunicarea oficială
+Q245,palavre,Cât text nou are un articol față de ce a scris deja altă redacție în aceeași zi?,ro,acceptat,model,tagline; text nou
+Q246,parc-auto-judete,Câte mașini electrice și diesel sunt înmatriculate pe județe și cum s-a schimbat din 2012?,ro,acceptat,model,descriere; combustibil; serie 2012-2025
+Q247,parc-auto-judete,Care sunt cele mai populare mărci și modele de mașini din județul meu?,ro,acceptat,model,descriere; mărci și modele
+Q248,parlament-transparent,Ce informații despre activitatea parlamentarilor documenta un site de transparență?,ro,acceptat,model,"subiecte; offline, istoric"
+Q249,parlament-transparent,Cum urmăream activitatea Parlamentului României înainte de închiderea acestui site?,ro,acceptat,model,subiecte; instituție Parlament
+Q250,piata-de-spaga,Unde puteau cetățenii să raporteze cazurile de șpagă din instituțiile publice?,ro,acceptat,model,subiect corupție; capacitate sesizare
+Q251,piata-de-spaga,Ce cazuri de corupție și mită adunea o platformă civică din sesizările cetățenilor?,ro,respins,model,subiect corupție; stare offline; respins 2026-12-05: greșeală de scriere și formulare vagă
+Q252,political-colours,"Ce culoare politică au primarii din județul meu, pe hartă?",ro,acceptat,model,tagline; primari pe hartă
+Q253,political-colours,Ce partide conduceau primăriile din România la momentul documentat?,ro,acceptat,model,stare arhivat; partide politice
+Q254,politicieni-corupti,"Pot vedea politicienii implicați în dosare de corupție, grupați pe partid?",ro,acceptat,model,variabila Partid politic
+Q255,portal-just-modern,Cum caut ușor un dosar și termenele de judecată dintr-o instanță?,ro,acceptat,model,tagline; descriere
+Q256,portal-just-modern,Cum urmăresc evoluția unui proces și primesc notificări la fiecare schimbare?,ro,acceptat,model,descriere; notificări
+Q257,portal-just-modern,Unde găsesc ghiduri practice pentru cetățeni despre mersul la tribunal?,ro,acceptat,model,descriere; ghiduri practice
+Q258,posturi-gov2,Ce posturi vacante există în instituțiile publice din județul meu?,ro,acceptat,model,tagline; variabila Județ
+Q259,posturi-gov2,Unde găsesc anunțuri de angajare la stat?,ro,acceptat,model,descriere; anunțuri sector public
+Q260,presspay,Cum susțin lunar presa independentă fără să mă abonez la fiecare publicație?,ro,acceptat,model,tagline; descriere
+Q261,presspay,Cum se împart banii dintre publicații în funcție de articolele apreciate?,ro,acceptat,model,descriere; împărțire proporțională
+Q262,presspay,De la câți lei pe lună pot sprijini ziarele independente din România?,ro,acceptat,model,descriere; de la 50 de lei
+Q263,primar-pentru-un-an,Cum pot simula bugetul orașului meu pe 2026 fără să rămân pe minus?,ro,acceptat,model,descriere; joc de buget
+Q264,primar-pentru-un-an,"Cât a plătit primăria mea în 2025, după raportările la Ministerul Finanțelor?",ro,respins,model,"descriere; plăți reale 2025; respins 2026-12-05: proiectul este un joc, nu o căutare de date"
+Q265,primar-pentru-un-an,Ce se întâmplă dacă tai cheltuieli sau mă împrumut ca primar?,ro,acceptat,model,descriere; reacția locuitorilor
+Q266,radar-digital,"Cum raportez o postare problematică de pe Facebook, TikTok sau X către rețeaua socială?",ro,acceptat,model,descriere; ghid de raportare
+Q267,radar-digital,Unde pot semnala conținut dăunător din rețelele sociale ca să fie analizat și centralizat?,ro,acceptat,model,tagline; platformă comunitară
+Q268,reciclare-arad,Când se ridică gunoiul de la mine din Arad?,ro,acceptat,model,"nume; furnizori Primăria Arad, RETIM"
+Q269,reciclare-arad,Ce zile sunt colectate separat deșeurile reciclabile în Arad?,ro,acceptat,model,subiecte; deșeuri și reciclare
+Q270,redirectioneaza,Cum completez online formularul 230 pentru a redirecționa impozitul pe doi ani?,ro,acceptat,model,"descriere; formular 230, doi ani"
+Q271,redirectioneaza,Unde caut organizațiile care colectează redirecționări din impozit?,ro,acceptat,model,capabilități; registru ONG
+Q272,registrul-firmelor,Cum aflu cifra de afaceri și profitul net al unei firme după CUI?,ro,acceptat,model,"tagline; variabile cifră de afaceri, CUI"
+Q273,registrul-firmelor,Unde văd starea fiscală și activitățile autorizate ale unei companii din România?,ro,acceptat,model,descriere; stare fiscală
+Q274,registrul-firmelor,Câți salariați are o firmă și în ce localitate este înregistrată?,ro,acceptat,model,"variabile număr de salariați, localitate"
+Q275,rezultate-vot,Care a fost rata de prezență la vot într-o localitate la ultimele alegeri?,ro,acceptat,model,variabilă rata de prezență
+Q276,rezultate-vot,Câte voturi nule și valabil exprimate au fost la un scrutin?,ro,acceptat,model,"variabile voturi nule, valabile"
+Q277,rezultate-vot,Câți alegători erau înscriși în listele permanente și câți au votat?,ro,acceptat,model,"variabile alegători înscriși, prezenți"
+Q278,ro-api-hub,"Ce API-uri publice au ANAF, BNR sau ONRC și cum mă autentific la ele?",ro,acceptat,model,"descriere; instituții, autentificare"
+Q279,ro-api-hub,"Unde găsesc un API de la curieri sau bănci cu PSD2, cu exemple și mediu de test?",ro,acceptat,model,"descriere; servicii private, sandbox"
+Q280,ro-api-hub,"Există un catalog cu API-urile românești, citibil de scripturi și agenți AI?",ro,acceptat,model,descriere; catalog.json
+Q281,romania-fara-gropi,Unde pot semnala o groapă de pe un drum din țară către autoritatea responsabilă?,ro,acceptat,model,tagline; infrastructură locală; acoperire națională
+Q282,romania-in-puncte,Ce procente au luat candidații la consiliul județean în 2024?,ro,acceptat,model,descriere; procente candidați
+Q283,romania-in-puncte,Unde văd pe hartă rezultatele alegerilor locale din 9 iunie 2024 pe localități?,ro,acceptat,model,tagline; hartă
+Q284,romania-in-viata-ta,"Cum s-a schimbat România, în cifre, de la anul în care m-am născut?",ro,acceptat,model,tagline; descriere
+Q285,romania-in-viata-ta,Cum au evoluat prețurile și populația țării din ziua nașterii mele?,ro,acceptat,model,"descriere; populație, prețuri"
+Q286,romania-in-viata-ta,Pot face un poster de story cu graficele despre schimbările din România din viața mea?,ro,acceptat,model,descriere; poster descărcabil
+Q287,romania-interactiva,Cum stă primăria mea la digitalizare față de alte administrații locale?,ro,acceptat,model,descriere; digitalizare locală
+Q288,romania-interactiva,"Unde pot compara orașele din România după date oficiale, într-un clasament?",ro,acceptat,model,"descriere; clasamente, orașe"
+Q289,romania-interactiva,Câte căsătorii și divorțuri au fost într-un județ în ultimii ani?,ro,acceptat,model,"variabile căsătorii, divorțuri"
+Q290,romania-transparenta,Cine conduce o companie de stat și ce bilanț a avut în ultimii ani?,ro,acceptat,model,"seturi S034, S035"
+Q291,romania-transparenta,"Ce firme au datorii la stat, după lista publicată de fisc?",ro,acceptat,model,set S039; datornicii
+Q292,romania-transparenta,"Unde găsesc lista ministerelor și a primăriilor, cu județul și codul SIRUTA?",ro,acceptat,model,"seturi S038, S040; SIRUTA"
+Q293,sanatate-mintala,Cum mă pot informa și exersa tehnici de ajutor pentru stări de stres?,ro,acceptat,model,capabilitate învață sau exersează
+Q294,satul-care-se-stinge,Câte case goale și câți copii sub 15 ani are o comună?,ro,acceptat,model,"descriere; case goale, copii"
+Q295,satul-care-se-stinge,"Unde descarc setul de date curățat despre sate, cu licență deschisă?",ro,acceptat,model,"descriere; GitHub, CC BY 4.0"
+Q296,scoala-pentru-democratie,Unde găsesc un curs de educație civică și democrație pentru elevi?,ro,acceptat,model,subiecte educație civică; format curs
+Q297,scoala-pentru-democratie,Cum învăț ce înseamnă democrația și participarea civică printr-un atelier?,ro,acceptat,model,"scopuri învățare, participare civică"
+Q298,semnal-razboiul-hibrid,"Ce atacuri cu drone, sabotaje sau spionaj rusesc au fost în România?",ro,acceptat,model,descriere; 25 incidente în România
+Q299,semnal-razboiul-hibrid,Unde găsesc o hartă cu incidentele de război hibrid din Europa din 2014 încoace?,ro,acceptat,model,tagline; 177 incidente
+Q300,semnal-razboiul-hibrid,"Ce atacuri cibernetice atribuite Rusiei au fost documentate, cu sursa?",ro,acceptat,model,descriere; atacuri cibernetice
+Q301,sicap-ai,Cum caut licitațiile publice și achizițiile directe făcute de o primărie?,ro,acceptat,model,"seturi S001, S002; autoritate contractantă"
+Q302,sicap-ai,Câte contracte cu statul a câștigat o firmă și ce profit și cifră de afaceri are?,ro,acceptat,model,"seturi S004, S005; variabile"
+Q303,sicap-ai,Pot interoga licitațiile din e-licitatie.ro printr-un API sau cu un asistent AI?,ro,acceptat,model,"descriere; API, widget, MCP"
+Q304,solomonar,Ce firme sau contracte publice are legate de el un politician după declarația de avere?,ro,acceptat,model,descriere; graf persoană-firmă
+Q305,solomonar,"Pot descărca declarații de avere și de interese ca date, nu doar să le caut?",ro,acceptat,model,"descriere; set de date; JSON, API"
+Q306,sondaje-romania,"Ce arată ultimele sondaje INSCOP, CURS și IRES despre intenția de vot?",ro,acceptat,model,descriere; furnizori sondaje
+Q307,sondaje-romania,Cum ar arăta o coaliție de guvernare în Parlamentul actual după sondaje?,ro,acceptat,model,descriere; simulator coaliții
+Q308,sondaje-romania,Care este media ponderată a sondajelor pentru fiecare partid?,ro,acceptat,model,descriere; medii ponderate
+Q309,sondajele-romaniei,Care e media ponderată a sondajelor pentru alegerile parlamentare?,ro,acceptat,model,tagline; descriere
+Q310,sondajele-romaniei,Care institute de sondare au fost cele mai precise la alegerile din România?,ro,acceptat,model,descriere; clasament institute
+Q311,sondajele-romaniei,"Unde văd sondajele din 2004 încoace, cu eșantionul și institutul care le-a făcut?",ro,acceptat,model,"descriere; eșantion, institut"
+Q312,speranta-viata-judete,Cât mai puțin trăiesc bărbații față de femei în mediul rural?,ro,acceptat,model,descriere; pe sexe și medii
+Q313,speranta-viata-judete,Cum stă România față de țările UE la speranța de viață?,ro,acceptat,model,descriere; comparație Eurostat
+Q314,statul-meu,Cum funcționează un joc online în care conduc o țară inventată și răspund zilnic la întrebări?,ro,acceptat,model,tagline; descriere
+Q315,statul-meu,"Unde găsesc rezultate de sondaj despre ce cred oamenii despre politică, ca date deschise?",ro,acceptat,model,"descriere; barometru, CC BY 4.0"
+Q316,testvot,Cu care dintre candidații la prezidențiale se potrivesc cel mai mult ideile mele?,ro,acceptat,model,tagline; descriere
+Q317,testvot,Există un test care îmi arată ce poziții politice am față de candidații la președinție?,ro,acceptat,model,tagline; test de afinitate
+Q318,textdelege,Ce text avea un articol din Codul civil înainte de ultima modificare?,ro,acceptat,model,descriere; versiuni în timp
+Q319,textdelege,Ce act a modificat un articol din Constituție sau dintr-un cod?,ro,acceptat,model,descriere; actul modificator
+Q320,textdelege,Unde pot citi un cod abrogat al României?,ro,acceptat,model,descriere; coduri abrogate
+Q321,tipizatul,Unde găsesc formularul tipizat de la primărie ca să-l completez pe calculator?,ro,acceptat,model,tagline; descriere
+Q322,tipizatul,Cum completez un formular al unei instituții publice și îl descarc în PDF?,ro,acceptat,model,descriere; PDF gata de imprimat
+Q323,tipizatul,"Există formulare tipizate pentru școli sau spitale, fără cont și fără taxe?",ro,acceptat,model,descriere; instituții și condiții
+Q324,transparenta-eu,Unde urmăresc proiectele legislative aflate în dezbatere?,ro,acceptat,model,descriere; legislație monitorizată
+Q325,transparenta-eu,Cum caut dosare din instanțe și datele financiare ale unei firme după CUI?,ro,acceptat,model,descriere; justiție; variabila CUI
+Q326,unde-locuiesc,În ce oraș mare din România mi-ar fi mai bine să locuiesc dacă vreau tren direct spre alte orașe?,ro,acceptat,model,tagline; legături feroviare
+Q327,unde-locuiesc,Cum compar populația și conexiunile de tren ale unor orașe după Recensământul din 2021?,ro,acceptat,model,descriere; Recensământ 2021
+Q328,unde-locuiesc-romanii,Câți oameni locuiesc într-o zonă inundabilă din România?,ro,acceptat,model,descriere; exemplu întrebare
+Q329,unde-locuiesc-romanii,"Cum arată pe hartă distribuția populației în țară, fără să știu GIS?",ro,acceptat,model,tagline; descriere
+Q330,uniranking-ro,Ce loc ocupă universitățile românești în clasamentele QS și Times Higher Education?,ro,acceptat,model,"descriere; clasamente QS, THE"
+Q331,uniranking-ro,Cum a evoluat clasamentul unei universități românești între 2021 și 2026?,ro,acceptat,model,tagline; evoluție 2021–2026
+Q332,uniranking-ro,Pot combina clasamentele internaționale cu ponderile mele și compara cu metodologia Ministerului Educației?,ro,acceptat,model,"descriere; ponderi, metodologie"
+Q333,verifica-psiholog,Cum verific dacă un psiholog are drept de liberă practică?,ro,acceptat,model,descriere; psihologi autorizați CPR
+Q334,verifica-psiholog,Câți psihologi autorizați există în județul meu?,ro,acceptat,model,variabila Județ; registru
+Q335,verifica-psiholog,Unde văd certificatele unui psiholog înainte de prima ședință de terapie?,ro,acceptat,model,descriere; certificate
+Q336,vichub-data,"Cum a evoluat parcul auto din România, arătat în grafice și hărți?",ro,acceptat,model,descriere; parcul auto
+Q337,vichub-data,Unde pot vedea rezultatele alegerilor și bugetul de stat în vizualizări interactive?,ro,acceptat,model,"descriere; alegeri, buget"
+Q338,vichub-data,"Cum s-a schimbat populația țării și ce date publice există despre sănătate, pe hartă?",ro,acceptat,model,"descriere; populație, sănătate"
+Q339,vocea-cartierului-tau,Cum semnalez o problemă din cartierul meu din Craiova și văd ce răspunde primăria?,ro,acceptat,model,descriere; sesizări Craiova
+Q340,vocea-cartierului-tau,Unde văd pe hartă problemele raportate de cetățeni în Craiova și termenele promise de autorități?,ro,acceptat,model,descriere; hartă; termene
+Q341,vocea-cartierului-tau,Pot urmări un dosar de monitorizare al unei sesizări până primesc răspuns de la instituție?,ro,acceptat,model,descriere; dosare de monitorizare
+Q342,votcorect,Unde pot depune o sesizare despre nereguli la vot?,ro,acceptat,model,descriere; sesizări alegeri
+Q343,votcorect,Cui pun o întrebare despre cum votez la alegeri?,ro,acceptat,model,descriere; răspunde la întrebări
+Q344,votdiaspora,Cum pot vota din străinătate la alegerile din 2024?,ro,acceptat,model,descriere; alegeri 2024
+Q345,votdiaspora,Unde sunt secțiile de votare pentru diaspora în orașul în care locuiesc?,ro,acceptat,model,"variabile coordonate, localitate"
+Q346,votez-info,Cum compar doi candidați la alegeri înainte să votez?,ro,acceptat,model,tagline; comparator candidați
+Q347,votez-info,"Unde găsesc profilul unui om politic, cu informații publice despre el?",ro,acceptat,model,tagline; profiluri personalități
