@@ -1,5 +1,33 @@
 # Activity
 
+## 2026-12-04 — Baby INA: spec, briefs and evaluation set (Fable, design session)
+
+**Done**
+- Spec `docs/specs/baby-ina.md`: an MCP server that finds the catalogue entries for a question. Four read-only tools (`find_projects`, `get_project`, `get_variable`, `list_vocabulary`), the envelope `baby-ina/1`, the index `baby-ina-index/1` (`site/ina/index.json`), the access recipe, the call log and the checks.
+- Briefs: `docs/briefs/baby-ina-build.md` (ready after the owner's review of the evaluation set; builder Opus) and `docs/briefs/baby-ina-deploy.md` (draft).
+- Evaluation set `ina/eval/questions.json`: 51 questions (41 `answer`, 4 `none`, 2 `hidden`, 3 `broad`) and 6 recipe checks. Checked: every expected slug is `acceptat`, every `must_not` slug is `ascuns`, and `common.forbidden` returns a row for the 6 recipe entries.
+- Measured at `88f4c7b`: 208 rows in `integrare/intrari.csv` (201 `acceptat`, 7 `ascuns`; 145 projects, 27 publications, 16 organisations, 13 resources); 130 concepts, 10 with `alternative_ro`; 222 accepted `date_din` relations; 93 provider rows, 87 providers, 90 `acceptat`; 46 variable groups, 236 confirmed selectors, 43 projects; 54 data-set cards, 34 `acceptat`, 15 entries; 6 forbidden hosts.
+- Read `ciulei` (commit `70bd41b`) on the owner's request: 8 per-UAT link services and 16,339 observed link rows give the locality coverage that the catalogue lacks. Recorded as version 2 in the spec, section 10.
+
+**Hard**
+- The catalogue has no question-level index and few aliases. The site search is an AND match of substrings. Retrieval quality therefore depends on editorial rows that do not exist yet.
+- The catalogue does not record coverage per county. Version 1 detects a county name and reports it as not verified.
+- Machine access is recorded for few entries: `api:` links 3, `mcp:` 1, `format:api` 8, `tehnologie:mcp` 3 (counts of the exploration, not re-measured one by one).
+- Two `civtech_slug` values in `ciulei/data/uat-links/services.csv` do not match the catalogue slugs. Not changed: another project.
+
+**Decided**
+- Owner: hosted Streamable HTTP on the VPS plus stdio, from one tool layer. Cost of a local-only server: only technical users reach it.
+- Owner: the owner's own projects get no special code; every behaviour comes from catalogue data.
+- Owner: deterministic retrieval with reviewed aliases and example questions; no model at run time. Cost of embeddings: a model on the VPS and results that are hard to test.
+- Owner: version 1 returns the routing and an access recipe and calls no upstream. Cost of a pass-through now: a proxy with keys, limits and load on small projects.
+- Owner: the code lives in this repository (`scripts/` for the index, `ina/` for the server). The call log is on, with a notice. The designer drafts the evaluation set.
+- Designer: a broad question returns `ok` with `refine` and a warning, not a status `needs_clarification`. A long list does no harm; the catalogue cannot always give clarification choices.
+- Designer: the server reads the published index and refreshes it, so a catalogue change needs no server deploy. Cost of a bundled index: a deploy after each Sheet merge.
+- Assumed, not measured: the 85% target and the start weights of the retrieval. The builder measures them; the evaluation set is small and has the same author as the spec.
+
+**Waits for pax**
+- The review of `ina/eval/questions.json` and the open decisions O1 to O5 of the spec.
+
 ## 2026-11-29 — Structure batch I2: size exception and two large pages (Sonnet run)
 
 **Done**
