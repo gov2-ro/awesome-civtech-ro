@@ -1,5 +1,19 @@
 # Activity
 
+## 2026-12-04 — Baby INA: the owner's decisions (Fable, design session)
+
+**Done**
+- Spec v0.91.1: the access kind `la-cerere`, the generated observations in principle 1, the call log not published, the opt-out (three findings of the session `baby-ina-evanghelist`).
+- v0.93.0: the spec has the status accepted. The build brief is ready. (v0.92.0 is the documentation commit of the session `baby-ina-evanghelist`.)
+
+**Decided** (owner, 2026-12-04)
+- The evaluation set is accepted as a start, without a question-by-question review. Cost: an expected slug can be wrong; the builder reports a doubtful question and does not change the file.
+- O1 to O6 as recommended: host `api-civtech.gov2.ro/mcp`; licence sentence "Source: CivTech România (civtech.gov2.ro), EUPL-1.2."; drafts accepted in bulk after a reading; all four sections by default; each missing API link decided by the owner; the call log is not published.
+- The opt-out for an author is `clasificare_stare=ascuns`.
+
+**Waits for pax**
+- The review of the three documents in `docs/baby-ina/` (later). The start of the build in an Opus session.
+
 ## 2026-12-04 — Baby INA: explainer and documentation (Opus, session `baby-ina-evanghelist`)
 
 **Done**
