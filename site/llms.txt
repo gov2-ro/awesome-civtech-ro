@@ -1,10 +1,10 @@
 # CivTech România
 
 > Colecție curatoriată de proiecte civic tech, organizații și resurse din România: instrumente civice, date deschise
-> și proiecte de bună guvernare. 145 proiecte, 17 organizații, 13 resurse, 27 analize și investigații.
+> și proiecte de bună guvernare. 145 proiecte, 16 organizații, 13 resurse, 27 analize și investigații.
 
 Fiecare intrare are o pagină proprie la https://civtech.gov2.ro/<tip>/<slug>/ (tip: proiect, organizatie, resursa, publicatie). Starea
-(activ, offline, arhivat) vine dintr-o verificare automată a site-ului; ultima verificare: 2026-12-04. Textele sunt în
+(activ, offline, arhivat) vine dintr-o verificare automată a site-ului; ultima verificare: 2026-12-02. Textele sunt în
 limba română. Datele sunt reutilizabile conform EUPL v1.2.
 
 ## Date
@@ -214,7 +214,6 @@ limba română. Datele sunt reutilizabile conform EUPL v1.2.
 - [Funky Citizens](https://civtech.gov2.ro/organizatie/funky-citizens/): ONG pentru bună guvernare și cetățenie activă: bugete, alegeri, dezinformare. Site: https://funky.ong/
 - [PreveHub](https://civtech.gov2.ro/organizatie/prevehub/): ONG pentru prevenirea fraudelor și a criminalității. Site: https://prevehub.ro/
 - [Rădăuțiul Civic](https://civtech.gov2.ro/organizatie/radautiul-civic/): Asociație pentru cetățenie activă și dezvoltarea comunității din Rădăuți. Site: https://www.radautiulcivic.ro/
-- [Structured World](https://civtech.gov2.ro/organizatie/structured-world/): Asociație pentru software open source, date deschise și infrastructură digitală. Site: https://sw.foundation/
 - [TechSoup](https://civtech.gov2.ro/organizatie/techsoup/): Tehnologie pentru organizații nonprofit. Site: https://www.techsoup.ro/
 - [Tech & Tonic](https://civtech.gov2.ro/organizatie/tech-and-tonic/): Asociație despre impactul social al tehnologiei și al AI-ului. Site: https://techandtonic.ro/
 - [WatchDog Oltenia](https://civtech.gov2.ro/organizatie/watchdog-oltenia/): Grup civic din Craiova: monitorizare a banilor publici în Oltenia. Site: https://watchdog-oltenia.ro/
