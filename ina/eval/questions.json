@@ -1,6 +1,6 @@
 {
   "contract": "baby-ina-eval/1",
-  "status": "draft 2026-12-04; waits for the owner's review; the builder does not change this file",
+  "status": "accepted by the owner on 2026-12-04 as a start; the builder does not change this file",
   "k": 5,
   "questions": [
     {"id": "A01", "kind": "answer", "lang": "ro", "question": "Ce firme au câștigat contracte cu primăria din orașul meu?", "any_of": ["ce-cumpara-primaria", "sicap-ai", "harta-banilor-publici", "harta-firmelor", "solomonar"]},

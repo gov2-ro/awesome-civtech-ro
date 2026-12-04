@@ -1,6 +1,6 @@
 # Spec: Baby INA — an MCP server that finds the project for a question
 
-Status: accepted in outline 2026-12-04 (owner's answers in section 11); the open decisions are in section 12.
+Status: accepted 2026-12-04 (owner's answers in sections 11 and 12).
 Briefs: [`docs/briefs/baby-ina-build.md`](../briefs/baby-ina-build.md) (the build), [`docs/briefs/baby-ina-deploy.md`](../briefs/baby-ina-deploy.md) (the hosting, draft).
 Source: the idea in `docs/BACKLOG.md`, section "Related catalogues". Branch: `baby-ina`.
 Measured at commit `88f4c7b` (2026-12-04). Appendix A gives the method.
@@ -302,7 +302,7 @@ The `instructions` text, in English, states:
 - The file rotates to `.1` at `INA_LOG_MAX_BYTES`.
 - The notice, added to the instructions when the log is on: "This server records every accepted tool call (arguments and the returned project ids) to improve the catalogue. The record holds no IP address or client identity; the hosting platform's access logs may keep connection metadata for a limited time. Do not send personal or confidential information."
 - The log is the source of new aliases and example questions (`sursa=jurnal`). A person reads it; no script promotes a logged question.
-- The log file is not published and not committed. A question from it becomes public only as a row of `intrebari.csv` that a person wrote and the owner accepted (open decision O6).
+- The log file is not published and not committed. A question from it becomes public only as a row of `intrebari.csv` that a person wrote and the owner accepted (decision O6).
 
 ## 8. Checks (`validate.py`)
 
@@ -322,7 +322,7 @@ The index build has its own checks, as unit tests: no hidden entry, no `propus` 
 
 ### 9.1 The set
 
-`ina/eval/questions.json` (`baby-ina-eval/1`), drafted on 2026-12-04, waits for the owner's review. The builder does not change it.
+`ina/eval/questions.json` (`baby-ina-eval/1`), drafted on 2026-12-04 and accepted by the owner the same day as a start ("a good start"), without a question-by-question review. The builder does not change it.
 
 | Kind | Count | Passes when |
 |---|---|---|
@@ -382,12 +382,14 @@ The set is small and its author also wrote this spec: the numbers are a regressi
 | 5 | The code lives in this repository: the index build in `scripts/`, the server in `ina/`. |
 | 6 | The hosted server logs the calls, with the notice of section 7. |
 | 7 | The designer drafts the evaluation set; the owner reviews it. |
-| 8 | Opt-out for the author of a project: `clasificare_stare=ascuns`. The entry leaves the site and the index; the row stays in the public repository. Reported by the session `baby-ina-evanghelist` on 2026-12-04 as the owner's decision. The channels are the GitHub issues and the Sheet. |
+| 8 | Opt-out for the author of a project: `clasificare_stare=ascuns`. The entry leaves the site and the index; the row stays in the public repository. Confirmed by the owner on 2026-12-04. The channels are the GitHub issues and the Sheet. |
 
 Designer's change after the plan: a broad question returns `ok` with `refine` and the warning `broad_question`, not a separate status `needs_clarification`.
 Reason: a long list of projects does no harm, and a clarification step needs choices that the catalogue cannot always give. Cost: the client must read the warning.
 
-## 12. Open decisions (none blocks the build)
+## 12. Decided points O1 to O6
+
+The owner accepted every recommendation of this table on 2026-12-04. The column "Recommendation" is therefore the decision.
 
 | # | Question | Recommendation |
 |---|---|---|

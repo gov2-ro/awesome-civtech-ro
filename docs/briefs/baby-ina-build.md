@@ -1,7 +1,7 @@
 # Brief — Baby INA: index, tool layer, MCP adapter and evaluation
 
 Date: 2026-12-04. Baseline: commit `88f4c7b` plus the spec commit on branch `baby-ina`. Owner: pax. Writer: Fable. Builder: Opus. Branch: `baby-ina`.
-Status: ready after the owner reviews `ina/eval/questions.json`.
+Status: ready (the owner accepted the evaluation set and the decisions O1 to O6 on 2026-12-04).
 Spec: [`docs/specs/baby-ina.md`](../specs/baby-ina.md). The spec wins over this brief; report any conflict.
 
 ## 1. Goal

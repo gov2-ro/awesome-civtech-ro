@@ -1,7 +1,7 @@
 # Brief — Baby INA: hosting on the VPS
 
 Date: 2026-12-04. Owner: pax. Writer: Fable. Branch: `baby-ina`.
-Status: draft. It waits for the accepted build ([`baby-ina-build.md`](baby-ina-build.md)) and for the open decisions O1 and O2 of the spec.
+Status: draft. It waits for the accepted build ([`baby-ina-build.md`](baby-ina-build.md)). The host name (O1) and the licence sentence (O2) are decided in the spec, section 12.
 Spec: [`docs/specs/baby-ina.md`](../specs/baby-ina.md), sections 5.6 and 7. The spec wins over this brief.
 
 ## 1. Goal

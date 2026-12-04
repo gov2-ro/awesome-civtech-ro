@@ -1,5 +1,6 @@
 # Releases
 
+- **v0.92.0** (2026-12-04): the Baby INA spec is accepted: the owner took the evaluation set as a start and the recommendations O1 to O6 (host name, licence sentence, bulk acceptance of drafts, all four sections, API links one by one, the call log not published). The build brief is ready.
 - **v0.92.0** (2026-12-04): Baby INA explainer and documentation in `docs/baby-ina/`: a public explainer and the scope and logic (Romanian), and a note for the author of each project (English). Placeholders for the open decisions O1, O2 and O6. Nothing is built; no script or data change.
 - **v0.91.1** (2026-12-04): Baby INA spec corrections from the documentation review: the access kind `la-cerere`, the generated observations named in principle 1, the call log is not published (open decision O6), and the opt-out by `ascuns`.
 - **v0.91.0** (2026-12-04): spec and briefs for Baby INA, an MCP server that finds the catalogue entries for a question (four read-only tools, an access recipe, no model and no upstream call in version 1). A drafted evaluation set of 51 questions waits for the owner. No script or data change.
