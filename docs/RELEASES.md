@@ -1,5 +1,6 @@
 # Releases
 
+- **v0.92.0** (2026-12-04): Baby INA explainer and documentation in `docs/baby-ina/`: a public explainer and the scope and logic (Romanian), and a note for the author of each project (English). Placeholders for the open decisions O1, O2 and O6. Nothing is built; no script or data change.
 - **v0.91.1** (2026-12-04): Baby INA spec corrections from the documentation review: the access kind `la-cerere`, the generated observations named in principle 1, the call log is not published (open decision O6), and the opt-out by `ascuns`.
 - **v0.91.0** (2026-12-04): spec and briefs for Baby INA, an MCP server that finds the catalogue entries for a question (four read-only tools, an access recipe, no model and no upstream call in version 1). A drafted evaluation set of 51 questions waits for the owner. No script or data change.
 - **v0.90.0** (2026-11-29): the structure engine takes a size exception for one exact URL (`--max-body URL BYTES`, up to 10,000,000 bytes; decided by the owner). Batch I2 reads `romania-in-puncte` and `harta-notelor` in full (3 GET requests). Harta notelor gets a recipe: fragment routes for 3,130 localities and 42 counties, name-only keys. România în puncte has no per-locality route. 26 sites have recipes; 1,425 tests pass, 9 skipped.

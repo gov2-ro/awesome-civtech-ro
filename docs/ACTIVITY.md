@@ -1,5 +1,22 @@
 # Activity
 
+## 2026-12-04 — Baby INA: explainer and documentation (Opus, session `baby-ina-evanghelist`)
+
+**Done**
+- `docs/baby-ina/explicatie.md` (Romanian): what Baby INA is, what it does and does not do, example questions from the draft evaluation set, the call log.
+- `docs/baby-ina/cum-functioneaza.md` (Romanian): the data, the four tools, the matching, places, the access recipe, refusals, the call log, limits, what is not in version 1.
+- `docs/baby-ina/note-for-authors.md` (English): the note that the owner sends to each project's author.
+- Every fact comes from the spec at `cdb8159`. Each document says that nothing is built. O1 and O2 are placeholders.
+
+**Hard**
+- The index also carries generated observations (status, score, inventory keywords), not only accepted facts. The documents say so.
+- Spec 6.3 had no recipe kind for a card with `acces=la-cerere`. Reported; the spec session added it (v0.91.1), and the documents now describe it, with the generated observations and the unpublished call log (placeholder O6).
+
+**Decided**
+- Owner: the explainer and the scope in Romanian, the author note in English; Markdown files in `docs/baby-ina/`. Cost of a site page now: it is public before anything is built.
+- Owner: the opt-out is the hidden state (`clasificare_stare=ascuns`). It also removes the entry from the site; the row stays in the public repository.
+- Owner: the author note names the GitHub issues and the Sheet; `setari.json` has no e-mail address.
+
 ## 2026-12-04 — Baby INA: spec, briefs and evaluation set (Fable, design session)
 
 **Done**
