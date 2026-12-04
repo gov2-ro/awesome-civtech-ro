@@ -1,5 +1,65 @@
 # Activity
 
+## 2026-12-04 — Baby INA: the owner's decisions (Fable, design session)
+
+**Done**
+- Spec v0.91.1: the access kind `la-cerere`, the generated observations in principle 1, the call log not published, the opt-out (three findings of the session `baby-ina-evanghelist`).
+- v0.93.0: the spec has the status accepted. The build brief is ready. (v0.92.0 is the documentation commit of the session `baby-ina-evanghelist`.)
+
+**Decided** (owner, 2026-12-04)
+- The evaluation set is accepted as a start, without a question-by-question review. Cost: an expected slug can be wrong; the builder reports a doubtful question and does not change the file.
+- O1 to O6 as recommended: host `api-civtech.gov2.ro/mcp`; licence sentence "Source: CivTech România (civtech.gov2.ro), EUPL-1.2."; drafts accepted in bulk after a reading; all four sections by default; each missing API link decided by the owner; the call log is not published.
+- The opt-out for an author is `clasificare_stare=ascuns`.
+
+**Waits for pax**
+- The review of the three documents in `docs/baby-ina/` (later). The start of the build in an Opus session.
+
+## 2026-12-04 — Baby INA: explainer and documentation (Opus, session `baby-ina-evanghelist`)
+
+**Done**
+- `docs/baby-ina/explicatie.md` (Romanian): what Baby INA is, what it does and does not do, example questions from the draft evaluation set, the call log.
+- `docs/baby-ina/cum-functioneaza.md` (Romanian): the data, the four tools, the matching, places, the access recipe, refusals, the call log, limits, what is not in version 1.
+- `docs/baby-ina/note-for-authors.md` (English): the note that the owner sends to each project's author.
+- Every fact comes from the spec at `cdb8159`. Each document says that nothing is built. O1 and O2 are placeholders.
+- After the owner's decisions (v0.93.0): the placeholders O1, O2 and O6 carry the decided values. The host `api-civtech.gov2.ro/mcp` is named as chosen and not working yet.
+
+**Hard**
+- The index also carries generated observations (status, score, inventory keywords), not only accepted facts. The documents say so.
+- Spec 6.3 had no recipe kind for a card with `acces=la-cerere`. Reported; the spec session added it (v0.91.1), and the documents now describe it, with the generated observations and the unpublished call log (placeholder O6).
+
+**Decided**
+- Owner: the explainer and the scope in Romanian, the author note in English; Markdown files in `docs/baby-ina/`. Cost of a site page now: it is public before anything is built.
+- Owner: the opt-out is the hidden state (`clasificare_stare=ascuns`). It also removes the entry from the site; the row stays in the public repository.
+- Owner: the author note names the GitHub issues and the Sheet; `setari.json` has no e-mail address.
+
+## 2026-12-04 — Baby INA: spec, briefs and evaluation set (Fable, design session)
+
+**Done**
+- Spec `docs/specs/baby-ina.md`: an MCP server that finds the catalogue entries for a question. Four read-only tools (`find_projects`, `get_project`, `get_variable`, `list_vocabulary`), the envelope `baby-ina/1`, the index `baby-ina-index/1` (`site/ina/index.json`), the access recipe, the call log and the checks.
+- Briefs: `docs/briefs/baby-ina-build.md` (ready after the owner's review of the evaluation set; builder Opus) and `docs/briefs/baby-ina-deploy.md` (draft).
+- Evaluation set `ina/eval/questions.json`: 51 questions (41 `answer`, 4 `none`, 2 `hidden`, 3 `broad`) and 6 recipe checks. Checked: every expected slug is `acceptat`, every `must_not` slug is `ascuns`, and `common.forbidden` returns a row for the 6 recipe entries.
+- Measured at `88f4c7b`: 208 rows in `integrare/intrari.csv` (201 `acceptat`, 7 `ascuns`; 145 projects, 27 publications, 16 organisations, 13 resources); 130 concepts, 10 with `alternative_ro`; 222 accepted `date_din` relations; 93 provider rows, 87 providers, 90 `acceptat`; 46 variable groups, 236 confirmed selectors, 43 projects; 54 data-set cards, 34 `acceptat`, 15 entries; 6 forbidden hosts.
+- Read `ciulei` (commit `70bd41b`) on the owner's request: 8 per-UAT link services and 16,339 observed link rows give the locality coverage that the catalogue lacks. Recorded as version 2 in the spec, section 10.
+
+**Hard**
+- The catalogue has no question-level index and few aliases. The site search is an AND match of substrings. Retrieval quality therefore depends on editorial rows that do not exist yet.
+- The catalogue does not record coverage per county. Version 1 detects a county name and reports it as not verified.
+- Machine access is recorded for few entries: `api:` links 3, `mcp:` 1, `format:api` 8, `tehnologie:mcp` 3 (counts of the exploration, not re-measured one by one).
+- Two `civtech_slug` values in `ciulei/data/uat-links/services.csv` do not match the catalogue slugs. Not changed: another project.
+
+**Decided**
+- Owner: hosted Streamable HTTP on the VPS plus stdio, from one tool layer. Cost of a local-only server: only technical users reach it.
+- Owner: the owner's own projects get no special code; every behaviour comes from catalogue data.
+- Owner: deterministic retrieval with reviewed aliases and example questions; no model at run time. Cost of embeddings: a model on the VPS and results that are hard to test.
+- Owner: version 1 returns the routing and an access recipe and calls no upstream. Cost of a pass-through now: a proxy with keys, limits and load on small projects.
+- Owner: the code lives in this repository (`scripts/` for the index, `ina/` for the server). The call log is on, with a notice. The designer drafts the evaluation set.
+- Designer: a broad question returns `ok` with `refine` and a warning, not a status `needs_clarification`. A long list does no harm; the catalogue cannot always give clarification choices.
+- Designer: the server reads the published index and refreshes it, so a catalogue change needs no server deploy. Cost of a bundled index: a deploy after each Sheet merge.
+- Assumed, not measured: the 85% target and the start weights of the retrieval. The builder measures them; the evaluation set is small and has the same author as the spec.
+
+**Waits for pax**
+- The review of `ina/eval/questions.json` and the open decisions O1 to O5 of the spec.
+
 ## 2026-11-29 — Structure batch I2: size exception and two large pages (Sonnet run)
 
 **Done**
