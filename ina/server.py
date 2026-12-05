@@ -41,6 +41,7 @@ SERVER_VERSION = "1.0.0"
 DEFAULT_INDEX = "https://civtech.gov2.ro/ina/index.json"
 MCP_PATH = "/mcp"
 FETCH_TIMEOUT_S = 10
+USER_AGENT = "baby-ina/1 (+https://civtech.gov2.ro/)"  # the index host refuses the default client name of urllib (HTTP 403, seen on 2026-12-05)
 MAX_INDEX_BYTES = 32 * 1024 * 1024
 CALL_LOG_NAME = "ina-calls.jsonl"
 CHECKED_NAME = "index.checked"  # beside the cached index: the wall-clock time of the last successful check, in seconds since the epoch
@@ -150,7 +151,7 @@ class _NoRedirect(urllib.request.HTTPRedirectHandler):
 def fetch_index(url: str, etag: str = "", timeout: float = FETCH_TIMEOUT_S) -> tuple[int, bytes, str]:
     """THE network call of the server (INA06): one GET of `url`, with `If-None-Match` when `etag` is set. Return (status, body, etag).
     Status 304 gives an empty body. A redirect, another HTTP status, a timeout or a body over `MAX_INDEX_BYTES` raises `OSError`."""
-    request = urllib.request.Request(url, headers={"Accept": "application/json", "If-None-Match": etag} if etag else {"Accept": "application/json"})
+    request = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": USER_AGENT, **({"If-None-Match": etag} if etag else {})})
     opener = urllib.request.build_opener(urllib.request.ProxyHandler({}), _NoRedirect)  # no proxy: the connection goes to `url` only
     try:
         with opener.open(request, timeout=timeout) as response:

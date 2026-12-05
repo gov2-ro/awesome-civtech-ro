@@ -65,12 +65,13 @@ class IndexServer:
     """A loopback server for the index. `body` and `etag` change between requests; `log` records (path, If-None-Match) of every request."""
 
     def __init__(self, body=b"", etag='"a"'):
-        self.body, self.etag, self.log, self.fail, self.redirect, self.raw = body, etag, [], 0, "", b""
+        self.body, self.etag, self.log, self.fail, self.redirect, self.raw, self.agents = body, etag, [], 0, "", b"", []
         owner = self
 
         class Handler(BaseHTTPRequestHandler):
             def do_GET(self):
                 owner.log.append((self.path, self.headers.get("If-None-Match", "")))
+                owner.agents.append(self.headers.get("User-Agent", ""))
                 if owner.redirect and self.path == "/ina/index.json":
                     self.send_response(302)
                     self.send_header("Location", owner.redirect)
@@ -236,6 +237,8 @@ class Refresh(Case):
         self.assertEqual(source.refresh(), "unchanged")
         self.assertIs(source.catalogue, first)
         self.assertEqual(remote.log[-1], ("/ina/index.json", '"a"'), "the refresh sends If-None-Match")
+        self.assertEqual(set(remote.agents), {server.USER_AGENT}, "each request names the client: the index host refuses the default name of urllib")
+        self.assertNotIn("urllib", server.USER_AGENT.lower())
 
     def test_refresh_swaps_in_a_valid_new_index_and_writes_the_cache(self):
         remote = self.index_server()
