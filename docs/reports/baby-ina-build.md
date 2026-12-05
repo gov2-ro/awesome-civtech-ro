@@ -471,7 +471,7 @@ Two more bare links are probable documentation of an API: `insseption` has `http
 | medium | codurbanism | Codul urbanismului | download | inventare/descoperiri.json (29 file address(es)) | https://mariuscomper.uk/codurbanism/data/en/all-comparisons.json |
 | medium | companii-de-stat | Companiile de stat | download | inventare/descoperiri.json (5 file address(es)) | https://companiidestat.ro/date/v1/companii_de_stat_radiate.csv |
 | medium | companii-publice-ro | Companii Publice — România | download | inventare/descoperiri.json (2 file address(es)) | https://cosettechichirau.github.io/companiipublice/companii.json |
-| medium | context-politic | Context Politic | download | descriere: "care subiect. Oferă arhivă, RSS și un raport JSON." | - |
+| medium | context-politic | (the entry of this slug) | download | descriere: "care subiect. Oferă arhivă, RSS și un raport JSON." | - |
 | medium | data-expertforum | Data Expert Forum | download | inventare/descoperiri.json (14 file address(es)) | https://docs.google.com/spreadsheets/d/1-_vKtEX8860ansiyo2Aq7eqyuo7ShYgA/export?format=csv&gid=1630617809 |
 | medium | econtractauto | eContractAuto | download | descriere: "semnează și descarcă PDF-ul." | - |
 | medium | europescope | EuropeScope | download | inventare/descoperiri.json (7 file address(es)) | https://api.europescope.eu/v1/countries.csv |
