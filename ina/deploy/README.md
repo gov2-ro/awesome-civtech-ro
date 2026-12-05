@@ -3,7 +3,7 @@
 These files install Baby INA on the Hetzner VPS. The public address is `https://api-civtech.gov2.ro/mcp`.
 Brief: `docs/briefs/baby-ina-deploy.md` (its part B has four steps; here step 3 and step 4 are split in three, so step 5 here is the smoke check of its step 4). Spec: `docs/specs/baby-ina.md`, sections 5.6 and 7.
 The owner runs every step below. Each step is marked. The commands need root: put `sudo` before each one.
-First install: 2026-12-05, steps 0 and 2 to 4, from the clone `~/g2-dev/awesome-civtech-ro` on the VPS.
+First install: 2026-12-05, steps 0 to 5, from the clone `~/g2-dev/awesome-civtech-ro` on the VPS. The tunnel is `tempo-api`; the INS API uses the same tunnel.
 
 Baby INA is a separate service. It has its own user, its own folders and its own settings. It shares no process and no file with another project.
 The pattern is `tempo-ins-dump/scripts/deploy/hetzner/`. Only the shape is copied.
@@ -45,8 +45,11 @@ You can do step 1 before or after steps 2 to 4.
 
 1. Create the DNS name `api-civtech.gov2.ro` as a route of the existing tunnel: `cloudflared tunnel route dns <TUNNEL> api-civtech.gov2.ro` (`cloudflared tunnel list` gives the name). The command creates the DNS record in Cloudflare.
    If the dashboard manages the tunnel (no `ingress:` list in `/etc/cloudflared/config.yml`), add a public hostname there instead: subdomain `api-civtech`, domain `gov2.ro`, service `http://127.0.0.1:8771`. Then skip item 2.
-2. Add the two lines of `cloudflared-ingress.yml` to the ingress list of `/etc/cloudflared/config.yml`. Put them before the last rule `http_status:404`.
-3. Do not change any other host name or any other rule. Restart `cloudflared` only after the owner checks the file.
+2. Make a copy of the configuration: `sudo cp /etc/cloudflared/config.yml /etc/cloudflared/config.yml.bak`.
+   Add the two lines of `cloudflared-ingress.yml` to the ingress list of `/etc/cloudflared/config.yml`. Put them before the last rule `http_status:404`.
+3. Do not change any other host name or any other rule. Check the file: `sudo cloudflared tunnel --config /etc/cloudflared/config.yml ingress validate`.
+4. Restart only after the check says OK: `sudo systemctl restart cloudflared`. The restart stops each host name of the tunnel for some seconds.
+5. Check that the other host name still answers: `curl -s -o /dev/null -w '%{http_code}\n' https://api-ins.gov2.ro/`.
 
 ### 2. User, folders and settings. The owner runs this, as root.
 
@@ -115,6 +118,7 @@ Add the server to one desktop client and to one web client. Ask three questions 
 | `smoke: GET /mcp gave 000` | The service did not start. | Read `sudo journalctl -u baby-ina -n 40 --no-pager`. The journal needs root. |
 | `No valid index: the URL failed (HTTP 403)` | The index host (Cloudflare) refuses a request with no client name. Versions before v0.95.1 sent none. | Update the clone and run `deploy.sh` again. |
 | `No valid index`, with HTTP 404 or a redirect | The site did not publish `ina/index.json`, or `INA_INDEX` is not the final address. | Check the `curl` command of step 0. |
+| `curl -s` prints nothing for the public address | The DNS name does not exist yet. `-s` hides the error. | Use `curl -sS`. Run the `route dns` command of step 1; it must print "Added CNAME". A new name can need some minutes. |
 | `error: pathspec ... did not match` after a merge | GitHub deleted the merged branch. | Use `main`. |
 
 ## Settings
