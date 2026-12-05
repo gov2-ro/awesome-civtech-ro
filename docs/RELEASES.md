@@ -1,5 +1,7 @@
 # Releases
 
+- **v0.96.0** (2026-12-05): Baby INA on the site: a header link `MCP` and a footer link to the explainer on GitHub, section 11 of `METODOLOGIE.md`, a line in `llms.txt` (constant `INA_MCP_URL` in `build.py`, one test). The three documents in `docs/baby-ina/` say that version 1 runs, in an alpha test period, at `https://api-civtech.gov2.ro/mcp`; the section "Cum îl conectezi" is new.
+
 - **v0.95.1** (2026-12-05): Baby INA sends a client name (`User-Agent`) with the index request. The index host refused the default name of `urllib` with HTTP 403, and the service did not start on the VPS.
 
 - **v0.95.0** (2026-12-05): Baby INA version 1, local build: the index (`build.py --with-ina`, contract `baby-ina-index/1`), the tool layer (four read-only tools), the MCP adapter over stdio and stateless Streamable HTTP (`mcp==2.3.0`), the evaluation runner, 367 accepted example questions and 507 accepted aliases, 19 typed access links, the 24-hour age bound of the index (`INA_INDEX_MAX_AGE_S`) and the deployment files in `ina/deploy/`. Spec 5.4 states the evidence rule and the hybrid phrase rule. Measured at reference date 2026-12-04, generation `2b854df9cc6a`: answer 41/41, none 4/4, hidden 2/2, broad 3/3; pilot discovery 10/10, correct refusals 2/2; client advice, approximated with agents: 10/10 by the key. Not hosted.

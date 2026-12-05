@@ -1,10 +1,10 @@
 # Baby INA — a note for the authors of catalogued projects
 
-> **State on 2026-12-04: design only.** Baby INA is not built and not hosted. The chosen address, `https://api-civtech.gov2.ro/mcp`, does not work yet. This note describes the planned version 1.
+> **State on 2026-12-05: test period (alpha).** Baby INA version 1 runs since 2026-12-05 at `https://api-civtech.gov2.ro/mcp`. It needs no key and no account. We do not promise that it is always available.
 > The facts come from the spec, [`docs/specs/baby-ina.md`](../specs/baby-ina.md). When this note and the spec differ, the spec is correct.
 
 You receive this note because your project is an entry of the [CivTech România](https://civtech.gov2.ro/) catalogue.
-Baby INA will make the catalogue available to AI agents. This note tells you what it serves about your project, what it never does, and how you change the record.
+Baby INA makes the catalogue available to AI agents. This note tells you what it serves about your project, what it never does, and how you change the record.
 
 ## 1. What Baby INA is
 
@@ -58,7 +58,7 @@ If your terms forbid automated access and your host is not on the list, tell us 
 
 ## 5. The call log
 
-The hosted server will log the calls. For each accepted call, the log keeps:
+The hosted server logs the calls. For each accepted call, the log keeps:
 
 - the time, the tool name, the status and the duration;
 - the arguments of the call, including the text of the question;
@@ -75,6 +75,7 @@ The server tells every client this, and asks the client not to send personal or 
 ## 6. What it does not know
 
 - Which counties or localities your project covers. The catalogue does not record it. When a question names a county, Baby INA reports the county as not verified.
+- A route with too little evidence. When no entry has enough evidence, Baby INA says that it has no reliable route. It does not guess.
 - An API or an MCP server that the catalogue has not recorded. Many entries have no typed `api:` or `mcp:` link yet.
 
 ## 7. Correct the record, or declare an API or an MCP server
@@ -85,6 +86,7 @@ Use the normal channels of the catalogue. Each entry page on the site has the bo
 2. **The catalogue Sheet**: the option „Corectează în tabel” opens your row in the [Google Sheet](https://docs.google.com/spreadsheets/d/1W0skZrsxyi3a6D59qMN6CbyXFVS18LyS_ftnhNUoSkA/edit). An editor reviews each change before it reaches the site.
 
 Every change goes through editorial review. A change reaches Baby INA through the next index; no server deploy is necessary.
+The server checks the index every 10 minutes. A change is visible in Baby INA at the next site publication plus at most 10 minutes.
 
 To declare an API or an MCP server, send:
 
@@ -99,6 +101,8 @@ An editor adds a typed link (`api:` or `mcp:`) or a data-set card. Only the cata
 You can ask for your entry to be hidden. Use a channel of section 7.
 
 The editor sets `clasificare_stare=ascuns` on your row. A hidden entry is removed from the public site and from every Baby INA result. `get_project` answers for it the same as for an unknown entry.
+
+The hide takes effect at the next site publication plus at most 10 minutes. If the server cannot check the index, it stops answering after 24 hours (`busy`) until the next successful check. So the longest delay in an outage is 24 hours.
 
 Hiding is not deletion. The row stays in the catalogue data, which is public in the GitHub repository. Baby INA has no separate opt-out that keeps your entry on the site.
 
@@ -117,7 +121,7 @@ The first candidates are keyless open APIs and public MCP servers that the catal
 
 ## 10. Address and licence
 
-- Public address of the server, after the launch: `https://api-civtech.gov2.ro/mcp`. It does not work now.
+- Public address of the server: `https://api-civtech.gov2.ro/mcp` (MCP over Streamable HTTP; read-only; limits: 60 calls a minute for each client, 600 a minute in total).
 - Licence sentence in each result and in the server instructions: "Source: CivTech România (civtech.gov2.ro), EUPL-1.2."
 
 ## More
