@@ -22,6 +22,7 @@
 - A stale index answers `busy`, not a new reason. Reason: the envelope contract `baby-ina/1` stays unchanged. Cost: a client cannot tell a stale index from a rate limit except by the message.
 - The unit sets `FORWARDED_ALLOW_IPS=127.0.0.1` (a uvicorn variable) and the server gets no new setting. Reason: spec 5.6 stays as it is. Cost: the per-client limit depends on the tunnel sending the header.
 - No log rotation rule. Reason: the process log goes to the journal and the call log rotates itself. A second rule would rotate the call log twice.
+- Owner: P07 stays as it is. The tool keeps the address of a forbidden access item in its result. Reason: the fastest route to a usable answer. Cost: a client can repeat an address that it must not request; instruction 3 is the only guard.
 - The raw client answers are not committed. Reason: they repeat display names that the person check flags. The report holds the scores and a summary for each question.
 
 ## 2026-12-05 — Baby INA: links from the owner and 27 proposed questions
