@@ -1,6 +1,6 @@
 # Baby INA — scop, logică și limite
 
-> **Stare la 2026-12-04: doar proiect.** Nimic nu este construit sau găzduit. Sursa tuturor faptelor de aici este specificația [`docs/specs/baby-ina.md`](../specs/baby-ina.md). Unde textul diferă de specificație, specificația are dreptate.
+> **Stare la 2026-12-05: perioadă de test (alpha).** Versiunea 1 rulează de la 2026-12-05. Nu promitem disponibilitate. Sursa tuturor faptelor de aici este specificația [`docs/specs/baby-ina.md`](../specs/baby-ina.md). Unde textul diferă de specificație, specificația are dreptate.
 
 ## 1. Scopul
 
@@ -17,8 +17,9 @@ Baby INA nu răspunde la întrebare. Nu apelează niciun model AI și niciun alt
 
 ## 2. Ce date folosește
 
-Baby INA citește un singur fișier: indexul `ina/index.json`, generat de catalog la fiecare publicare.
-O schimbare în catalog ajunge la server prin acest fișier. Serverul îl reîncarcă singur, la un interval fix.
+Baby INA citește un singur fișier: indexul public `https://civtech.gov2.ro/ina/index.json`, generat de catalog la fiecare publicare.
+O schimbare în catalog ajunge la server prin acest fișier. Serverul îl verifică la fiecare 10 minute.
+Dacă serverul nu poate verifica indexul timp de 24 de ore, nu mai răspunde (`busy`) până la următoarea verificare reușită. Motivul: o intrare ascunsă la cererea autorului nu trebuie să rămână servită în timpul unei pene lungi.
 
 Indexul conține doar fapte **acceptate** de editor:
 
@@ -56,19 +57,24 @@ Fiecare răspuns are aceeași formă: o stare (`ok`, `no_match`, `error`), un me
 
 **Stratul 1: expresii revizuite.** Serverul caută în întrebare expresiile acceptate de editor: numele temelor și sinonimele lor, numele variabilelor, numele furnizorilor și întrebările-exemplu.
 O expresie se potrivește doar ca întreg de cuvinte. O expresie lungă câștigă în fața unei expresii scurte pe care o conține.
+O expresie fără cuvinte cu sens sau cu mai puțin de 3 litere nu se folosește.
 O temă, o variabilă sau un furnizor găsit dă un bonus fiecărei intrări care îl are. O întrebare-exemplu găsită dă un bonus mai mare intrării ei.
 
 **Stratul 2: BM25.** Este o metodă clasică de căutare în text, fără model AI. Fiecare intrare este un document cu câmpuri ponderate.
-Ponderile de pornire: numele 3; descrierea scurtă, temele și întrebările-exemplu 2,5; furnizorii, variabilele și fișele 2; descrierea 1; cuvintele-cheie din inventar 0,5.
+Ponderile: numele 3; descrierea scurtă, temele și întrebările-exemplu 2,5; furnizorii, variabilele și fișele 2; descrierea și celelalte fațete 1; cuvintele-cheie din inventar 0,5.
 Cuvintele de legătură și cuvintele de întrebare („care”, „cât”, „unde”, „cum”, „ce” etc.) sunt ignorate.
 
 **Ordinea.** Relevanța este scorul BM25 plus bonusurile. La egalitate: o intrare activă înaintea uneia arhivate sau offline, apoi scorul din catalog, apoi numele scurt (slug).
 
 **Pragurile.** Sub pragul minim, răspunsul este `no_match`. Căutarea nu a găsit o potrivire suficient de sigură. O intrare mult mai slabă decât cea mai bună este scoasă din listă.
 
+**Regula dovezii.** Răspunsul este `no_match` și când nicio intrare din listă nu are dovezi pentru întrebare. Baby INA spune atunci că nu are o cale sigură pentru cerere.
+O intrare are dovezi dacă are o expresie revizuită potrivită sau dacă în câmpurile ei curate (numele, descrierea scurtă, temele, întrebările-exemplu, furnizorii, variabilele, fișele și celelalte fațete) apar cel puțin două cuvinte diferite cu sens din întrebare. La o întrebare cu unul sau două cuvinte cu sens, ajunge jumătate din ele.
+Descrierea și cuvintele-cheie din inventar sunt mențiuni, nu dovezi. Regula schimbă doar starea, nu ordinea listei.
+
 **Motivul.** Fiecare rezultat are câmpul `why`: temele, variabilele, furnizorii și întrebarea-exemplu potrivite, plus cele trei cuvinte cu cea mai mare greutate și câmpul în care apar.
 
-Trei valori se măsoară la construcție, nu se fixează dinainte: tratarea formelor flexionare ale cuvintelor românești, ponderile și cele două praguri. Valorile alese intră în anexa B a specificației.
+Trei valori au fost măsurate la construcție: tratarea formelor flexionare ale cuvintelor românești, ponderile și cele două praguri. Valorile alese sunt în anexa B a specificației.
 
 **Aceeași întrebare și același index dau mereu același rezultat.**
 
@@ -112,7 +118,7 @@ Baby INA nu testează nicio adresă. Rețeta spune ce a înregistrat catalogul �
 | Argumente greșite sau prea mari (o întrebare de peste 500 de caractere) | `error` / `invalid_input`. |
 | O intrare necunoscută sau ascunsă | `error` / `unknown_slug`. Mesajul este același pentru ambele. |
 | Un grup de variabile necunoscut | `error` / `unknown_variable`. |
-| Prea multe cereri | `error` / `busy`. |
+| Prea multe cereri, sau indexul nu a fost verificat de peste 24 de ore | `error` / `busy`. |
 | Un răspuns prea mare (peste 32 KiB) | Serverul scurtează întâi descrierile, apoi refuză cu `response_budget`. |
 
 ## 8. Jurnalul cererilor
@@ -129,7 +135,8 @@ Baby INA nu testează nicio adresă. Rețeta spune ce a înregistrat catalogul �
 - **Puține sinonime.** Oamenii spun „abandon școlar”; catalogul spune `invatamant`. Calitatea depinde de sinonimele și de întrebările-exemplu pe care editorul le acceptă.
 - **Fără acoperire pe județe și pe localități** (secțiunea 5).
 - **Puține căi de acces înregistrate.** Unele proiecte au un API pe care catalogul nu l-a marcat încă.
-- **Un set de test mic.** Setul inițial are 50 de întrebări, scrise de autorul specificației. Rezultatele permit compararea versiunilor. Întrebările utilizatorilor se evaluează separat.
+- **Un set de test mic.** Setul are 50 de întrebări, scrise de autorul specificației. Rezultatele permit compararea versiunilor; nu dovedesc calitatea pentru întrebări reale. Întrebările utilizatorilor se evaluează separat.
+- **Teste incomplete.** Verificările de acceptare ale serviciului găzduit nu sunt încheiate. Serviciul este în perioadă de test.
 
 ## 10. Ce nu intră în versiunea 1
 
@@ -141,5 +148,5 @@ Baby INA nu testează nicio adresă. Rețeta spune ce a înregistrat catalogul �
 
 ## Adresa și licența
 
-- Adresa publică, după lansare: `https://api-civtech.gov2.ro/mcp`. Acum nu funcționează.
+- Adresa publică: `https://api-civtech.gov2.ro/mcp` (MCP, Streamable HTTP, fără cheie și fără cont). Limite: 60 de apeluri pe minut pentru fiecare client, 600 pe minut în total, cel mult 65.536 de octeți într-o cerere.
 - Fraza de licență din fiecare răspuns și din instrucțiunile serverului: „Source: CivTech România (civtech.gov2.ro), EUPL-1.2.”

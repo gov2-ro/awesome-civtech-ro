@@ -303,6 +303,14 @@ Colectoarele nu cer gazdele din `colectare-interzisa.csv`, nici prin redirecțio
 Starea `colectare-interzisa` descrie această regulă, nu o încercare eșuată și nici un site offline.
 Un refuz sau un blocaj nu autorizează ocolirea cu alt client ori browser.
 
+## 11. Baby INA
+
+Baby INA este un server MCP pentru asistenți AI. Pentru o întrebare, el numește intrările din catalog care pot răspunde și spune cum se ajunge la datele lor.
+Folosește doar datele acceptate ale catalogului și condițiile de acces înregistrate acolo, inclusiv lista gazdelor care interzic accesul automat.
+Nu răspunde la întrebare, nu apelează niciun model AI și nu trimite nicio cerere către un proiect din listă.
+Serverul este în perioadă de test (alpha). Adresa lui este `https://api-civtech.gov2.ro/mcp`.
+Explicația, în română: [`baby-ina/explicatie.md`](baby-ina/explicatie.md).
+
 ## Limite
 
 - Starea arată ce s-a văzut la data verificării. Verificarea nu rulează continuu.

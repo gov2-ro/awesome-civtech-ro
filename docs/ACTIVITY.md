@@ -1,5 +1,23 @@
 # Activity
 
+## 2026-12-05 — Baby INA on the site
+
+**Done**
+- Header link `MCP` (class `hdr-link hdr-help`, same style as `[?]`) and a footer link in the block "Despre". Both go to `docs/baby-ina/explicatie.md` on GitHub, as the two older footer links do.
+- Section 11 "Baby INA" in `docs/METODOLOGIE.md`.
+- `build.py`: one line in `llms_doc` (the v1 and the v2 file share it), with the constant `INA_MCP_URL`. One new test in `scripts/test_taxonomy_v2.py`.
+- The three documents of `docs/baby-ina/` now say that version 1 runs in an alpha test period. Removed: the "design only" notes and the "does not work now" address lines. Corrected: the index path and its refresh and age bound, the evidence rule, the opt-out delay, the call log in the present tense, the limits. New: the section "Cum îl conectezi" in `explicatie.md`.
+- `validate.py --publication`: 0 errors, 3 warnings (accepted questions for the hidden entry `textdelege`; the index omits them). Isolated build: 200 entries; the new links are in `index.html` and in an entry page.
+
+**Hard**
+- The documents said "will" and "not built" in many places. I checked each claim against spec sections 5.4, 5.6, 6 and 7 and against `ina/server.py` and `ina/tools.py` (500 characters per question, 32 KiB per result, log fields, hash for invalid and busy calls).
+- The evidence rule and the age bound were in the spec but not in the documents.
+
+**Decided**
+- The owner decided: the links point to the GitHub document, and the work is done now, before the acceptance checks are complete. Cost: the pages promise a service that is in alpha. The documents say "alpha" and promise no availability.
+- Reuse of `hdr-help` for the header link: no new CSS. Reason: the link sits like `[?]`. Not checked in a browser (`check_preview.py` not run).
+- Not stated: counts of entries or questions (they go stale).
+
 ## 2026-12-05 — Baby INA: first start on the VPS failed (HTTP 403 for the index)
 
 **Done**

@@ -43,6 +43,7 @@ CODE_ROLES = ("github", "gitlab", "cod")
 SITE_URL = "https://civtech.gov2.ro/"
 FEED_SIZE = 40
 REPO_URL = "https://github.com/gov2-ro/awesome-civtech-ro"
+INA_MCP_URL = "https://api-civtech.gov2.ro/mcp"  # Baby INA, the MCP server of the catalogue (docs/baby-ina/)
 PAGE_KINDS = ("proiect", "organizatie", "resursa", "publicatie")  # the folders under site/ that entry_pages() owns
 # The public entries that changed section, mapped to their old section. Each one keeps a stub page at its old address
 # (see redirect_stubs), and an entry that left `proiect` keeps its old feed GUID (see feed). Add a slug here only when
@@ -545,6 +546,9 @@ def llms_doc(items: list[dict], sections: list[tuple[str, list[dict]]], sources:
 Fiecare intrare are o pagină proprie la {SITE_URL}<tip>/<slug>/ (tip: proiect, organizatie, resursa, publicatie). Starea
 (activ, offline, arhivat) vine dintr-o verificare automată a site-ului; ultima verificare: {checked}. Textele sunt în
 limba română. Datele sunt reutilizabile conform EUPL v1.2.{note}
+
+Agenții pot interoga catalogul prin serverul MCP Baby INA ({INA_MCP_URL}; unelte: find_projects, get_project,
+get_variable, list_vocabulary). Explicația: {REPO_URL}/blob/main/docs/baby-ina/explicatie.md
 
 ## Date
 

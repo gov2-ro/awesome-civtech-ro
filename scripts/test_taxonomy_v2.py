@@ -764,6 +764,17 @@ class Build(unittest.TestCase):
             self.assertNotIn(page, (out / name).read_text(), name)
         self.assertNotIn(row["nume"], (out / row["sectiune_url"] / "index.html").read_text())
 
+    def test_llms_txt_names_the_mcp_server(self):
+        """llms.txt tells agents about Baby INA: the address (one constant), the four tools and the explainer."""
+        import build
+        text = build.llms_doc([], [], "")
+        self.assertIn(build.INA_MCP_URL, text)
+        self.assertEqual(build.INA_MCP_URL, "https://api-civtech.gov2.ro/mcp")
+        for tool in ("find_projects", "get_project", "get_variable", "list_vocabulary"):
+            self.assertIn(tool, text)
+        self.assertIn("docs/baby-ina/explicatie.md", text)
+        self.assertLess(text.index(build.INA_MCP_URL), text.index("## Date"))
+
     def test_build_refuses_a_folder_inside_the_repository(self):
         result = run("scripts/build.py", "--site-dir", ROOT / "docs" / "preview")
         self.assertNotEqual(result.returncode, 0)
