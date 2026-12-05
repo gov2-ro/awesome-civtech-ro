@@ -1,5 +1,9 @@
 # Releases
 
+- **v0.95.0** (2026-12-05): Baby INA version 1, local build: the index (`build.py --with-ina`, contract `baby-ina-index/1`), the tool layer (four read-only tools), the MCP adapter over stdio and stateless Streamable HTTP (`mcp==2.3.0`), the evaluation runner, 367 accepted example questions and 507 accepted aliases, 19 typed access links, the 24-hour age bound of the index (`INA_INDEX_MAX_AGE_S`) and the deployment files in `ina/deploy/`. Spec 5.4 states the evidence rule and the hybrid phrase rule. Measured at reference date 2026-12-04, generation `2b854df9cc6a`: answer 41/41, none 4/4, hidden 2/2, broad 3/3; pilot discovery 10/10, correct refusals 2/2; client advice, approximated with agents: 10/10 by the key. Not hosted.
+
+- **v0.94.0** (2026-12-04) — Baby INA implementation handoff and 12-case routing pilot. The offline probe found 10/10 expected routes and returned matches for both unsupported requests.
+
 - **v0.93.1** (2026-12-04): the Baby INA documents in `docs/baby-ina/` carry the decided values of O1 (host `api-civtech.gov2.ro/mcp`, not live), O2 (licence sentence) and O6 (the call log is not published).
 - **v0.93.0** (2026-12-04): the Baby INA spec is accepted: the owner took the evaluation set as a start and the recommendations O1 to O6 (host name, licence sentence, bulk acceptance of drafts, all four sections, API links one by one, the call log not published). The build brief is ready.
 - **v0.92.0** (2026-12-04): Baby INA explainer and documentation in `docs/baby-ina/`: a public explainer and the scope and logic (Romanian), and a note for the author of each project (English). Placeholders for the open decisions O1, O2 and O6. Nothing is built; no script or data change.

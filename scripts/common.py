@@ -356,8 +356,22 @@ def public_catalogue(data_dir: Path = PUBLIC_ROOT) -> list[dict]:
     return [e for e in load_catalogue(data_dir) if e.get("classification_state") != HIDDEN]
 
 
+REFERENCE_DATE: date | None = None  # the one reference date of a build; None means the wall clock (see today)
+
+
+def set_reference_date(day: date | None):
+    """Fix the date that every age-dependent value of a build uses (status, score, `stale`, the age of an entry). None goes back to the wall clock."""
+    global REFERENCE_DATE
+    REFERENCE_DATE = day
+
+
+def today() -> date:
+    """The reference date of the build, else the date of the wall clock. Age-dependent code calls this, never `date.today()`."""
+    return REFERENCE_DATE or date.today()
+
+
 def years_since(d: str) -> float | None:
-    return (date.today() - date.fromisoformat(d)).days / 365.25 if d else None
+    return (today() - date.fromisoformat(d)).days / 365.25 if d else None
 
 
 def status_of(stare: str, prof: dict) -> str:
@@ -540,6 +554,54 @@ def load_cards(data_dir: Path = PUBLIC_ROOT, slug: str | None = None, accepted_o
     path = Path(data_dir) / CARDS_FILE
     rows = read_csv(path) if path.exists() else []
     return [r for r in rows if (slug is None or r["slug"] == slug) and (not accepted_only or r["stare"] == "acceptat")]
+
+
+# --- Baby INA (docs/specs/baby-ina.md) ---------------------------------------------------------------------------------------------
+# `integrare/intrebari.csv` (example questions) and `data/taxonomy-v2/ina-alias.csv` (aliases) are hand-edited; only the owner sets `acceptat`.
+# `data/taxonomy-v2/judete.csv` is an exact copy of core-assets `data/geo/judete.csv`; the server reads its columns `cod` and `nume`.
+INA_STATES = ("propus", "acceptat", "respins")
+INA_LANGS = ("ro", "en")
+QUESTIONS_FILE = "intrebari.csv"
+QUESTION_COLS = ["id", "slug", "intrebare", "limba", "stare", "sursa", "nota"]
+QUESTION_SOURCES = ("editor", "model", "jurnal")
+QUESTION_ID = re.compile(r"^Q\d{3,}$")
+QUESTION_MAX = 200  # characters
+ALIAS_FILE = "ina-alias.csv"
+ALIAS_COLS = ["tinta", "alias", "limba", "stare", "nota"]
+ALIAS_MAX_WORDS = 6
+COUNTIES_FILE = "judete.csv"
+COUNTY_COLUMNS = ("cod", "nume")  # the columns of judete.csv that the server needs
+COUNTY_COUNT = 42
+
+
+def ina_alias_path(data_dir: Path = PUBLIC_ROOT) -> Path:
+    """The alias file of a root: it sits in the package folder, one level above the editable copy (like `furnizori.csv`)."""
+    return data_dir.parent / ALIAS_FILE
+
+
+def counties_path(data_dir: Path = PUBLIC_ROOT) -> Path:
+    """The county list of a root: in the package folder, one level above the editable copy."""
+    return data_dir.parent / COUNTIES_FILE
+
+
+def load_questions(data_dir: Path = PUBLIC_ROOT, accepted_only: bool = False) -> list[dict]:
+    """The rows of `intrebari.csv` of a root, in file order. `accepted_only` keeps the rows that the owner accepted. A root without the file has no row."""
+    path = Path(data_dir) / QUESTIONS_FILE
+    rows = read_csv(path) if path.exists() else []
+    return [r for r in rows if not accepted_only or r["stare"] == "acceptat"]
+
+
+def load_aliases(data_dir: Path = PUBLIC_ROOT, accepted_only: bool = False) -> list[dict]:
+    """The rows of `ina-alias.csv` of a root, in file order. `accepted_only` keeps the rows that the owner accepted. A root without the file has no row."""
+    path = ina_alias_path(Path(data_dir))
+    rows = read_csv(path) if path.exists() else []
+    return [r for r in rows if not accepted_only or r["stare"] == "acceptat"]
+
+
+def load_counties(data_dir: Path = PUBLIC_ROOT) -> list[dict]:
+    """The rows of `judete.csv` of a root (all columns), in file order. A root without the file has no county."""
+    path = counties_path(Path(data_dir))
+    return read_csv(path) if path.exists() else []
 
 
 def inventory_scope(entries: list[dict], data_dir: Path = PUBLIC_ROOT) -> dict[str, str]:

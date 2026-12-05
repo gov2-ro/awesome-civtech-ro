@@ -532,9 +532,37 @@ and mention the untranslated keys `ep.seap-cpv-top.description`, `ep.seap-cpv-an
       catalogue entries and accepted providers (ANAF, BNR, ONRC, INS, AEP, SEAP), and its declared request fields to the variable groups. Correspondence only; no import.
 - [~] Baby INA: an MCP server that finds the catalogue entries for a question (owner request, 2026-12-04; the earlier idea of this item).
       Spec: [`specs/baby-ina.md`](specs/baby-ina.md). Version 1 returns the entries, the reason of each match and an access recipe; it calls no model and no upstream.
-      - [x] Spec, briefs and the drafted evaluation set (51 questions), 2026-12-04, branch `baby-ina`.
+      - [x] Spec, briefs and the drafted evaluation set (50 questions), 2026-12-04, branch `baby-ina`.
+      - [x] Prepared the [routing pilot](../ina/eval/routing-pilot/README.md) at `b776add`. The lexical probe found 10/10 routes and abstained on 0/2 unsupported tasks.
+      - [x] Prepared the [local implementation handoff](briefs/baby-ina-build.md) for v0.94.0. It covers index admission, replay, recipes, both MCP transports and the three evaluation counts.
+      - After the first working build, use the [post-alpha review](#baby-ina-post-alpha-review).
+      - [x] Owner, 2026-12-05: an index outage can delay an author's opt-out by 24 hours at most. Built: `INA_INDEX_MAX_AGE_S` (default 86400) in `ina/server.py`, spec 5.6, class `AgeBound` in `scripts/test_ina_server.py`.
+      - [ ] Collect six independently worded user questions. Have a second reader label them before the builder runs the holdout. Score usable next steps with the first working MCP client.
       - [x] Owner, 2026-12-04: the evaluation set is accepted as a start; the recommendations O1 to O6 of the spec are accepted (host `api-civtech.gov2.ro/mcp`, licence sentence, bulk acceptance of drafts, all four sections, API links decided one by one, the call log not published); the opt-out by `ascuns` is confirmed.
-      - [ ] Build: [`briefs/baby-ina-build.md`](briefs/baby-ina-build.md) (index, checks, tool layer, adapters, evaluation, drafts). Builder: Opus.
+      - [x] Build: [`briefs/baby-ina-build.md`](briefs/baby-ina-build.md) (index, checks, tool layer, adapters, evaluation, drafts), 2026-12-05, local branch `baby-ina-build`, not yet committed. Report: [`reports/baby-ina-build.md`](reports/baby-ina-build.md). Actual index (generation `02e9234302f4`, 201 entries): answer 39/41, none 4/4, hidden 2/2, broad 3/3, target met. Pilot at tool level: discovery 10/10, usable next steps 10/10, refusals 2/2. Baseline B: 41/41, 4/4, 2/2, 3/3. `ina/check_server.py`: 26 of 26.
+      - [x] Designer: spec 5.4 and Appendix B state the evidence rule (2026-12-05; report section 15).
+      - [ ] Two answer questions fail on the actual index: A13 (court file) and A25 (road pothole). They need vocabulary; see section 6.2 of the report.
+      - [x] Owner: drafts accepted in bulk, minus weak rows, 2026-12-05: `intrebari.csv` 340 `acceptat` and 7 `respins`; `ina-alias.csv` 507 `acceptat` and 8 `respins` (report section 15).
+      - [x] Owner (O5), 2026-12-05: 16 typed links on 15 entries in `intrari.csv`; access items 263 to 274 (report section 15).
+      - [ ] Owner: the access links of `lista-firme`, `banii-nostri` and `statul-meu` stay untyped: the only address on record is an example call. Done on 2026-12-05 (owner): `ins-gov2` has `api:https://ins.gov2.ro/api.html` and `mcp:https://api-ins.gov2.ro/mcp`; `insseption` has `api:` on its reference page.
+      - [ ] Owner: confirm the typed links of `org-gov2` and `solomonar`; they rest on the inventory only. Done on 2026-12-05: the owner gave the `monitorul-ai` endpoint, `mcp:https://monitorul.ai/mcp/server`.
+      - [x] Owner, 2026-12-05: the 27 example questions Q348 to Q374 are `acceptat` (16 projects). Index at reference date 2026-12-04: generation `2b854df9cc6a`, 367 example questions; answer 41/41, none 4/4, hidden 2/2, broad 3/3; the pilot refuses P11 and P12.
+      - [ ] Editor: `bani-pierduti` has no description, so no example question can come from the catalogue. Write its description first.
+      - [ ] Designer: update the P09 key of the routing pilot. `insseption` now has a typed API address, so the client can give it.
+      - [x] Phrase rule decided, 2026-12-05: `hybrid` (a one-word phrase needs the exact folded word; two or more words can match on stems); setting `phrase_match` with 4 tests (report section 15).
+      - [ ] Designer: add a token-overlap warning to `validate.py`. The current warning catches only exact folded equality.
+      - [x] The six aliases that the phrase table cannot use (`how-to`, `MF`, `MJ`, `MO`, `IT`, `IA`) are `respins` (2026-12-05). The stop list still applies to both languages for every `lang`.
+      - [ ] Note for the deployment brief: behind a proxy that is not on 127.0.0.1, all clients share one rate-limit key. `get_project` for `sicap-ai` is 30,242 of 32,768 bytes; more accepted cards will trigger the shortening path.
+      - [ ] Owner: confirm the O2 licence sentence as it appears in the index (`licence.text`).
+      - [ ] Designer: should spec section 8 check the values of `sursa`? The build has no such check.
+      - [ ] Designer: the prefix5 limits (words of 4 letters or fewer; `department`/`departe`). A fourth variant is a spec change.
+      - [ ] Run the routing pilot through a real MCP client application. An approximation ran on 2026-12-05 (12 agents with the local tools; report, section 16): discovery 10/10, usable next steps 10/10 by the key, correct refusals 2/2. Freeze the retrieval settings before scoring the six independent questions.
+      - [x] Deployment brief, part A, 2026-12-05: `ina/deploy/` (unit, settings example, tunnel ingress lines, `deploy.sh`, steps for the owner) and `scripts/test_ina_deploy.py`. No step ran on the VPS.
+      - [ ] Owner: the steps of part B of the [deployment brief](briefs/baby-ina-deploy.md) on the VPS, and the check that `cloudflared` sends `X-Forwarded-For` (DEP04). Run `shellcheck` on `ina/deploy/deploy.sh` first.
+      - [x] Owner, 2026-12-05: P07 of the pilot stays as it is. `get_project` returns the address of an access item with `automatedAccess: interzis`, with that condition. Reason: the fastest route to a usable answer. Cost: a client can repeat the address of an API or an MCP server that it must not request.
+      - [ ] Pull request #10 (`baby-ina` → `main`) is open. The merge publishes `site/ina/index.json`.
+      - [ ] Pre-existing defect at `v0.94.0`: `test_inventory_report.Coverage.test_the_tracked_files_are_current` fails (a tracked generated file is stale). Regenerate it with `scripts/inventory_report.py`.
+      - [x] Merge, 2026-12-05: `baby-ina-build` is merged into `baby-ina` (`072edfe`), local only. The post-alpha review queue was committed first (`2d8876f`); `ACTIVITY.md` keeps both texts.
       - [ ] Hosting: [`briefs/baby-ina-deploy.md`](briefs/baby-ina-deploy.md) (draft; waits for the build).
       - [ ] Version 2, places: read the per-UAT links of `ciulei` (`data/uat-links/`, 8 services, 16,339 observed rows) so that a locality in a question returns the direct page of each project. Needs a brief in `ciulei` and a spec section (spec section 10).
       - [ ] Report to the owner of `ciulei`: two `civtech_slug` values of `data/uat-links/services.csv` differ from the catalogue slugs (`cecumparaprimaria` → `ce-cumpara-primaria`, `romaniatransparenta` → `romania-transparenta`).
@@ -552,6 +580,17 @@ and mention the untranslated keys `ep.seap-cpv-top.description`, `ep.seap-cpv-an
 - [ ] Review the 15 pending provider relations D132-D146 and the 16 new items D147-D162. Keep source organisations separate from target institutions.
 - [x] Report coverage by entry, variable definition, type, unit and provider evidence (milestone E, v0.18.0): `observatii/inventare/acoperire.csv` and
       `docs/reports/inventory-expansion.md`, regenerated by `scripts/inventory_report.py`. Blockers and sampling limits are listed per entry.
+
+### Baby INA post-alpha review
+
+Start with the first working MCP and the index built from actual editorial states. Record the code revision, index generation and client version with each result.
+
+- [ ] Run the [12-question pilot](../ina/eval/routing-pilot/README.md) through a real client. Score discovery (/10), usable next steps (/10) and correct refusals (/2). For each failure, compare the tool response with the client's final advice. Recheck the ONRC, passport appointment and emergency waiting-time cases together.
+- [ ] After freezing the settings, score the six independently worded questions once. Record the expected action, what the person could actually do and the first step that failed. Report these results separately from tuning.
+- [ ] Inspect the actual index on both transports. Try an accepted download, an API description, an external file belonging to a blocked project and an archived entry. Check the URL, access condition and status shown to the person. Use the recorded evidence without fetching project URLs.
+- [ ] In an isolated catalogue copy, hide a visible fixture entry and publish a new test index. Check search, direct lookup, variable lists and refinement counts after refresh and restart. During a simulated outage, measure how long the old entry remains visible against the owner's cache-age decision.
+- [ ] Measure cold startup, warm search and the largest project response. Record sample size, median and p95 latency, process memory, envelope bytes and full MCP response bytes. Check whether a client still receives the access recipe at the response limit. Use those measurements to prioritize optimization.
+- [ ] After the first hosted day, compare the client-visible logging notice with the application log and rotation settings. Use synthetic calls to verify the fields recorded for accepted and rejected requests. Report aggregate call counts and the share of `no_match`. Keep raw questions in the private log.
 
 ## v2 migration completion — execution checklist (brief: `docs/briefs/v2-migration-completion.md`)
 

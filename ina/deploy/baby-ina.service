@@ -1,0 +1,41 @@
+# Install as /etc/systemd/system/baby-ina.service. The owner runs this step (README, step 3).
+[Unit]
+Description=Baby INA, the MCP server that names the catalogue project for a question (api-civtech.gov2.ro)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=baby-ina
+Group=baby-ina
+WorkingDirectory=/opt/baby-ina/app
+EnvironmentFile=/etc/baby-ina/ina.env
+# uvicorn trusts X-Forwarded-For only from these addresses. cloudflared connects from loopback.
+# With 127.0.0.1 here, uvicorn takes the client address from the right-most entry that is not loopback.
+Environment=FORWARDED_ALLOW_IPS=127.0.0.1
+# The virtual environment holds the pinned `mcp`. deploy.sh creates it once. The start needs no network access for packages.
+# Listen on loopback only. cloudflared is the only client. The port must match cloudflared-ingress.yml and deploy.sh reads it from this line.
+ExecStart=/opt/baby-ina/venv/bin/python /opt/baby-ina/app/server.py --http 127.0.0.1:8771
+Restart=on-failure
+RestartSec=5
+
+# The process holds the index in memory. Above this limit systemd stops it and restarts it.
+MemoryMax=512M
+MemorySwapMax=0
+
+# Hardening. The service reads /opt/baby-ina and writes only its cache folder and its log folder.
+# systemd creates both folders for the service user: /var/cache/baby-ina and /var/log/baby-ina.
+CacheDirectory=baby-ina
+LogsDirectory=baby-ina
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+ReadWritePaths=/var/cache/baby-ina /var/log/baby-ina
+
+[Install]
+WantedBy=multi-user.target

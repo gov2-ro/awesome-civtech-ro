@@ -1,0 +1,516 @@
+tinta,alias,limba,stare,nota
+format:api,REST API,en,acceptat,termen englez
+format:api,web service,en,acceptat,termen englez
+format:api,acces prin API,ro,acceptat,expresie uzuală
+format:api,interfață de programare,ro,acceptat,extindere abreviere
+format:articol,news article,en,acceptat,termen englez
+format:articol,articol de presă,ro,acceptat,sinonim uzual
+format:articol,știre,ro,acceptat,termen conex uzual
+format:colectie,directory,en,acceptat,termen englez
+format:colectie,arhivă,ro,acceptat,termen conex uzual
+format:colectie,catalog,ro,acceptat,sinonim uzual
+format:curs,training course,en,acceptat,termen englez
+format:curs,workshop,en,acceptat,termen englez
+format:curs,atelier de lucru,ro,acceptat,sinonim uzual
+format:curs,curs online,ro,acceptat,sinonim uzual
+format:formular,web form,en,acceptat,termen englez
+format:formular,formular online,ro,acceptat,sinonim uzual
+format:ghid,handbook,en,acceptat,termen englez
+format:ghid,how-to,en,respins,"termen englez; respins 2026-12-05: neutilizabil, sub 3 litere sau doar cuvinte de legătură"
+format:ghid,ghid practic,ro,acceptat,expresie uzuală
+format:ghid,îndrumar,ro,acceptat,sinonim uzual
+format:ghid,manual,ro,acceptat,sinonim uzual
+format:harta,mapping,en,acceptat,termen englez
+format:harta,cartografiere,ro,acceptat,termen conex uzual
+format:harta,hartă interactivă,ro,acceptat,sinonim uzual
+format:harta,hărți,ro,acceptat,formă de plural
+format:joc-test,quiz,en,acceptat,termen englez
+format:joc-test,serious game,en,acceptat,termen englez
+format:joc-test,joc educativ,ro,acceptat,sinonim uzual
+format:joc-test,test interactiv,ro,acceptat,sinonim uzual
+format:raport,study,en,acceptat,termen englez
+format:raport,raport de cercetare,ro,acceptat,sinonim uzual
+format:raport,studiu,ro,acceptat,sinonim uzual
+format:registru,database,en,acceptat,termen englez
+format:registru,bază de date,ro,acceptat,sinonim uzual
+format:registru,registru public,ro,acceptat,sinonim uzual
+format:set-date,downloadable data,en,acceptat,termen englez
+format:set-date,dataset,ro,acceptat,termen englez folosit în română
+format:set-date,date descărcabile,ro,acceptat,expresie uzuală
+format:vizualizare,dashboard,en,acceptat,termen englez
+format:vizualizare,data viz,en,acceptat,abreviere engleză
+format:vizualizare,grafice și diagrame,ro,acceptat,expresie uzuală
+format:vizualizare,tablou de bord,ro,acceptat,sinonim uzual
+functie:advocacy,lobbying,en,acceptat,termen englez
+functie:advocacy,influențarea politicilor publice,ro,acceptat,expresie uzuală
+functie:advocacy,lobby civic,ro,acceptat,sinonim uzual
+functie:advocacy,susținerea cauzelor,ro,acceptat,sinonim uzual
+functie:alerte,notifications,en,acceptat,termen englez
+functie:alerte,avertizări,ro,acceptat,sinonim uzual
+functie:alerte,notificări,ro,acceptat,sinonim uzual
+functie:analiza,data analysis,en,acceptat,termen englez
+functie:analiza,analiză de date,ro,acceptat,sinonim uzual
+functie:cautare,căutare,ro,acceptat,sinonim uzual
+functie:cerere-informatii,FOI request,en,acceptat,termen englez
+functie:cerere-informatii,freedom of information request,en,acceptat,termen englez
+functie:cerere-informatii,cerere 544,ro,acceptat,expresie uzuală
+functie:cerere-informatii,cerere de informații publice,ro,acceptat,sinonim uzual
+functie:comparare,benchmarking,en,acceptat,termen englez
+functie:comparare,ranking,en,acceptat,termen englez
+functie:comparare,clasament,ro,acceptat,termen conex uzual
+functie:donatii,fundraising,en,acceptat,termen englez
+functie:donatii,donație online,ro,acceptat,sinonim uzual
+functie:donatii,strângere de fonduri,ro,acceptat,expresie uzuală
+functie:generare-documente,document generator,en,acceptat,termen englez
+functie:generare-documente,completare formulare,ro,acceptat,sinonim uzual
+functie:generare-documente,generator de documente,ro,acceptat,sinonim uzual
+functie:invatare,training,en,acceptat,termen englez
+functie:invatare,tutorial,ro,acceptat,termen uzual
+functie:mentorat,coaching,ro,acceptat,termen englez folosit în română
+functie:mentorat,îndrumare personală,ro,acceptat,sinonim uzual
+functie:monitorizare,tracking,en,acceptat,termen englez
+functie:monitorizare,urmărire,ro,acceptat,sinonim uzual
+functie:petitii,sign a petition,en,acceptat,termen englez
+functie:petitii,campanie de semnături,ro,acceptat,expresie uzuală
+functie:petitii,petiție online,ro,acceptat,sinonim uzual
+functie:sesizare,complaint,en,acceptat,termen englez
+functie:sesizare,plângere,ro,respins,sinonim uzual; respins 2026-12-05: alt sens decât ținta
+functie:sesizare,reclamație,ro,acceptat,sinonim uzual
+functie:sesizare,sesizare cetățenească,ro,acceptat,expresie uzuală
+functie:verificare,validarea informațiilor,ro,acceptat,sinonim uzual
+functie:verificare,verificare de surse,ro,acceptat,expresie uzuală
+functie:verificare-fapte,fact check,en,acceptat,termen englez
+functie:verificare-fapte,verificarea afirmațiilor,ro,acceptat,sinonim uzual
+functie:verificare-fapte,verificarea faptelor,ro,acceptat,sinonim uzual
+furnizor:aep,Autoritatea Electorală Permanentă,ro,acceptat,extindere abreviere
+furnizor:agerpres,Agenția Națională de Presă,ro,acceptat,extindere abreviere
+furnizor:anaf,Agenția Națională de Administrare Fiscală,ro,acceptat,extindere abreviere
+furnizor:anosr,Alianța Națională a Organizațiilor Studențești,ro,acceptat,extindere abreviere
+furnizor:banca-mondiala,World Bank,en,acceptat,termen englez
+furnizor:bec,Biroul Electoral Central,ro,acceptat,extindere abreviere
+furnizor:eurostat,EU statistical office,en,acceptat,termen englez
+furnizor:eurostat,oficiul european de statistică,ro,acceptat,descriere din nume
+furnizor:guvernul-romaniei,Guvernul Român,ro,acceptat,variantă de denumire
+furnizor:ins,Institutul Național de Statistică,ro,acceptat,extindere abreviere
+furnizor:mdlpa,Ministerul Dezvoltării,ro,acceptat,formă scurtă
+furnizor:ministerul-finantelor,MF,ro,respins,"abreviere; respins 2026-12-05: neutilizabil, sub 3 litere sau doar cuvinte de legătură"
+furnizor:ministerul-finantelor,Ministerul de Finanțe,ro,acceptat,denumire informală
+furnizor:ministerul-justitiei,Ministerul de Justiție,ro,acceptat,denumire informală
+furnizor:ministerul-justitiei,MJ,ro,respins,"abreviere; respins 2026-12-05: neutilizabil, sub 3 litere sau doar cuvinte de legătură"
+furnizor:monitorul-oficial,MO,ro,respins,"abreviere; respins 2026-12-05: neutilizabil, sub 3 litere sau doar cuvinte de legătură"
+furnizor:onrc,Oficiul Național al Registrului Comerțului,ro,acceptat,extindere abreviere
+furnizor:onrc,Registrul Comerțului,ro,acceptat,formă scurtă
+furnizor:openstreetmap,OSM,en,acceptat,abreviere
+furnizor:seap-sicap,SICAP,ro,acceptat,abreviere din identificator
+furnizor:seap-sicap,Sistemul Electronic de Achiziții Publice,ro,acceptat,extindere abreviere
+furnizor:senatul-romaniei,Senat,ro,acceptat,formă scurtă
+institutie:anaf,tax authority,en,acceptat,termen englez
+institutie:anaf,administrația fiscală,ro,acceptat,sinonim uzual
+institutie:anaf,fiscul,ro,acceptat,denumire uzuală
+institutie:instanta,instanțe de judecată,ro,acceptat,formă de plural
+institutie:instanta,judecătorie,ro,acceptat,tip frecvent
+institutie:instanta,tribunal,ro,acceptat,sinonim uzual
+institutie:institutie-ue,European institutions,en,acceptat,termen englez
+institutie:institutie-ue,instituții europene,ro,acceptat,sinonim uzual
+institutie:institutie-ue,organisme UE,ro,acceptat,sinonim uzual
+institutie:parlament,legislature,en,acceptat,termen englez
+institutie:parlament,Camera Deputaților,ro,respins,componentă a parlamentului; respins 2026-12-05: mai îngust decât ținta și egal cu o etichetă existentă
+institutie:parlament,forul legislativ,ro,acceptat,sinonim uzual
+institutie:primarie,city hall,en,acceptat,termen englez
+institutie:primarie,autorități locale,ro,acceptat,sinonim uzual
+institutie:primarie,consiliu local,ro,acceptat,termen conex uzual
+institutie:primarie,primărie,ro,acceptat,sinonim uzual
+institutie:scoala,school,en,acceptat,termen englez
+institutie:scoala,liceu,ro,acceptat,tip frecvent
+institutie:scoala,școală,ro,acceptat,sinonim uzual
+institutie:scoala,universitate,ro,acceptat,tip frecvent
+scop:acces-servicii,acces la servicii publice,ro,acceptat,sinonim uzual
+scop:acces-servicii,servicii pentru cetățeni,ro,acceptat,expresie uzuală
+scop:anticoruptie,fight against corruption,en,acceptat,termen englez
+scop:anticoruptie,anticorupție,ro,acceptat,sinonim uzual
+scop:anticoruptie,lupta împotriva corupției,ro,acceptat,expresie uzuală
+scop:aparare-drepturi,luptă pentru drepturi,ro,acceptat,expresie uzuală
+scop:aparare-drepturi,protecția drepturilor,ro,acceptat,sinonim uzual
+scop:educatie,formare,ro,acceptat,sinonim uzual
+scop:educatie,instruire,ro,acceptat,sinonim uzual
+scop:participare,civic engagement,en,acceptat,termen englez
+scop:participare,implicare civică,ro,acceptat,sinonim uzual
+scop:participare,participare cetățenească,ro,acceptat,sinonim uzual
+scop:pregatire-riscuri,disaster preparedness,en,acceptat,termen englez
+scop:pregatire-riscuri,pregătire pentru dezastre,ro,acceptat,sinonim uzual
+scop:pregatire-riscuri,situații de urgență,ro,acceptat,termen conex uzual
+scop:responsabilizare,accountability,en,acceptat,termen englez
+scop:responsabilizare,răspundere publică,ro,acceptat,sinonim uzual
+scop:responsabilizare,tragere la răspundere,ro,acceptat,expresie uzuală
+scop:sprijin-organizatii,NGO support,en,acceptat,termen englez
+scop:sprijin-organizatii,finanțare ONG,ro,acceptat,sinonim uzual
+scop:sprijin-organizatii,sprijin pentru ONG,ro,acceptat,sinonim uzual
+scop:sustenabilitate-presa,media sustainability,en,acceptat,termen englez
+scop:sustenabilitate-presa,finanțarea presei,ro,acceptat,sinonim uzual
+scop:sustenabilitate-presa,sustenabilitate media,ro,acceptat,sinonim uzual
+scop:transparenta,openness,en,acceptat,termen englez
+scop:transparenta,transparență instituțională,ro,acceptat,expresie uzuală
+subiect:acces-informatii,freedom of information,en,acceptat,termen englez
+subiect:acces-informatii,dreptul la informare,ro,acceptat,sinonim uzual
+subiect:acces-informatii,informații de interes public,ro,acceptat,termen juridic uzual
+subiect:achizitii-publice,procurement,en,acceptat,termen englez
+subiect:achizitii-publice,public tenders,en,acceptat,termen englez
+subiect:achizitii-publice,contracte publice,ro,acceptat,expresie uzuală
+subiect:achizitii-publice,licitații publice,ro,acceptat,sinonim uzual
+subiect:active-publice,state property,en,acceptat,termen englez
+subiect:active-publice,imobile de stat,ro,acceptat,expresie uzuală
+subiect:active-publice,patrimoniu public,ro,acceptat,sinonim uzual
+subiect:active-publice,proprietăți publice,ro,acceptat,sinonim uzual
+subiect:activitate-parlamentara,activitate legislativă,ro,acceptat,sinonim uzual
+subiect:activitate-parlamentara,dezbateri parlamentare,ro,acceptat,expresie uzuală
+subiect:administratie-publica,public sector,en,acceptat,termen englez
+subiect:administratie-publica,administrație de stat,ro,acceptat,sinonim uzual
+subiect:administratie-publica,birocrație,ro,acceptat,termen uzual
+subiect:afaceri-europene,EU affairs,en,acceptat,termen englez
+subiect:afaceri-europene,politici europene,ro,acceptat,sinonim uzual
+subiect:afaceri-europene,Uniunea Europeană,ro,acceptat,termen conex uzual
+subiect:alegeri,rezultatele alegerilor,ro,acceptat,expresie uzuală
+subiect:alegeri,scrutin,ro,acceptat,sinonim uzual
+subiect:amenintari-hibride,hybrid warfare,en,acceptat,termen englez
+subiect:amenintari-hibride,atac hibrid,ro,acceptat,expresie uzuală
+subiect:amenintari-hibride,război hibrid,ro,acceptat,sinonim uzual
+subiect:aparare,military,en,acceptat,termen englez
+subiect:aparare,apărare națională,ro,acceptat,sinonim uzual
+subiect:aparare,armată,ro,acceptat,termen conex uzual
+subiect:bacalaureat,high school graduation exam,en,acceptat,termen englez
+subiect:bacalaureat,BAC,ro,acceptat,abreviere
+subiect:bacalaureat,examen de bacalaureat,ro,acceptat,sinonim uzual
+subiect:buget,state budget,en,acceptat,termen englez
+subiect:buget,buget local,ro,acceptat,expresie uzuală
+subiect:buget,bugetul statului,ro,acceptat,sinonim uzual
+subiect:calitate-aer,air pollution,en,acceptat,termen englez
+subiect:calitate-aer,poluare atmosferică,ro,acceptat,sinonim uzual
+subiect:calitate-aer,poluarea aerului,ro,acceptat,sinonim uzual
+subiect:cetatenie,nationality,en,acceptat,termen englez
+subiect:cetatenie,dobândirea cetățeniei,ro,acceptat,expresie uzuală
+subiect:cetatenie,naționalitate,ro,acceptat,sinonim uzual
+subiect:companii-de-stat,SOEs,en,acceptat,abreviere engleză
+subiect:companii-de-stat,întreprinderi publice,ro,acceptat,sinonim uzual
+subiect:companii-de-stat,regii autonome,ro,acceptat,termen conex uzual
+subiect:comunitati-teritoriu,local communities,en,acceptat,termen englez
+subiect:comunitati-teritoriu,comunitate locală,ro,acceptat,sinonim uzual
+subiect:comunitati-teritoriu,dezvoltare teritorială,ro,acceptat,expresie uzuală
+subiect:condamnari,persoane condamnate,ro,acceptat,expresie uzuală
+subiect:condamnari,sentințe,ro,acceptat,sinonim uzual
+subiect:coruptie,bribery,en,acceptat,termen englez
+subiect:coruptie,mită,ro,acceptat,termen conex uzual
+subiect:coruptie,spagă,ro,acceptat,expresie populară
+subiect:cultura,artă,ro,acceptat,termen conex uzual
+subiect:cultura,patrimoniu cultural,ro,acceptat,termen conex uzual
+subiect:cutremure,seismic activity,en,acceptat,termen englez
+subiect:cutremure,activitate seismică,ro,acceptat,expresie uzuală
+subiect:cutremure,seisme,ro,acceptat,sinonim uzual
+subiect:date-deschise,open government data,en,acceptat,termen englez
+subiect:date-deschise,date în format deschis,ro,acceptat,sinonim uzual
+subiect:date-deschise,date publice reutilizabile,ro,acceptat,expresie uzuală
+subiect:date-personale,privacy,en,acceptat,termen englez
+subiect:date-personale,date cu caracter personal,ro,acceptat,termen juridic uzual
+subiect:date-personale,GDPR,ro,acceptat,regulament conex
+subiect:date-personale,protecția datelor,ro,acceptat,sinonim uzual
+subiect:democratie,regim democratic,ro,acceptat,sinonim uzual
+subiect:democratie,valori democratice,ro,acceptat,expresie uzuală
+subiect:deseuri,waste management,en,acceptat,termen englez
+subiect:deseuri,gestionarea deșeurilor,ro,acceptat,expresie uzuală
+subiect:deseuri,gunoi,ro,acceptat,termen popular
+subiect:deseuri,reciclare,ro,acceptat,termen conex uzual
+subiect:dezinformare,misinformation,en,acceptat,termen englez
+subiect:dezinformare,fake news,ro,acceptat,termen englez folosit în română
+subiect:dezinformare,manipulare informațională,ro,acceptat,sinonim uzual
+subiect:dezinformare,știri false,ro,acceptat,sinonim uzual
+subiect:dezvoltare-ong,NGO capacity building,en,acceptat,termen englez
+subiect:dezvoltare-ong,capacitate organizațională,ro,acceptat,sinonim uzual
+subiect:dezvoltare-ong,consolidare ONG,ro,acceptat,expresie uzuală
+subiect:digitalizare,digital transformation,en,acceptat,termen englez
+subiect:digitalizare,informatizare,ro,acceptat,sinonim uzual
+subiect:digitalizare,transformare digitală,ro,acceptat,sinonim uzual
+subiect:drept-justitie,legal rights,en,acceptat,termen englez
+subiect:drept-justitie,justiție,ro,acceptat,formă scurtă
+subiect:drept-justitie,sistem judiciar,ro,acceptat,sinonim uzual
+subiect:drepturile-omului,civil liberties,en,acceptat,termen englez
+subiect:drepturile-omului,drepturi fundamentale,ro,acceptat,sinonim uzual
+subiect:drepturile-omului,libertăți fundamentale,ro,acceptat,sinonim uzual
+subiect:economie-munca,labour market,en,acceptat,termen englez
+subiect:economie-munca,economie,ro,acceptat,formă scurtă
+subiect:economie-munca,piața muncii,ro,acceptat,expresie uzuală
+subiect:educatie-civica,civics,en,acceptat,termen englez
+subiect:educatie-civica,cultură civică,ro,acceptat,sinonim uzual
+subiect:educatie-civica,educație cetățenească,ro,acceptat,sinonim uzual
+subiect:educatie-cultura,cultură și educație,ro,acceptat,ordine inversă
+subiect:educatie-cultura,educație și artă,ro,acceptat,sinonim uzual
+subiect:energie,electricitate,ro,acceptat,termen conex uzual
+subiect:energie,energie electrică,ro,acceptat,sinonim uzual
+subiect:energie,surse de energie,ro,acceptat,expresie uzuală
+subiect:finantare-politica,campaign finance,en,acceptat,termen englez
+subiect:finantare-politica,party funding,en,acceptat,termen englez
+subiect:finantare-politica,finanțare electorală,ro,acceptat,sinonim uzual
+subiect:finantare-politica,finanțarea partidelor,ro,acceptat,sinonim uzual
+subiect:finante-publice,public spending,en,acceptat,termen englez
+subiect:finante-publice,cheltuieli publice,ro,acceptat,expresie uzuală
+subiect:finante-publice,finanțe de stat,ro,acceptat,sinonim uzual
+subiect:firme,companii private,ro,acceptat,sinonim uzual
+subiect:firme,întreprinderi,ro,acceptat,sinonim uzual
+subiect:firme,societăți comerciale,ro,acceptat,termen juridic uzual
+subiect:fiscalitate,taxes,en,acceptat,termen englez
+subiect:fiscalitate,impozite,ro,acceptat,sinonim uzual
+subiect:fiscalitate,sistem fiscal,ro,acceptat,sinonim uzual
+subiect:fiscalitate,taxe și impozite,ro,acceptat,expresie uzuală
+subiect:guvernare-democratie,good governance,en,acceptat,termen englez
+subiect:guvernare-democratie,guvernanță,ro,acceptat,sinonim uzual
+subiect:guvernare-democratie,guvernare,ro,acceptat,formă scurtă
+subiect:infrastructura-digitala,broadband,en,acceptat,termen englez
+subiect:infrastructura-digitala,bandă largă,ro,acceptat,termen conex uzual
+subiect:infrastructura-digitala,rețele de comunicații,ro,acceptat,sinonim uzual
+subiect:infrastructura-locala,infrastructură urbană,ro,acceptat,sinonim uzual
+subiect:infrastructura-locala,utilități publice,ro,acceptat,expresie uzuală
+subiect:integritate-publica,public ethics,en,acceptat,termen englez
+subiect:integritate-publica,conflict de interese,ro,acceptat,termen conex uzual
+subiect:integritate-publica,etică publică,ro,acceptat,sinonim uzual
+subiect:inteligenta-artificiala,AI policy,en,acceptat,termen englez
+subiect:inteligenta-artificiala,inteligență artificială,ro,acceptat,extindere abreviere
+subiect:inteligenta-artificiala,învățare automată,ro,acceptat,termen conex uzual
+subiect:interfete-programare,APIs,en,acceptat,abreviere engleză
+subiect:interfete-programare,API-uri,ro,acceptat,abreviere
+subiect:interfete-programare,interfață API,ro,acceptat,sinonim uzual
+subiect:invatamant,educație școlară,ro,acceptat,sinonim uzual
+subiect:invatamant,sistem educațional,ro,acceptat,sinonim uzual
+subiect:investitii-publice,capital investment,en,acceptat,termen englez
+subiect:investitii-publice,investiții de stat,ro,acceptat,sinonim uzual
+subiect:investitii-publice,proiecte de investiții,ro,acceptat,expresie uzuală
+subiect:jurnalism,jurnalism de investigație,ro,acceptat,tip frecvent
+subiect:jurnalism,ziaristică,ro,acceptat,sinonim uzual
+subiect:legea-544-2001,FOI law,en,acceptat,termen englez
+subiect:legea-544-2001,legea accesului la informații,ro,acceptat,denumire uzuală
+subiect:legea-544-2001,legea transparenței,ro,acceptat,denumire uzuală
+subiect:legislatie,laws and regulations,en,acceptat,termen englez
+subiect:legislatie,acte normative,ro,acceptat,termen juridic uzual
+subiect:legislatie,legi,ro,acceptat,sinonim uzual
+subiect:locuire,condiții de locuit,ro,acceptat,expresie uzuală
+subiect:locuire,locuințe,ro,acceptat,sinonim uzual
+subiect:media-informare,news media,en,acceptat,termen englez
+subiect:media-informare,mass-media,ro,acceptat,sinonim uzual
+subiect:media-informare,știri,ro,acceptat,termen uzual
+subiect:mediu,environment,en,acceptat,termen englez
+subiect:mediu,ecologie,ro,acceptat,sinonim uzual
+subiect:mediu,mediu înconjurător,ro,acceptat,sinonim uzual
+subiect:mediu,poluare,ro,acceptat,termen conex uzual
+subiect:mediu-energie,ecologie și energie,ro,acceptat,sinonim uzual
+subiect:migratie,immigration,en,acceptat,termen englez
+subiect:migratie,imigrare,ro,acceptat,termen conex uzual
+subiect:migratie,migrare,ro,acceptat,sinonim uzual
+subiect:migratie,refugiați,ro,acceptat,termen conex uzual
+subiect:ocupare-cariere,jobs,en,acceptat,termen englez
+subiect:ocupare-cariere,cariere profesionale,ro,acceptat,expresie uzuală
+subiect:ocupare-cariere,locuri de muncă,ro,acceptat,sinonim uzual
+subiect:paduri-arbori,deforestation,en,acceptat,termen conex englez
+subiect:paduri-arbori,forestry,en,acceptat,termen englez
+subiect:paduri-arbori,păduri,ro,acceptat,formă de plural
+subiect:paduri-arbori,silvicultură,ro,acceptat,termen conex uzual
+subiect:partide-politice,political party,en,acceptat,termen englez
+subiect:partide-politice,formațiuni politice,ro,acceptat,sinonim uzual
+subiect:partide-politice,partide,ro,acceptat,formă scurtă
+subiect:populatie,demographics,en,acceptat,termen englez
+subiect:populatie,demografie,ro,acceptat,sinonim uzual
+subiect:populatie,recensământ,ro,acceptat,termen conex uzual
+subiect:presa-independenta,free press,en,acceptat,termen englez
+subiect:presa-independenta,media independentă,ro,acceptat,sinonim uzual
+subiect:presa-independenta,presă liberă,ro,acceptat,sinonim uzual
+subiect:proceduri-judiciare,court cases,en,acceptat,termen englez
+subiect:proceduri-judiciare,dosare judiciare,ro,acceptat,sinonim uzual
+subiect:proceduri-judiciare,procese în instanță,ro,acceptat,expresie uzuală
+subiect:protectie-sociala,social welfare,en,acceptat,termen englez
+subiect:protectie-sociala,asistență socială,ro,acceptat,sinonim uzual
+subiect:protectie-sociala,incluziune socială,ro,acceptat,expresie uzuală
+subiect:reprezentanti-alesi,elected officials,en,acceptat,termen englez
+subiect:reprezentanti-alesi,aleși,ro,acceptat,formă scurtă
+subiect:reprezentanti-alesi,demnitari,ro,acceptat,sinonim uzual
+subiect:reprezentanti-alesi,parlamentari,ro,acceptat,termen uzual
+subiect:sanatate,public health,en,acceptat,termen englez
+subiect:sanatate,sănătate publică,ro,acceptat,expresie uzuală
+subiect:sanatate,sistem sanitar,ro,acceptat,sinonim uzual
+subiect:sanatate-mintala,mental wellbeing,en,acceptat,termen englez
+subiect:sanatate-mintala,sănătate psihică,ro,acceptat,sinonim uzual
+subiect:sanatate-mintala,suport psihologic,ro,acceptat,termen conex uzual
+subiect:securitate-cibernetica,cyber security,en,acceptat,grafie englezească
+subiect:securitate-cibernetica,atacuri cibernetice,ro,acceptat,termen conex uzual
+subiect:securitate-cibernetica,securitate informatică,ro,acceptat,sinonim uzual
+subiect:securitate-rezilienta,reziliență societală,ro,acceptat,expresie uzuală
+subiect:securitate-rezilienta,securitate națională,ro,acceptat,sinonim uzual
+subiect:servicii-medicale,medical care,en,acceptat,termen englez
+subiect:servicii-medicale,asistență medicală,ro,acceptat,sinonim uzual
+subiect:servicii-medicale,spitale,ro,acceptat,termen conex uzual
+subiect:situatie-sociala,social situation,en,acceptat,termen englez
+subiect:situatie-sociala,nivel de trai,ro,acceptat,expresie uzuală
+subiect:situatie-sociala,probleme sociale,ro,acceptat,sinonim uzual
+subiect:societate-civila,NGOs,en,acceptat,termen englez
+subiect:societate-civila,ONG-uri,ro,acceptat,sinonim uzual
+subiect:societate-civila,organizații neguvernamentale,ro,acceptat,extindere abreviere
+subiect:societate-digitala,era digitală,ro,acceptat,expresie uzuală
+subiect:societate-digitala,lumea digitală,ro,acceptat,sinonim uzual
+subiect:sondaje,public opinion,en,acceptat,termen englez
+subiect:sondaje,surveys,en,acceptat,termen englez
+subiect:sondaje,barometru de opinie,ro,acceptat,sinonim uzual
+subiect:sondaje,studii de opinie,ro,acceptat,sinonim uzual
+subiect:statistica,statistical data,en,acceptat,termen englez
+subiect:statistica,date statistice,ro,acceptat,sinonim uzual
+subiect:statistica,indicatori statistici,ro,acceptat,expresie uzuală
+subiect:tehnologia-informatiei,ICT,en,acceptat,abreviere engleză
+subiect:tehnologia-informatiei,informatică,ro,acceptat,sinonim uzual
+subiect:tehnologia-informatiei,IT,ro,respins,"abreviere; respins 2026-12-05: neutilizabil, sub 3 litere sau doar cuvinte de legătură"
+subiect:violenta-gen,domestic violence,en,acceptat,termen englez
+subiect:violenta-gen,violență domestică,ro,acceptat,sinonim uzual
+subiect:violenta-gen,violență împotriva femeilor,ro,acceptat,expresie uzuală
+subiect:violenta-gen,violență în familie,ro,acceptat,expresie uzuală
+subiect:voluntariat,volunteer,en,acceptat,termen englez
+subiect:voluntariat,muncă voluntară,ro,acceptat,sinonim uzual
+subiect:voluntariat,voluntari,ro,acceptat,termen conex uzual
+subiect:vot,vote,en,acceptat,termen englez
+subiect:vot,secții de votare,ro,acceptat,expresie uzuală
+subiect:vot,votare,ro,acceptat,sinonim uzual
+tehnologie:ai,LLM,en,acceptat,abreviere engleză
+tehnologie:ai,machine learning,en,acceptat,termen englez
+tehnologie:ai,IA,ro,respins,"abreviere; respins 2026-12-05: neutilizabil, sub 3 litere sau doar cuvinte de legătură"
+tehnologie:aplicatie-mobila,mobile app,en,acceptat,termen englez
+tehnologie:aplicatie-mobila,aplicație pentru telefon,ro,acceptat,sinonim uzual
+tehnologie:aplicatie-mobila,app mobil,ro,acceptat,termen uzual
+tehnologie:mcp,Model Context Protocol,en,acceptat,extindere abreviere
+tehnologie:mcp,conector MCP,ro,acceptat,expresie uzuală
+tehnologie:mcp,protocol MCP,ro,acceptat,sinonim uzual
+tehnologie:retea-de-senzori,IoT sensors,en,acceptat,termen englez
+tehnologie:retea-de-senzori,senzori,ro,acceptat,sinonim uzual
+tehnologie:retea-de-senzori,stații de măsurare,ro,acceptat,sinonim uzual
+variabila:alegatori-inscrisi,registered voters,en,acceptat,termen englez
+variabila:alegatori-inscrisi,corp electoral,ro,acceptat,sinonim uzual
+variabila:alegatori-inscrisi,număr de alegători,ro,acceptat,sinonim uzual
+variabila:alegatori-lista-permanenta,permanent electoral roll,en,acceptat,termen englez
+variabila:alegatori-lista-permanenta,înscriși în LEP,ro,acceptat,abreviere
+variabila:alegatori-lista-permanenta,lista electorală permanentă,ro,acceptat,extindere abreviere
+variabila:alegatori-prezenti,number of voters,en,acceptat,termen englez
+variabila:alegatori-prezenti,număr de votanți,ro,acceptat,sinonim uzual
+variabila:alegatori-prezenti,votanți,ro,acceptat,sinonim uzual
+variabila:autoritate-contractanta,contracting authority,en,acceptat,termen englez
+variabila:autoritate-contractanta,achizitor public,ro,acceptat,sinonim uzual
+variabila:autoritate-contractanta,instituția contractantă,ro,acceptat,sinonim uzual
+variabila:beneficiar-fonduri-publice,public funds recipient,en,acceptat,termen englez
+variabila:beneficiar-fonduri-publice,beneficiar de finanțare publică,ro,acceptat,sinonim uzual
+variabila:beneficiar-fonduri-publice,destinatar al fondurilor,ro,acceptat,sinonim uzual
+variabila:capitaluri-proprii,equity,en,acceptat,termen englez
+variabila:capitaluri-proprii,fonduri proprii,ro,acceptat,sinonim uzual
+variabila:casatorii,marriages,en,acceptat,termen englez
+variabila:casatorii,mariaje,ro,acceptat,sinonim uzual
+variabila:casatorii,număr de căsătorii,ro,acceptat,sinonim uzual
+variabila:cifra-afaceri,revenue,en,acceptat,termen englez
+variabila:cifra-afaceri,turnover,en,acceptat,termen englez
+variabila:cifra-afaceri,volumul afacerilor,ro,acceptat,sinonim uzual
+variabila:co2,carbon dioxide,en,acceptat,termen englez
+variabila:co2,dioxid de carbon,ro,acceptat,extindere formulă
+variabila:cod-caen,NACE code,en,acceptat,echivalent european
+variabila:cod-caen,CAEN,ro,acceptat,abreviere
+variabila:cod-caen,cod activitate economică,ro,acceptat,sinonim uzual
+variabila:coordonate-geografice,latitude longitude,en,acceptat,termen englez
+variabila:coordonate-geografice,coordonate GPS,ro,acceptat,sinonim uzual
+variabila:coordonate-geografice,latitudine și longitudine,ro,acceptat,extindere denumire
+variabila:cpv,common procurement vocabulary,en,acceptat,extindere abreviere
+variabila:cpv,vocabular comun achiziții,ro,acceptat,extindere abreviere
+variabila:cui,tax ID,en,acceptat,termen englez
+variabila:cui,cod fiscal,ro,acceptat,sinonim uzual
+variabila:cui,cod unic de identificare,ro,acceptat,extindere abreviere
+variabila:datorii,total debt,en,acceptat,termen englez
+variabila:datorii,obligații totale,ro,acceptat,sinonim uzual
+variabila:datorii,total datorii,ro,acceptat,sinonim uzual
+variabila:deficit-bugetar,budget deficit,en,acceptat,termen englez
+variabila:deficit-bugetar,deficit de buget,ro,acceptat,sinonim uzual
+variabila:deficit-bugetar,deficit public,ro,acceptat,sinonim uzual
+variabila:divorturi,divorces,en,acceptat,termen englez
+variabila:divorturi,desfacerea căsătoriei,ro,acceptat,sinonim uzual
+variabila:divorturi,număr de divorțuri,ro,acceptat,sinonim uzual
+variabila:donatie-partid,party donation,en,acceptat,termen englez
+variabila:donatie-partid,contribuție la partid,ro,acceptat,sinonim uzual
+variabila:donatie-partid,donație politică,ro,acceptat,sinonim uzual
+variabila:grup-politic,parliamentary group,en,acceptat,termen englez
+variabila:grup-politic,formațiune parlamentară,ro,acceptat,sinonim uzual
+variabila:grup-politic,grup parlamentar,ro,acceptat,sinonim uzual
+variabila:grupa-de-varsta,age group,en,acceptat,termen englez
+variabila:grupa-de-varsta,categorie de vârstă,ro,acceptat,sinonim uzual
+variabila:grupa-de-varsta,clasă de vârstă,ro,acceptat,sinonim uzual
+variabila:judet,county,en,acceptat,termen englez
+variabila:judet,cod județ,ro,acceptat,sinonim uzual
+variabila:judet,denumire județ,ro,acceptat,sinonim uzual
+variabila:localitate,locality,en,acceptat,termen englez
+variabila:localitate,nume localitate,ro,acceptat,sinonim uzual
+variabila:localitate,oraș sau comună,ro,acceptat,expresie uzuală
+variabila:locuinte,housing stock,en,acceptat,termen englez
+variabila:locuinte,fond de locuințe,ro,acceptat,sinonim uzual
+variabila:locuinte,număr de locuințe,ro,acceptat,sinonim uzual
+variabila:lungime-drumuri,road length,en,acceptat,termen englez
+variabila:lungime-drumuri,drumuri publice,ro,acceptat,expresie uzuală
+variabila:lungime-drumuri,rețea rutieră,ro,acceptat,sinonim uzual
+variabila:numar-salariati,number of employees,en,acceptat,termen englez
+variabila:numar-salariati,număr de angajați,ro,acceptat,sinonim uzual
+variabila:numar-salariati,personal angajat,ro,acceptat,sinonim uzual
+variabila:partid-politic,party affiliation,en,acceptat,termen englez
+variabila:partid-politic,afiliere politică,ro,acceptat,sinonim uzual
+variabila:partid-politic,apartenență politică,ro,acceptat,sinonim uzual
+variabila:perioada-de-referinta,reference year,en,acceptat,termen englez
+variabila:perioada-de-referinta,anul de referință,ro,acceptat,sinonim uzual
+variabila:perioada-de-referinta,perioadă de raportare,ro,acceptat,sinonim uzual
+variabila:pm10,PM10 particles,en,acceptat,termen englez
+variabila:pm10,particule PM10,ro,acceptat,sinonim uzual
+variabila:pm10,pulberi PM10,ro,acceptat,sinonim uzual
+variabila:pm25,PM2.5,en,acceptat,grafie englezească
+variabila:pm25,particule fine,ro,acceptat,expresie uzuală
+variabila:pm25,"particule PM2,5",ro,acceptat,sinonim uzual
+variabila:populatie,population count,en,acceptat,termen englez
+variabila:populatie,locuitori,ro,acceptat,sinonim uzual
+variabila:populatie,număr de locuitori,ro,acceptat,sinonim uzual
+variabila:presiune-atmosferica,barometric pressure,en,acceptat,termen englez
+variabila:presiune-atmosferica,presiune barometrică,ro,acceptat,sinonim uzual
+variabila:presiune-atmosferica,presiunea aerului,ro,acceptat,sinonim uzual
+variabila:profit-net,net profit,en,acceptat,termen englez
+variabila:profit-net,profit după impozitare,ro,acceptat,sinonim uzual
+variabila:profit-net,rezultat net,ro,acceptat,sinonim uzual
+variabila:rata-prezenta,voter turnout,en,acceptat,termen englez
+variabila:rata-prezenta,participare la vot,ro,acceptat,sinonim uzual
+variabila:rata-prezenta,prezență la vot,ro,acceptat,sinonim uzual
+variabila:sex,gender,en,acceptat,termen englez
+variabila:sex,bărbați și femei,ro,acceptat,expresie uzuală
+variabila:siruta,cod UAT,ro,acceptat,sinonim uzual
+variabila:studenti,university students,en,acceptat,termen englez
+variabila:studenti,populație studențească,ro,acceptat,sinonim uzual
+variabila:studenti,studenți înmatriculați,ro,acceptat,sinonim uzual
+variabila:subventie-partid,party subsidy,en,acceptat,termen englez
+variabila:subventie-partid,subvenția partidelor,ro,acceptat,sinonim uzual
+variabila:subventie-partid,subvenție de la buget,ro,acceptat,expresie uzuală
+variabila:temperatura-aer,air temperature,en,acceptat,termen englez
+variabila:temperatura-aer,temperatură atmosferică,ro,acceptat,sinonim uzual
+variabila:temperatura-aer,temperatură exterioară,ro,acceptat,sinonim uzual
+variabila:uat,administrative unit,en,acceptat,termen englez
+variabila:uat,"comună, oraș sau municipiu",ro,acceptat,expresie uzuală
+variabila:uat,unitate administrativ-teritorială,ro,acceptat,extindere abreviere
+variabila:umiditate-relativa,relative humidity,en,acceptat,termen englez
+variabila:umiditate-relativa,umiditate atmosferică,ro,acceptat,sinonim uzual
+variabila:umiditate-relativa,umiditatea aerului,ro,acceptat,sinonim uzual
+variabila:valoare-achizitie-directa,direct purchase value,en,acceptat,termen englez
+variabila:valoare-achizitie-directa,suma achiziției directe,ro,acceptat,sinonim uzual
+variabila:valoare-achizitie-directa,valoare contract direct,ro,acceptat,sinonim uzual
+variabila:viteza-vantului,wind speed,en,acceptat,termen englez
+variabila:viteza-vantului,intensitatea vântului,ro,acceptat,sinonim uzual
+variabila:viteza-vantului,puterea vântului,ro,acceptat,sinonim uzual
+variabila:voturi-abtinere,abstentions,en,acceptat,termen englez
+variabila:voturi-abtinere,număr de abțineri,ro,acceptat,sinonim uzual
+variabila:voturi-abtinere,voturi de abținere,ro,acceptat,sinonim uzual
+variabila:voturi-impotriva,votes against,en,acceptat,termen englez
+variabila:voturi-impotriva,număr de voturi contra,ro,acceptat,sinonim uzual
+variabila:voturi-impotriva,voturi contra,ro,acceptat,sinonim uzual
+variabila:voturi-nule,spoiled ballots,en,acceptat,termen englez
+variabila:voturi-nule,buletine nule,ro,acceptat,sinonim uzual
+variabila:voturi-nule,voturi anulate,ro,acceptat,sinonim uzual
+variabila:voturi-pentru,votes in favour,en,acceptat,termen englez
+variabila:voturi-pentru,număr de voturi pentru,ro,acceptat,sinonim uzual
+variabila:voturi-pentru,voturi favorabile,ro,acceptat,sinonim uzual
+variabila:voturi-valide,valid votes,en,acceptat,termen englez
+variabila:voturi-valide,voturi valabile,ro,acceptat,sinonim uzual

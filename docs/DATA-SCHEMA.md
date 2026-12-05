@@ -47,6 +47,9 @@ and in the `pachet.json` of an overlay (`headers`). No Python constant repeats t
 | `data/taxonomy-v2/mapari-externe.csv` | a person | [mapari-externe.csv](#mapari-externecsv) |
 | `data/taxonomy-v2/colectare-interzisa.csv` | a person | [colectare-interzisa.csv](#colectare-interzisacsv) |
 | `data/taxonomy-v2/furnizori.csv` | a person | [furnizori.csv](#furnizoricsv) |
+| `data/taxonomy-v2/integrare/intrebari.csv`, `data/taxonomy-v2/ina-alias.csv` | a person | [intrebari.csv](#intrebaricsv), [ina-alias.csv](#ina-aliascsv) |
+| `data/taxonomy-v2/judete.csv` | a copy of `core-assets` | [judete.csv](#judetecsv) |
+| `site/ina/index.json` | `build.py --with-ina` | [Baby INA index](#baby-ina-index-siteinaindexjson) |
 | `data/taxonomy-v2/setari.json`, `schema.json`, `versiuni.json`, `manifest.json`, `catalogue.json` and the history files | a person, or `validate.py --export` | [Settings, contract and history](#settings-contract-and-history) |
 | `data/taxonomy-v2/integrare/` | `integrare.py` and a person | [Integration overlay](#integration-overlay-integrare) |
 | `data/taxonomy-v2/observatii/` | `profile.py`, `search.py`, `review.py` | [Observations](#observations-observatii) |
@@ -654,6 +657,7 @@ same as the package: every classification is a proposal.
 | `propuneri-vocabular.csv` | `integrare.py --write` | The proposed concepts and areas; see below. |
 | `modificari.csv` | a person | The change log; see below. |
 | `fise-date.csv` | a person | The data-set cards; see `fise-date.csv` below. |
+| `intrebari.csv` | a person | The example questions of Baby INA; see `intrebari.csv` below. |
 | `reconciliere.csv` | a person | The reconciliation of the review queue; see below. |
 | `catalogue.json` | `validate.py --root … --export` | The JSON export of the overlay. |
 
@@ -1667,6 +1671,80 @@ It belongs to the package, like `inventar-concepte.json`: the build reads it fro
 The build applies a row only when `stare` is `acceptat` (`provider_table`). A name without an accepted row stays a provider of its own on `/date/furnizori/`, with an unknown type (group „Neclasificat”).
 `validate.py` reports as errors: a missing or unknown column, a name twice, a `furnizor` id that is not kebab-case, a code outside the lists, an empty `nume`, one `furnizor` with two `nume`, two `nume_scurt` or two `tip` values, and an accepted row without `tip`.
 A name of `relatii.csv` without a row, and a row whose name is not in `relatii.csv`, are warnings. The file is not a tab of the Google Sheet and the review interface has no form for it: the owner accepts rows in bulk, in the file.
+
+### intrebari.csv
+
+`data/taxonomy-v2/integrare/intrebari.csv` holds the example questions of Baby INA (spec: `docs/specs/baby-ina.md`, section 5.2). A person edits it; it is not a tab of the Google Sheet.
+An example question is a question that an entry can answer. The index gives it to the entry as reviewed text. `pachet.json` declares the file (`local_files`, `headers`), as it declares `fise-date.csv`.
+The file has a header and no row until the drafts of the build are made. `scripts/common.py` holds the constants (`QUESTION_COLS`, `INA_STATES`, `INA_LANGS`, `QUESTION_SOURCES`) and the loader `load_questions`; `scripts/ina_index.py` holds the checks (`question_problems`).
+
+| Column | Meaning |
+| --- | --- |
+| `id` | `Q001`, `Q002`, … Unique. Never reused. |
+| `slug` | The entry. A `slug` of `intrari.csv`. |
+| `intrebare` | One question, at most 200 characters, with no personal data. |
+| `limba` | `ro` or `en`. |
+| `stare` | `propus`, `acceptat` or `respins`. Only the owner sets `acceptat`. The index takes only `acceptat` rows. |
+| `sursa` | `editor`, `model` (drafted by a model) or `jurnal` (taken from the call log by a person). |
+| `nota` | Free text for editors. Not published. |
+
+`validate.py` reports as errors: a missing or unknown column; an unknown `slug`; an `id` that is badly formed or twice; an empty `intrebare` or one over 200 characters; a `limba` or `stare` outside the list; the same question twice for one `slug` (the check folds case, accents and punctuation).
+Warnings: an `acceptat` question of an `ascuns` entry (the index drops it); an `acceptat` question that folds to the same text as a question of `ina/eval/questions.json` (the evaluation must stay independent).
+
+### ina-alias.csv
+
+`data/taxonomy-v2/ina-alias.csv` holds the aliases of Baby INA: other phrases for a topic, a variable group or a provider. A person edits it. It belongs to the package, like `furnizori.csv`: the build reads it from the folder above the data root.
+`alternative_ro` of `concepte.csv` stays as it is; the index reads it as accepted aliases of the concept. The file has a header and no row until the drafts of the build are made.
+`scripts/common.py` holds the constants (`ALIAS_COLS`, `ALIAS_MAX_WORDS`) and the loader `load_aliases`; `scripts/ina_index.py` holds the checks (`alias_problems`).
+
+| Column | Meaning |
+| --- | --- |
+| `tinta` | The target: a concept id of `concepte.csv`, `variabila:<id>` for a group of `inventar-concepte.json`, or `furnizor:<id>` for a `furnizor` of `furnizori.csv`. |
+| `alias` | A phrase of 1 to 6 words. |
+| `limba` | `ro` or `en`. |
+| `stare` | `propus`, `acceptat` or `respins`. Only the owner sets `acceptat`. The index takes only `acceptat` rows. |
+| `nota` | Free text for editors. Not published. |
+
+`validate.py` reports as errors: a missing or unknown column; a `tinta` that does not exist; an empty `alias` or one over six words; a `limba` or `stare` outside the list; the same folded alias `acceptat` for two targets of the same kind (concept, `variabila` or `furnizor`).
+Warning: an `acceptat` alias that is equal to a label that already exists (a label or alternative of a concept, the label of a group, the name or short name of a provider).
+
+### judete.csv
+
+`data/taxonomy-v2/judete.csv` is the list of the 42 counties (the 41 counties and the municipality of București). It is an exact copy, not edited here, of `data/geo/judete.csv` of the sibling project `core-assets`, which leads for places.
+Copied from `core-assets` commit `961c4ff` (`961c4ff48278046536b799b846dfd771aaa16fd0`, 2026-11-06, „Add official SIRUTA and RPL data and a GOV2 project map”), file `data/geo/judete.csv`, on 2026-12-04.
+Columns: `cod`, `nume`, `nume_ascii`, `siruta`, `resedinta`, `regiune`, `nuts3`. Baby INA reads only `cod` and `nume` (`common.COUNTY_COLUMNS`; `load_counties`). To refresh the copy, copy the new file whole and change this record.
+`validate.py` reports as errors: a row count other than 42, a duplicate `cod` or `nume`, and a missing column `cod` or `nume`. It also reports a missing file when the root has `intrebari.csv` or `ina-alias.csv`; a root without those two files stays silent.
+
+### Baby INA index (`site/ina/index.json`)
+
+`python3 scripts/build.py --with-inventory --with-ina` writes `site/ina/index.json` (contract `baby-ina-index/1`; spec `docs/specs/baby-ina.md`, sections 5.1, 5.3 and 6.3). Git ignores the file. The option needs a v2 root and `--with-inventory`
+(the index reads the inventory projections for the field names of the variable groups). `scripts/ina_index.py` writes it. It adds no second reader for a file: it uses `public_catalogue`, `load_cards` (through the built items), `provider_table`,
+`load_questions`, `load_aliases`, `load_counties` and `inventory_site.group_hits`, and takes `status`, `score`, `since` and `updated` from the built items (`common.status_of`, `score` and `since` of `build.py`).
+
+`--reference-date YYYY-MM-DD` fixes the date that every age-dependent value uses (status, score, `stale`, the age of an entry) for the site and for the index in the same build. The default is the UTC day of the build, the same day as `generated` and as the `generated` of `data.json` (one clock reading for the build);
+it is the one field that the clock sets. Two builds from the same files and the same reference date give the same bytes except `generated`.
+
+The index holds accepted facts only: entries with `clasificare_stare` `acceptat` (the index build checks it, so a `propus` entry of a draft root never reaches it, and a hidden entry does not either), accepted cards, accepted `date_din` relations that map to an accepted provider of `furnizori.csv`, confirmed selectors of reviewed groups, and accepted aliases and example questions.
+The labels, codes and declared alternatives of the vocabulary come from `concepte.csv`, whatever its `statut` (all concepts are `propus` at present), as the site lists them: every id that an entry carries resolves, a retired concept too. A concept, area, group or provider appears in `vocabulary` when an entry uses it (a broader concept or parent area, also when none uses it).
+
+| Key | Content |
+| --- | --- |
+| `contract`, `generation`, `generated`, `checked`, `catalogue`, `licence` | The contract name; the first 12 hex digits of the SHA-256 of the index without `generated` and `generation` (keys sorted, compact separators, literal Unicode, UTF-8); the day of the build; the newest `checked` of the entries; the catalogue address; `{id, text, url}` of the licence (spec section 12). |
+| `entries[]` | One object for each public entry, sorted by `slug`: `slug`, `kind`, `name`, `tagline`, `description`, `url`, `page`, `status`, `since`, `updated`, `score`, `checked`, `descSrc`, the lists `subjects`, `topics`, `purposes`, `capabilities`, `formats`, `technologies`, `institutions` (concept ids), `coverageLevel`, `areas`, `dataDetail`, `dataRelation`, `providers` (`{id, name}`), `datasets` (the accepted cards, as in `data.json`), `variables` (`{id, fields}`), `access`, `questions` (`{text, lang}`) and `keywords` (the inventory keywords, or an empty string). |
+| `vocabulary.topics[]` | `id`, `scheme`, `labelRo`, `labelEn`, `aliases` (`{text, lang}`), `broader`, `entries` (the count of entries that carry the concept in a list above). |
+| `vocabulary.variables[]` | `id`, `label`, `definition`, `category`, `family`, `ambiguities`, `aliases`, `entries`. Reviewed groups that reach at least one entry. |
+| `vocabulary.providers[]` | `id`, `name`, `short`, `type`, `aliases`, `entries`. Accepted providers that at least one entry has. |
+| `vocabulary.accessKinds[]` | `code`, `labelRo`, `labelEn`, `entries`: the codes of the list `acces_set` of `valori.csv`, in file order, and then `mcp`. |
+| `vocabulary.areas[]` | `id`, `label`, `type`, `parent`: the areas that an entry uses, and their parents. The label is in Romanian, the only language that `arii.csv` has. |
+| `vocabulary.counties[]` | `code`, `name`, from `judete.csv`. |
+
+An item of `access` is the access recipe (spec section 6.3): `kind` (`web`, `fisier`, `api`, `api-cheie`, `la-cerere` or `mcp`), `url`, `dataset` (the card id, or an empty string), `label`, `basis` (`declarat`, `observat`, `editorial` or `legatura`), `automatedAccess`
+(`permis`, `interzis` or `necunoscut`), `reason`, `restriction` and `checked`. The sources, in this order: each accepted card (one item for each access code; the `baza` and `verificat_la` of the card; an empty card `baza` reads `editorial`; an empty address stays empty);
+each typed link of the roles `api`, `mcp` and `date` (basis `legatura`; `date` is the kind `fisier`; `checked` is empty because nobody tested the link); the `url` of the entry as `web` (basis `legatura`, `checked` of the entry). A link or web item (it has no card) is dropped when an earlier item has the same kind and the same nonempty address. A card item stays: the key of a card item is the kind, the address and the card id, so that two accepted cards with one address keep both items.
+`interzis` comes first: the host of the item, else the host of the entry, matches the list of the data root (`colectare-interzisa.csv` in the package folder; a root without the file uses the list of the repository); `reason` is the `motiv` of the list and `restriction` is `{host, date}` of the row (the entry host for an external file of a listed entry). `permis` needs a nonempty address and an accepted card that states `api` or `fisier`.
+Every other item is `necunoscut`; its `reason` is empty and its `restriction` is `null`. An address that looks like documentation (`docs`, `openapi`, `swagger`, `redoc` in its path or host) gets the label suffix „, documentație”. No address is built from it.
+
+The tests are in `scripts/test_ina.py` (offline; a temporary package from `scripts/ina_fixture.py`, which gives `build_index` to the tests of the tool layer).
 
 ### Cross-project data finder preview
 

@@ -64,7 +64,7 @@ Cuvintele de legătură și cuvintele de întrebare („care”, „cât”, „
 
 **Ordinea.** Relevanța este scorul BM25 plus bonusurile. La egalitate: o intrare activă înaintea uneia arhivate sau offline, apoi scorul din catalog, apoi numele scurt (slug).
 
-**Pragurile.** Sub un prag minim, răspunsul este `no_match`: catalogul nu are o intrare potrivită. O intrare mult mai slabă decât cea mai bună este scoasă din listă.
+**Pragurile.** Sub pragul minim, răspunsul este `no_match`. Căutarea nu a găsit o potrivire suficient de sigură. O intrare mult mai slabă decât cea mai bună este scoasă din listă.
 
 **Motivul.** Fiecare rezultat are câmpul `why`: temele, variabilele, furnizorii și întrebarea-exemplu potrivite, plus cele trei cuvinte cu cea mai mare greutate și câmpul în care apar.
 
@@ -94,8 +94,8 @@ Fiecare cale primește o valoare pentru accesul automat:
 
 | Valoare | Când |
 |---|---|
-| `interzis` | Gazda este pe lista catalogului de gazde care interzic accesul automat. Rețeta dă motivul și data. Asistentul nu are voie să ceară adresa; îi dă omului linkul. |
-| `permis` | O fișă acceptată declară un API deschis (fără cheie) sau un fișier, iar gazda nu este pe listă. |
+| `interzis` | Gazda adresei sau gazda principală a proiectului apare pe lista de interdicții. Rețeta numește gazda, motivul și data. Asistentul îi dă persoanei linkul. |
+| `permis` | O fișă acceptată dă adresa unui API deschis sau a unui fișier. Ambele gazde trec verificarea. |
 | `necunoscut` | Orice alt caz. Pentru un API cu cheie, un avertisment spune că omul are nevoie de o cheie de la proiect. |
 
 Felurile de acces sunt codurile listei `acces_set` din `valori.csv` (`web`, `fisier`, `api`, `api-cheie`, `la-cerere`), plus `mcp`.
@@ -107,7 +107,7 @@ Baby INA nu testează nicio adresă. Rețeta spune ce a înregistrat catalogul �
 
 | Situația | Răspunsul |
 |---|---|
-| Nicio intrare peste prag | `no_match`. Asistentul spune că nu există un proiect și nu inventează unul. |
+| Nicio intrare peste prag | `no_match`. Asistentul spune că nu a găsit în catalog un proiect potrivit pentru cerere. |
 | O întrebare largă (multe potriviri, cel mult două cuvinte cu sens, de exemplu „buget”) | `ok`, cu avertismentul `broad_question` și cu cele mai frecvente teme ca filtre gata de folosit. |
 | Argumente greșite sau prea mari (o întrebare de peste 500 de caractere) | `error` / `invalid_input`. |
 | O intrare necunoscută sau ascunsă | `error` / `unknown_slug`. Mesajul este același pentru ambele. |
@@ -129,7 +129,7 @@ Baby INA nu testează nicio adresă. Rețeta spune ce a înregistrat catalogul �
 - **Puține sinonime.** Oamenii spun „abandon școlar”; catalogul spune `invatamant`. Calitatea depinde de sinonimele și de întrebările-exemplu pe care editorul le acceptă.
 - **Fără acoperire pe județe și pe localități** (secțiunea 5).
 - **Puține căi de acces înregistrate.** Unele proiecte au un API pe care catalogul nu l-a marcat încă.
-- **Un set de test mic.** Setul are 51 de întrebări, scrise de autorul specificației. Cifrele lui sunt o bază de comparație, nu o dovadă de calitate pentru întrebări reale.
+- **Un set de test mic.** Setul inițial are 50 de întrebări, scrise de autorul specificației. Rezultatele permit compararea versiunilor. Întrebările utilizatorilor se evaluează separat.
 
 ## 10. Ce nu intră în versiunea 1
 
