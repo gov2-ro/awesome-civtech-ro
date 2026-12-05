@@ -34,7 +34,7 @@ Field-level meaning is thinner than group-level meaning. Source-declared field d
 
 ## 2. Coverage before and after
 
-The 192 projects and resources of the catalogue (the finder lists the 141 that are in scope):
+The 192 projects and resources of the catalogue (the finder lists the 140 that are in scope):
 
 | Measure | Baseline | Now |
 | --- | ---: | ---: |
@@ -57,7 +57,7 @@ The 192 projects and resources of the catalogue (the finder lists the 141 that a
 
 Review state, counted from the tracked files. Provider items (`camp` `surse_date`): 118 in all; deschis 10, acceptat 94, respins 11, amanat 0, tehnic 3. Variable groups: 46 in all; propus 0, revizuit 46, respins 0, amanat 0. Group members (selectors): 236 in all; propus 0, confirmat 236, exclus 0.
 
-Scope of the data finder (`/date/`): 141 of the 185 public projects and resources are in scope. An entry is in scope when it is not inactive (`offline`, `arhivat`) and its `relatie_date` is `date-publice`, `date-proprii` or `calcul`. The finder leaves out 44: 27 without data (`fara-date`), 0 not assessed (empty value), 17 inactive (counted first: an inactive entry is never counted as another reason). 7 hidden entries (`ascuns`) are in no count of this paragraph.
+Scope of the data finder (`/date/`): 140 of the 184 public projects and resources are in scope. An entry is in scope when it is not inactive (`offline`, `arhivat`) and its `relatie_date` is `date-publice`, `date-proprii` or `calcul`. The finder leaves out 44: 27 without data (`fara-date`), 0 not assessed (empty value), 17 inactive (counted first: an inactive entry is never counted as another reason). 8 hidden entries (`ascuns`) are in no count of this paragraph.
 
 Field records by evidence type now: observat-in-esantion-json 5,156, declarat-in-schema 2,300, declarat-in-cod-sursa 1,328, neprecizat-in-antet-csv 415, exemplu-in-documentatie 364, antet-tabel-html 236, declarat-in-lista-baza 171, declarat-in-metadate 68, declarat-in-tabel-documentatie 53, declarat-in-documentatie-api 48, declarat-in-lista-documentatie 40, declarat-in-text-documentatie 36, utilizat-in-cod-pagina 28.
 
@@ -86,10 +86,10 @@ All 209 catalogue entries (hidden entries included):
 | cu-surse-structurate | 87 |
 | fara-date | 27 |
 | in-afara-ariei | 17 |
-| inactiv | 19 |
+| inactiv | 20 |
 | investigat-fara-surse | 4 |
 | neevaluat | 2 |
-| neinvestigat-in-lot | 47 |
+| neinvestigat-in-lot | 46 |
 
 `in-afara-ariei` entries are organisations: the finder lists projects and resources. An organisation need not expose a dataset. Missing extraction never proves missing data.
 `fara-date`, `inactiv` and `neevaluat` are projects and resources that the finder leaves out and that have no source record. An entry with a usable source keeps `cu-surse-structurate`, and an entry whose sources failed keeps `blocat`, whatever its scope: the evidence stays in `observatii/`, and only the public output leaves the entry out.

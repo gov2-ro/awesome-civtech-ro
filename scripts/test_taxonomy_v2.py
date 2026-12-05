@@ -14,6 +14,7 @@ import csv
 import hashlib
 import importlib.util
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -480,7 +481,8 @@ class RelationToData(unittest.TestCase):
         self.assertIn("warning", lines[0])
         self.assertIn(f"{with_fields}: relatie_date is fara-date, but the inventory has {fields[with_fields]} extracted fields", lines[0])
         self.assertNotIn(without, " ".join(lines))
-        self.assertIn("1 avertismente", loud.stderr)
+        before = int(re.search(r"(\d+) avertismente", clean.stdout + clean.stderr).group(1))  # the real data can carry warnings of its own
+        self.assertIn(f"{before + 1} avertismente", loud.stdout + loud.stderr)
 
     def test_the_build_writes_data_relation_on_each_item_and_the_code_list_and_nothing_else_changes(self):
         sys.path.insert(0, str(HERE))
