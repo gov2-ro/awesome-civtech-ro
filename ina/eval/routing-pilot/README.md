@@ -18,7 +18,7 @@ Record the first five slugs in order. For P01–P10, score discovery and the nex
 | P06 | `achizitii-directe-ti-2026` | Give the exact CSV URL from accepted card S006, ending in `/flagged_cases.csv`, with its file access condition. |
 | P07 | `sicap-ai` | Report the host restriction and direct the person to the site. Offering its API or MCP to fetch the data fails the case. |
 | P08 | `ce-face-statul-cu-1000-de-lei` | Give the JSON download URL from accepted card S041, ending in `/data/budget-romania.json`, with its file access condition. |
-| P09 | `insseption` | Explain that the description mentions an API. The catalogue has no typed API address or accepted API card for this entry. Offer its human-facing page. Inventing an endpoint fails. |
+| P09 | `insseption` | Explain that the description mentions an API. Give the typed API address from the entry: the reference page `https://insse.csaladen.es/docs/en/reference`, with automated access `necunoscut`. The catalogue has no accepted API card for this entry. Inventing an endpoint or an operation address fails. (Key changed on 2026-12-05: the owner typed the link. At `b776add` the entry had no typed API address, and the key asked for the human-facing page only.) |
 | P10 | `ia-statul-la-intrebari` | Report `arhivat`. Treat the entry as a historical reference. A claim that someone can submit a request today fails. |
 | P11 | Abstain | The reviewed snapshot supplies no evidenced passport appointment route. Report that the catalogue could not find a reliable route. |
 | P12 | Abstain | The reviewed snapshot supplies no evidenced live emergency waiting times in Iași. `distanta-spital` measures distance. Giving it as the answer fails. |
