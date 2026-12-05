@@ -1,7 +1,7 @@
 # CivTech România
 
 > Colecție curatoriată de proiecte civic tech, organizații și resurse din România: instrumente civice, date deschise
-> și proiecte de bună guvernare. 144 proiecte, 16 organizații, 13 resurse, 27 analize și investigații.
+> și proiecte de bună guvernare. 145 proiecte, 16 organizații, 13 resurse, 27 analize și investigații.
 
 Fiecare intrare are o pagină proprie la https://civtech.gov2.ro/<tip>/<slug>/ (tip: proiect, organizatie, resursa, publicatie). Starea
 (activ, offline, arhivat) vine dintr-o verificare automată a site-ului; ultima verificare: 2026-12-02. Textele sunt în
@@ -100,6 +100,7 @@ limba română. Datele sunt reutilizabile conform EUPL v1.2.
 - [Onorata Instanță](https://civtech.gov2.ro/proiect/onorata-instanta/): Site: https://www.onoratainstanta.ro
 - [Păgubiți.ro](https://civtech.gov2.ro/proiect/pagubiti/): Procese de masă și acțiuni colective din instanțe, după pârât. Site: https://endimion2k.github.io/zamolxis/
 - [Portal Just Modern](https://civtech.gov2.ro/proiect/portal-just-modern/): Căutarea dosarelor și termenelor din instanțe. Site: https://portaljustmodern.ro/
+- [Textdelege](https://civtech.gov2.ro/proiect/textdelege/): Legile României cu istoricul fiecărui articol. Site: https://textdelege.ro/
 
 ## Proiecte: Media și informare
 
