@@ -3,6 +3,7 @@
 The real `integrare/fise-date.csv` has a header only. `make_root` builds a temporary package whose files are symbolic links to the real ones, except
 `integrare/`, which is a copy with the fixture rows in `fise-date.csv`. No test writes into the real data root.
 """
+import csv
 import shutil
 from pathlib import Path
 
@@ -37,5 +38,13 @@ def make_root(tmp: Path, cards: list[dict] | None = None) -> Path:
         else:
             (package / source.name).symlink_to(source.resolve())
     root = package / "integrare"
+    # The fixture owns the state of the entry of NO_FIELDS: public and not retired, whatever the real row says (the entry was hidden on 2026-12-05).
+    with (root / "intrari.csv").open(encoding="utf-8", newline="") as handle:
+        reader = csv.DictReader(handle)
+        columns, rows = reader.fieldnames, list(reader)
+    for row in rows:
+        if row["slug"] == NO_FIELDS["slug"]:
+            row.update(stare="", nota="", clasificare_stare="acceptat")
+    write_csv(root / "intrari.csv", columns, rows)
     write_csv(root / common.CARDS_FILE, CARD_COLS, FIXTURE if cards is None else cards)
     return root
