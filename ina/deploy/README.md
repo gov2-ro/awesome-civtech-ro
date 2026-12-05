@@ -2,7 +2,8 @@
 
 These files install Baby INA on the Hetzner VPS. The public address is `https://api-civtech.gov2.ro/mcp`.
 Brief: `docs/briefs/baby-ina-deploy.md` (its part B has four steps; here step 3 and step 4 are split in three, so step 5 here is the smoke check of its step 4). Spec: `docs/specs/baby-ina.md`, sections 5.6 and 7.
-Nothing here has run on the VPS yet. The owner runs every step below. Each step is marked.
+The owner runs every step below. Each step is marked. The commands need root: put `sudo` before each one.
+First install: 2026-12-05, steps 0 and 2 to 4, from the clone `~/g2-dev/awesome-civtech-ro` on the VPS.
 
 Baby INA is a separate service. It has its own user, its own folders and its own settings. It shares no process and no file with another project.
 The pattern is `tempo-ins-dump/scripts/deploy/hetzner/`. Only the shape is copied.
@@ -26,9 +27,24 @@ Layout on the VPS:
 
 ## Steps
 
+### 0. Get the files. The owner runs this.
+
+The catalogue site stays on GitHub Pages. Only this service runs on the VPS. The VPS needs a clone of this repository as the source of the files:
+
+```sh
+git clone https://github.com/gov2-ro/awesome-civtech-ro.git
+cd awesome-civtech-ro
+curl -sI https://civtech.gov2.ro/ina/index.json | head -1     # must say 200: the service does not start without the index
+ss -ltnp | grep 8771                                          # must print nothing: the port is free
+```
+
+The service does not run from the clone. `deploy.sh` copies four files to `/opt/baby-ina/app/`. The VPS needs no build, no data and no key.
+You can do step 1 before or after steps 2 to 4.
+
 ### 1. DNS and tunnel route. The owner runs this.
 
-1. Create the DNS name `api-civtech.gov2.ro` as a route of the existing tunnel: `cloudflared tunnel route dns <TUNNEL> api-civtech.gov2.ro`.
+1. Create the DNS name `api-civtech.gov2.ro` as a route of the existing tunnel: `cloudflared tunnel route dns <TUNNEL> api-civtech.gov2.ro` (`cloudflared tunnel list` gives the name). The command creates the DNS record in Cloudflare.
+   If the dashboard manages the tunnel (no `ingress:` list in `/etc/cloudflared/config.yml`), add a public hostname there instead: subdomain `api-civtech`, domain `gov2.ro`, service `http://127.0.0.1:8771`. Then skip item 2.
 2. Add the two lines of `cloudflared-ingress.yml` to the ingress list of `/etc/cloudflared/config.yml`. Put them before the last rule `http_status:404`.
 3. Do not change any other host name or any other rule. Restart `cloudflared` only after the owner checks the file.
 
@@ -85,6 +101,21 @@ curl -s -o /dev/null -w '%{http_code}\n' -H 'Host: other.example' http://127.0.0
 ### 6. Add the server to clients. The owner runs this.
 
 Add the server to one desktop client and to one web client. Ask three questions of the evaluation set.
+
+## Update
+
+- A change of the catalogue needs no step. The server gets the new index by itself, at most `INA_INDEX_REFRESH_S` after the site deploy.
+- A change of the server code: in the clone, `git checkout main && git pull`, then `sudo bash ina/deploy/deploy.sh`.
+
+## Problems seen
+
+| Sign | Cause | Action |
+|---|---|---|
+| `useradd: Permission denied` | The command ran without root. | Put `sudo` before the command. |
+| `smoke: GET /mcp gave 000` | The service did not start. | Read `sudo journalctl -u baby-ina -n 40 --no-pager`. The journal needs root. |
+| `No valid index: the URL failed (HTTP 403)` | The index host (Cloudflare) refuses a request with no client name. Versions before v0.95.1 sent none. | Update the clone and run `deploy.sh` again. |
+| `No valid index`, with HTTP 404 or a redirect | The site did not publish `ina/index.json`, or `INA_INDEX` is not the final address. | Check the `curl` command of step 0. |
+| `error: pathspec ... did not match` after a merge | GitHub deleted the merged branch. | Use `main`. |
 
 ## Settings
 
