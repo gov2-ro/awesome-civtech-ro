@@ -9,6 +9,7 @@ The spec is `docs/specs/baby-ina.md`.
 | `ina/tools.py`, `ina/messages.py` | The tool layer. Standard library only. |
 | `ina/server.py` | The MCP server. Two adapters: stdio and Streamable HTTP. |
 | `ina/check_server.py` | The smoke check of both adapters. |
+| `ina/deploy/` | The files for the VPS: unit, settings example, tunnel lines, `deploy.sh` and the steps. |
 
 ## Build a local index
 
@@ -49,6 +50,7 @@ The server reads these environment variables at start. An invalid value stops th
 | `INA_INDEX` | `https://civtech.gov2.ro/ina/index.json` | Path or URL (`http://` or `https://`) of the index. The server requests this address and no other. It does not follow a redirect. |
 | `INA_INDEX_REFRESH_S` | `600` | Seconds between refresh requests. URL only. |
 | `INA_CACHE_DIR` | none | Folder for the last good copy `index.json`. The server uses it at start when the URL fails. |
+| `INA_INDEX_MAX_AGE_S` | `86400` | The longest time in seconds since the last successful check of the index during which the server answers. URL only. A path has no bound. |
 | `INA_ALLOWED_HOSTS` | none | Comma-separated `Host` values, for example `api.example.org` or `127.0.0.1:8765`. Exact names; no wildcard. `--http` refuses to start without it. |
 | `INA_ALLOWED_ORIGINS` | none | Comma-separated `Origin` values, for example `https://app.example.org`. Exact names; no wildcard. A request with another `Origin` gets 403. A request with no `Origin` is allowed. |
 | `INA_MAX_BODY_BYTES` | `65536` | Request body limit (HTTP). A larger body gets 413. |
@@ -68,14 +70,24 @@ A call over a rate limit gets the envelope with `status: error` and `reason: bus
 - With `INA_CACHE_DIR`, the server writes each new valid index to `index.json` there (a temporary file, then a rename).
   A damaged cache file is detected and ignored.
 
+### Age bound
+
+A successful check is a valid index with status 200, or a 304 for the current copy.
+When the last successful check is older than `INA_INDEX_MAX_AGE_S`, each tool call returns `status: error` and `reason: busy`, with one `retry` item.
+It gives no search result and no entry. The refresh keeps running. The server answers again after the next successful check.
+With `INA_CACHE_DIR`, the server saves the time of each check in `index.checked`, beside `index.json` (a temporary file, then a rename).
+A restart keeps the age. A cached copy that is older than the bound, or that has no readable time, does not start the server when the URL fails.
+The process log has one line when the server enters this state and one when it leaves it.
+The reason: an author can ask for `ascuns`. Without the bound, a hidden entry stays served through an outage of the index address.
+
 ### Client address and rate limit
 
-The HTTP adapter limits each client by the address of the connection. Behind a proxy on the same machine, uvicorn reads `X-Forwarded-For`.
-The server keeps a salted hash of the address in memory, for the limit only. It never writes the address to a file or to a log.
-The access log of uvicorn is off.
-The key of each client is the address of the connection. Uvicorn trusts `X-Forwarded-For` only from a proxy on 127.0.0.1.
-A proxy on `::1` or on another machine puts all clients in one key, and they share one limit.
-The deployment must set the address of the trusted proxy (the uvicorn option `--forwarded-allow-ips`).
+The HTTP adapter limits each client by the address of the connection. The server keeps a salted hash of the address in memory, for the limit only.
+It never writes the address to a file or to a log. The access log of uvicorn is off.
+The server starts uvicorn with its defaults. Uvicorn trusts `X-Forwarded-For` from the addresses in the environment variable `FORWARDED_ALLOW_IPS`
+(default `127.0.0.1,::1`). For such a request it takes the client address from the right-most entry that is not a trusted address.
+Behind a proxy on the same machine, no setting is necessary. A proxy on another machine puts all clients in one key, unless `FORWARDED_ALLOW_IPS` names it.
+`ina/deploy/baby-ina.service` sets `FORWARDED_ALLOW_IPS=127.0.0.1`. Details: `ina/deploy/README.md`.
 
 ## Add the server to a desktop client (stdio)
 
@@ -111,7 +123,7 @@ It compares the envelope in `structuredContent` with the envelope in the text. I
 Over HTTP it checks the `busy` answer, GET (405), a wrong `Host` (421), a wrong `Origin` (403) and a body over the limit (413).
 It prints one line for each check and a total. It exits with 1 when a check fails. It makes no request except to `127.0.0.1`.
 
-The unit tests of the server need no `mcp` package: `python3 scripts/test_ina_server.py`.
+The unit tests of the server need no `mcp` package: `python3 scripts/test_ina_server.py`. The deploy files have their own tests: `python3 scripts/test_ina_deploy.py`.
 
 ## Call log
 

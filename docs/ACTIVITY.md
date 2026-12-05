@@ -1,5 +1,29 @@
 # Activity
 
+## 2026-12-05 — Baby INA: pull request, client advice, age bound and deployment files
+
+**Done**
+- `origin/main` merged into `baby-ina`. The stale inventory report was already fixed on main. Pull request #10 to main is open, not merged.
+- The person check flagged the display name of one entry in the build report. It is a project name. The report gives the slug instead.
+- Client advice, approximated: 12 Sonnet agents with the server instructions and the local tools, one pilot question each. Discovery 10/10; usable next steps 10/10 by the key and 9/10 on a strict reading of P07; correct refusals 2/2; no invented address. Report, section 16.
+- The age bound of the index (owner's decision: 24 hours): `INA_INDEX_MAX_AGE_S`, default 86400. After the bound with no successful check, each tool call returns `busy`. The time of the last check is saved beside the cached copy; a restart keeps the age. Spec 5.6 states the rule. 16 new tests in class `AgeBound`.
+- `ina/deploy/`: the systemd unit, the settings example, the tunnel ingress lines, `deploy.sh` with `--dry-run`, and the steps for the owner. `scripts/test_ina_deploy.py` (9 tests) keeps them in step with `ina/server.py`.
+- Tests: `scripts/test_ina_server.py` 63, `scripts/test_ina_deploy.py` 9, `scripts/test_ina.py` 159. The unit discovery line: 1656 tests, all pass, 9 skipped.
+- Version v0.95.0, local tag.
+
+**Hard**
+- The person check runs only where the retained bodies exist. A worktree run skips it, so the first build did not see the flagged name.
+- The client run is not a run through an MCP client application. One model family wrote the tool messages, acted as the client and scored the answers.
+- P07: the tool returns the address of an access item that is forbidden for automated access, and a client repeats it to the person.
+- Nobody checked that `cloudflared` sends `X-Forwarded-For` to this service. Without it, only the global rate limit protects the service.
+- `shellcheck` is not installed here. `deploy.sh` passed `bash -n` and a dry run only. No step ran on the VPS.
+
+**Decided**
+- A stale index answers `busy`, not a new reason. Reason: the envelope contract `baby-ina/1` stays unchanged. Cost: a client cannot tell a stale index from a rate limit except by the message.
+- The unit sets `FORWARDED_ALLOW_IPS=127.0.0.1` (a uvicorn variable) and the server gets no new setting. Reason: spec 5.6 stays as it is. Cost: the per-client limit depends on the tunnel sending the header.
+- No log rotation rule. Reason: the process log goes to the journal and the call log rotates itself. A second rule would rotate the call log twice.
+- The raw client answers are not committed. Reason: they repeat display names that the person check flags. The report holds the scores and a summary for each question.
+
 ## 2026-12-05 — Baby INA: links from the owner and 27 proposed questions
 
 **Done**

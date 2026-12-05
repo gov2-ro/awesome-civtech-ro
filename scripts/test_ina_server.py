@@ -227,7 +227,7 @@ class Refresh(Case):
         self.assertEqual(source.start().generation, INDEX_A["generation"])
         self.assertEqual(remote.log, [("/ina/index.json", "")])
         self.assertEqual((self.dir / "cache" / "index.json").read_bytes(), BODY_A)
-        self.assertEqual([p.name for p in (self.dir / "cache").iterdir()], ["index.json"], "no temporary file stays")
+        self.assertEqual(sorted(p.name for p in (self.dir / "cache").iterdir()), ["index.checked", "index.json"], "no temporary file stays")
 
     def test_refresh_304_keeps_the_catalogue(self):
         remote = self.index_server()
@@ -295,7 +295,7 @@ class Refresh(Case):
             source.refresh()
         cache = self.dir / "cache"
         self.assertEqual((cache / "index.json").read_bytes(), BODY_A, "the old copy stays whole")
-        self.assertEqual([p.name for p in cache.iterdir()], ["index.json"], "the temporary file is removed")
+        self.assertEqual(sorted(p.name for p in cache.iterdir()), ["index.checked", "index.json"], "the temporary file is removed")
 
     def test_refresh_a_truncated_cache_file_is_ignored_at_restart(self):
         write(self.dir / "cache", "index.json", BODY_A[: len(BODY_A) // 2])
@@ -318,6 +318,7 @@ class Refresh(Case):
 
     def test_refresh_start_ignores_an_invalid_index_at_the_url_when_a_cache_exists(self):
         write(self.dir / "cache", "index.json", BODY_A)
+        write(self.dir / "cache", "index.checked", repr(time.time()).encode())
         remote = self.index_server(b"not an index")
         with self.assertLogs("ina", "WARNING"):
             source = self.source(remote.url, INA_CACHE_DIR=self.dir / "cache")
@@ -431,6 +432,7 @@ class Refresh(Case):
 
     def test_refresh_start_on_a_bad_answer_uses_the_valid_cache(self):
         write(self.dir / "cache", "index.json", BODY_A)
+        write(self.dir / "cache", "index.checked", repr(time.time()).encode())
         for raw in self.BAD_ANSWERS:
             remote = self.index_server()
             remote.raw = raw
@@ -733,6 +735,232 @@ class CallPath(Case):
         envelope = server.Service(source, source.settings).call("find_projects", {"question": "școli și elevi"})
         self.assertEqual(json.loads(json.dumps(envelope, ensure_ascii=False)), envelope)
         self.assertEqual(envelope["contract"], "baby-ina/1")
+
+
+class FakeClock:
+    """A wall clock that a test moves by hand. No test sleeps."""
+
+    def __init__(self, now=1_800_000_000.0):
+        self.now = now
+
+    def __call__(self):
+        return self.now
+
+    def advance(self, seconds):
+        self.now += seconds
+
+
+HOUR = 3600
+CALLS = [("find_projects", {"question": HIDDEN_QUESTION}), ("get_project", {"slug": "x"}), ("get_variable", {"name": "x"}),
+         ("list_vocabulary", {"kind": "access"})]
+
+
+class AgeBound(Case):
+    """Spec 5.6, "Age bound": no result when the last successful check of a URL index is older than `INA_INDEX_MAX_AGE_S`."""
+
+    def aged(self, url, clock, cache=True, **env):
+        if cache:
+            env["INA_CACHE_DIR"] = self.dir / "cache"
+        source = server.IndexSource(settings_for(url, **env), clock=clock)
+        return source, server.Service(source, source.settings)
+
+    def assert_busy(self, service):
+        for tool, arguments in CALLS:
+            for lang in ("ro", "en"):
+                envelope = service.call(tool, {**arguments, "lang": lang})
+                self.assertEqual((envelope["status"], envelope["reason"]), ("error", "busy"), tool)
+                self.assertEqual(envelope["message"], server.M.t(lang, "error.index_stale"))
+                self.assertEqual([(r["kind"], r["tool"], r["arguments"]) for r in envelope["recovery"]], [("retry", None, None)])
+                self.assertEqual(envelope["data"], {}, "no data of the index")
+
+    def test_the_setting_default_invalid_and_zero(self):
+        self.assertEqual(server.ServerSettings.from_env({}).index_max_age_s, 86400)
+        self.assertEqual(settings_for("x.json", INA_INDEX_MAX_AGE_S=7200).index_max_age_s, 7200)
+        for bad in ("0", "-1", "1.5", "a day", "٣"):
+            with self.assertRaises(server.SettingsError, msg=bad) as caught:
+                settings_for("x.json", INA_INDEX_MAX_AGE_S=bad)
+            self.assertIn("INA_INDEX_MAX_AGE_S", str(caught.exception))
+
+    def test_messages_exist_in_both_languages(self):
+        for key in ("error.index_stale", "recovery.retry_index"):
+            self.assertNotEqual(server.M.t("ro", key), server.M.t("en", key))
+
+    def test_a_fresh_index_answers_and_the_time_is_saved_beside_the_cache(self):
+        remote, clock = self.index_server(), FakeClock()
+        source, service = self.aged(remote.url, clock)
+        source.start()
+        self.assertEqual(service.call("list_vocabulary", {"kind": "access"})["status"], "ok")
+        self.assertEqual(float((self.dir / "cache" / "index.checked").read_text()), clock.now)
+        clock.advance(23 * HOUR)
+        self.assertEqual(service.call("list_vocabulary", {"kind": "access"})["status"], "ok", "inside the bound")
+
+    def test_older_than_the_bound_with_the_url_down_every_tool_is_busy_and_the_log_holds_no_text(self):
+        remote, clock = self.index_server(), FakeClock()
+        source, service = self.aged(remote.url, clock, INA_LOG_CALLS="true", INA_LOG_DIR=self.dir / "log")
+        source.start()
+        remote.fail = 500
+        clock.advance(25 * HOUR)
+        self.assertEqual(source.refresh(), "kept")
+        self.assert_busy(service)
+        self.assertNotIn(HIDDEN, json.dumps(service.call("get_project", {"slug": HIDDEN})))
+        lines = [json.loads(x) for x in (self.dir / "log" / "ina-calls.jsonl").read_text().splitlines()]
+        self.assertTrue(lines and all(x["reason"] == "busy" and set(x["arguments"]) == {"bytes", "sha256"} and x["result"] == [] for x in lines))
+        self.assertNotIn(HIDDEN_QUESTION, (self.dir / "log" / "ina-calls.jsonl").read_text())
+
+    def test_the_process_log_has_one_line_for_entering_and_one_for_leaving_the_state(self):
+        remote, clock = self.index_server(), FakeClock()
+        source, service = self.aged(remote.url, clock)
+        source.start()
+        remote.fail = 500
+        clock.advance(25 * HOUR)
+        with self.assertLogs("ina", "INFO") as logged:
+            for _ in range(5):
+                service.call("list_vocabulary", {"kind": "access"})
+            source.refresh()
+            remote.fail = 0
+            self.assertEqual(source.refresh(), "unchanged")
+            for _ in range(5):
+                service.call("list_vocabulary", {"kind": "access"})
+        stale = [x for x in logged.output if "no successful check" in x]
+        back = [x for x in logged.output if "is checked again" in x]
+        self.assertEqual((len(stale), len(back)), (1, 1), logged.output)
+
+    def test_recovery_after_a_later_200(self):
+        remote, clock = self.index_server(), FakeClock()
+        source, service = self.aged(remote.url, clock)
+        source.start()
+        remote.fail = 500
+        clock.advance(25 * HOUR)
+        source.refresh()
+        self.assert_busy(service)
+        remote.fail, remote.body, remote.etag = 0, BODY_B, '"b"'
+        self.assertEqual(source.refresh(), "swapped")
+        self.assertEqual(service.call("list_vocabulary", {"kind": "access"})["status"], "ok")
+
+    def test_recovery_after_a_later_304_and_a_200_of_the_same_generation(self):
+        remote, clock = self.index_server(), FakeClock()
+        source, service = self.aged(remote.url, clock)
+        source.start()
+        remote.fail = 500
+        clock.advance(25 * HOUR)
+        source.refresh()
+        self.assert_busy(service)
+        remote.fail = 0
+        self.assertEqual(source.refresh(), "unchanged")  # the request carries If-None-Match: a 304
+        self.assertEqual(remote.log[-1][1], '"a"')
+        self.assertEqual(service.call("list_vocabulary", {"kind": "access"})["status"], "ok")
+        self.assertEqual(float((self.dir / "cache" / "index.checked").read_text()), clock.now, "the 304 saves the time")
+        remote.fail = 500
+        clock.advance(25 * HOUR)
+        source.refresh()
+        self.assert_busy(service)
+        source.etag, remote.fail = "", 0  # no etag: a 200 with the same generation
+        self.assertEqual(source.refresh(), "unchanged")
+        self.assertEqual(service.call("list_vocabulary", {"kind": "access"})["status"], "ok")
+
+    def test_a_failed_or_invalid_answer_does_not_renew_the_age(self):
+        remote, clock = self.index_server(), FakeClock()
+        source, service = self.aged(remote.url, clock)
+        source.start()
+        for fail, body in ((500, BODY_A), (0, b"not an index")):
+            remote.fail, remote.body, remote.etag = fail, body, '"z"'
+            clock.advance(13 * HOUR)
+            source.refresh()
+        self.assert_busy(service)
+
+    def test_a_restart_from_the_cache_keeps_the_age(self):
+        remote, clock = self.index_server(), FakeClock()
+        self.aged(remote.url, clock)[0].start()
+        clock.advance(23 * HOUR)  # the process ends; the cache was checked 23 h ago
+        source, service = self.aged(closed_port_url(), clock)
+        with self.assertLogs("ina", "WARNING"):
+            source.start()
+        self.assertEqual(service.call("list_vocabulary", {"kind": "access"})["status"], "ok")
+        clock.advance(HOUR - 1)
+        self.assertEqual(service.call("list_vocabulary", {"kind": "access"})["status"], "ok")
+        clock.advance(2)  # the start time did not renew the age
+        self.assert_busy(service)
+
+    def test_a_cache_older_than_the_bound_with_the_url_down_does_not_start(self):
+        remote, clock = self.index_server(), FakeClock()
+        self.aged(remote.url, clock)[0].start()
+        clock.advance(25 * HOUR)
+        source, _ = self.aged(closed_port_url(), clock)
+        with self.assertLogs("ina", "WARNING"), self.assertRaises(server.StartError) as caught:
+            source.start()
+        self.assertIn("INA_INDEX_MAX_AGE_S", str(caught.exception))
+        out = io.StringIO()
+        with redirect_stderr(out), self.assertLogs("ina", "WARNING"):
+            code = server.main(["--stdio"], {"INA_INDEX": closed_port_url(), "INA_CACHE_DIR": str(self.dir / "cache"),
+                                              "INA_INDEX_MAX_AGE_S": "1"})
+        self.assertEqual(code, 1)
+        self.assertIn("ina-server:", out.getvalue())
+
+    def test_an_old_cache_starts_when_the_url_answers_with_a_valid_index(self):
+        remote, clock = self.index_server(), FakeClock()
+        self.aged(remote.url, clock)[0].start()
+        clock.advance(48 * HOUR)
+        source, service = self.aged(remote.url, clock)
+        source.start()
+        self.assertEqual(service.call("list_vocabulary", {"kind": "access"})["status"], "ok")
+
+    def test_a_cache_without_a_readable_time_counts_as_too_old(self):
+        clock = FakeClock()
+        for content in (None, b"", b"yesterday", b"nan", repr(clock.now + 10 * HOUR).encode()):  # missing, empty, text, NaN, in the future
+            cache = self.dir / f"cache-{content}"
+            write(cache, "index.json", BODY_A)
+            if content is not None:
+                write(cache, "index.checked", content)
+            source = server.IndexSource(settings_for(closed_port_url(), INA_CACHE_DIR=cache), clock=clock)
+            with self.assertLogs("ina", "WARNING"), self.assertRaises(server.StartError, msg=content):
+                source.start()
+
+    def test_an_interrupted_write_of_the_time_leaves_the_old_time(self):
+        remote, clock = self.index_server(), FakeClock()
+        source, _ = self.aged(remote.url, clock)
+        source.start()
+        saved = (self.dir / "cache" / "index.checked").read_text()
+        clock.advance(HOUR)
+        with mock.patch.object(server.os, "replace", side_effect=OSError("disk full")), self.assertLogs("ina", "WARNING"):
+            source.mark_checked()
+        self.assertEqual((self.dir / "cache" / "index.checked").read_text(), saved)
+        self.assertEqual(sorted(p.name for p in (self.dir / "cache").iterdir()), ["index.checked", "index.json"])
+
+    def test_without_a_cache_folder_the_bound_still_holds_in_memory(self):
+        remote, clock = self.index_server(), FakeClock()
+        source, service = self.aged(remote.url, clock, cache=False)
+        source.start()
+        remote.fail = 500
+        clock.advance(25 * HOUR)
+        source.refresh()
+        self.assert_busy(service)
+
+    def test_a_path_index_has_no_age_bound(self):
+        write(self.dir, "index.json", BODY_A)
+        clock = FakeClock()
+        source = server.IndexSource(settings_for(str(self.dir / "index.json"), INA_INDEX_MAX_AGE_S=1), clock=clock)
+        source.start()
+        clock.advance(1000 * HOUR)
+        self.assertEqual(server.Service(source, source.settings).call("list_vocabulary", {"kind": "access"})["status"], "ok")
+        self.assertFalse(source.is_stale())
+
+    def test_opt_out_end_to_end_the_hidden_entry_is_served_inside_the_bound_only(self):
+        remote, clock = self.index_server(), FakeClock()
+        source, service = self.aged(remote.url, clock)
+        source.start()
+        self.assertEqual(service.call("get_project", {"slug": HIDDEN})["status"], "ok")
+        remote.body, remote.etag, remote.fail = BODY_B, '"b"', 500  # B hides the entry; the URL goes down before the refresh sees B
+        clock.advance(20 * HOUR)
+        source.refresh()
+        self.assertEqual(service.call("get_project", {"slug": HIDDEN})["status"], "ok", "the accepted cost: A is served inside the bound")
+        clock.advance(5 * HOUR)
+        source.refresh()
+        self.assert_busy(service)
+        self.assertNotIn(HIDDEN, json.dumps(service.call("get_project", {"slug": HIDDEN})))
+        remote.fail = 0
+        self.assertEqual(source.refresh(), "swapped")
+        gone = service.call("get_project", {"slug": HIDDEN})
+        self.assertEqual((gone["status"], gone["reason"]), ("error", "unknown_slug"))
 
 
 if __name__ == "__main__":

@@ -43,6 +43,8 @@ MCP_PATH = "/mcp"
 FETCH_TIMEOUT_S = 10
 MAX_INDEX_BYTES = 32 * 1024 * 1024
 CALL_LOG_NAME = "ina-calls.jsonl"
+CHECKED_NAME = "index.checked"  # beside the cached index: the wall-clock time of the last successful check, in seconds since the epoch
+FUTURE_SLACK_S = 60  # a saved time further ahead than this is not believed
 CALL_LOG_NOTICE = ("This server records every accepted tool call (arguments and the returned project ids) to improve the catalogue. "
                    "The record holds no IP address or client identity; the hosting platform's access logs may keep connection metadata for a limited time. "
                    "Do not send personal or confidential information.")
@@ -63,6 +65,7 @@ class StartError(RuntimeError):
 class ServerSettings:
     index: str = DEFAULT_INDEX
     refresh_s: int = 600
+    index_max_age_s: int = 86400
     cache_dir: Path | None = None
     allowed_hosts: tuple = ()
     allowed_origins: tuple = ()
@@ -114,6 +117,7 @@ class ServerSettings:
         settings = cls(
             index=index,
             refresh_s=number("INA_INDEX_REFRESH_S", 600),
+            index_max_age_s=number("INA_INDEX_MAX_AGE_S", 86400),
             cache_dir=Path(text("INA_CACHE_DIR")) if text("INA_CACHE_DIR") else None,
             allowed_hosts=names("INA_ALLOWED_HOSTS", lambda v: "/" not in v and "://" not in v),
             allowed_origins=names("INA_ALLOWED_ORIGINS", lambda v: v.startswith(("http://", "https://")) and v.count("/") == 2),
@@ -200,10 +204,12 @@ class IndexSource:
     A file path: read once at start. A URL: fetched at start and refreshed every `refresh_s` seconds with `If-None-Match`. With `cache_dir`, the last good copy
     is written after each swap and read at start when the URL fails."""
 
-    def __init__(self, settings: ServerSettings, retrieval: tools.Settings | None = None):
-        self.settings, self.retrieval = settings, retrieval
+    def __init__(self, settings: ServerSettings, retrieval: tools.Settings | None = None, clock=time.time):
+        self.settings, self.retrieval, self.clock = settings, retrieval, clock  # `clock`: wall-clock seconds; a test passes its own
         self.catalogue: tools.Catalogue | None = None
         self.etag = ""
+        self.checked_at: float | None = None  # time of the last successful check; None means unknown, which counts as too old
+        self._stale = False
         self.on_swap = None  # called with the new catalogue after a swap
         self._lock = threading.Lock()
         self._stop = threading.Event()
@@ -212,6 +218,43 @@ class IndexSource:
     @property
     def cache_path(self) -> Path | None:
         return self.settings.cache_dir / "index.json" if self.settings.cache_dir else None
+
+    @property
+    def checked_path(self) -> Path | None:
+        return self.settings.cache_dir / CHECKED_NAME if self.settings.cache_dir else None
+
+    def mark_checked(self):
+        """Record a successful check (a valid 200, or a 304 for the current copy) now, and save the time beside the cached copy."""
+        self.checked_at = self.clock()
+        if self.checked_path is None:
+            return
+        try:
+            write_atomic(self.checked_path, repr(self.checked_at).encode("ascii"))
+        except OSError as error:
+            LOG.warning("cannot write the check time: %s", error)
+
+    def _load_checked(self) -> float | None:
+        """The saved time of the last successful check, or None when it is missing, unreadable or in the future."""
+        try:
+            value = float(self.checked_path.read_text(encoding="ascii").strip())
+        except (OSError, ValueError):
+            return None
+        return value if value == value and value <= self.clock() + FUTURE_SLACK_S else None  # value == value: not NaN
+
+    def is_stale(self) -> bool:
+        """True when a URL index has no successful check inside `index_max_age_s`. One log line at each change of state. A path index is never stale."""
+        if not self.settings.index_is_url:
+            return False
+        stale = self.checked_at is None or self.clock() - self.checked_at > self.settings.index_max_age_s
+        with self._lock:
+            changed, self._stale = stale != self._stale, stale
+        if changed:
+            if stale:
+                LOG.warning("the index has no successful check for more than %d s: tool calls get busy until the next successful check",
+                            self.settings.index_max_age_s)
+            else:
+                LOG.info("the index is checked again: tool calls are answered")
+        return stale
 
     def start(self) -> tools.Catalogue:
         """Load the first catalogue. Raise `StartError` when no valid index exists: the server never runs without one."""
@@ -232,12 +275,17 @@ class IndexSource:
         else:
             self.catalogue, self.etag = catalogue, etag
             self._save_cache(body)
+            self.mark_checked()
             LOG.info("index loaded from the URL, generation %s", catalogue.generation)
             return catalogue
         cached = self._load_cache()
         if cached is None:
             raise StartError(f"No valid index: the URL failed ({reason}) and there is no valid cached copy.")
-        self.catalogue = cached
+        saved = self._load_checked()
+        if saved is None or self.clock() - saved > self.settings.index_max_age_s:
+            raise StartError(f"No valid index: the URL failed ({reason}) and the cached copy has no successful check inside "
+                             f"{self.settings.index_max_age_s} s (INA_INDEX_MAX_AGE_S).")
+        self.catalogue, self.checked_at = cached, saved
         LOG.warning("started from the cached copy, generation %s", cached.generation)
         return cached
 
@@ -248,17 +296,25 @@ class IndexSource:
         try:
             status, body, etag = fetch_index(self.settings.index, self.etag)
             if status == 304:
+                self.mark_checked()
+                self.is_stale()
                 return "unchanged"
             catalogue = parse_catalogue(body, self.retrieval)
         except (OSError, tools.InvalidIndex) as error:
             LOG.warning("refresh failed, the current index stays: %s", error)
+            self.is_stale()
             return "kept"
         with self._lock:
             self.etag = etag
-            if catalogue.generation == self.catalogue.generation:
-                return "unchanged"
-            self.catalogue = catalogue  # one assignment: a running call keeps its old object
-        self._save_cache(body)
+            same = catalogue.generation == self.catalogue.generation
+            if not same:
+                self.catalogue = catalogue  # one assignment: a running call keeps its old object
+        if not same:
+            self._save_cache(body)  # the body first, then the time: an interrupted write leaves an older time, never a newer one
+        self.mark_checked()
+        self.is_stale()
+        if same:
+            return "unchanged"
         LOG.info("index swapped, generation %s", catalogue.generation)
         if self.on_swap:
             self.on_swap(catalogue)
@@ -454,7 +510,10 @@ class Service:
         tool = name if isinstance(name, str) and name in tools.SCHEMAS else (str(name)[:64] if isinstance(name, str) else "")
         logged = tool if tool in tools.SCHEMAS else ""  # an unknown name is client text: it is never logged
         try:
-            if self.limiter.allow(self.limiter.key(client)):
+            if self.source.is_stale():  # no result without a recent check of the index (spec 5.6, age bound)
+                envelope = catalogue.refuse(tool, lang, "busy", M.t(lang, "error.index_stale"),
+                                            [{"kind": "retry", "message": M.t(lang, "recovery.retry_index"), "tool": None, "arguments": None}])
+            elif self.limiter.allow(self.limiter.key(client)):
                 envelope = catalogue.call_tool(name, arguments)
             else:
                 envelope = catalogue.refuse(tool, lang, "busy", M.t(lang, "error.busy"),

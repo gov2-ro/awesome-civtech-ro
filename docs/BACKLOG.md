@@ -536,7 +536,7 @@ and mention the untranslated keys `ep.seap-cpv-top.description`, `ep.seap-cpv-an
       - [x] Prepared the [routing pilot](../ina/eval/routing-pilot/README.md) at `b776add`. The lexical probe found 10/10 routes and abstained on 0/2 unsupported tasks.
       - [x] Prepared the [local implementation handoff](briefs/baby-ina-build.md) for v0.94.0. It covers index admission, replay, recipes, both MCP transports and the three evaluation counts.
       - After the first working build, use the [post-alpha review](#baby-ina-post-alpha-review).
-      - [ ] Before hosting, decide how long an index outage can delay an author's opt-out. The [deployment brief](briefs/baby-ina-deploy.md) proposes 24 hours.
+      - [x] Owner, 2026-12-05: an index outage can delay an author's opt-out by 24 hours at most. Built: `INA_INDEX_MAX_AGE_S` (default 86400) in `ina/server.py`, spec 5.6, class `AgeBound` in `scripts/test_ina_server.py`.
       - [ ] Collect six independently worded user questions. Have a second reader label them before the builder runs the holdout. Score usable next steps with the first working MCP client.
       - [x] Owner, 2026-12-04: the evaluation set is accepted as a start; the recommendations O1 to O6 of the spec are accepted (host `api-civtech.gov2.ro/mcp`, licence sentence, bulk acceptance of drafts, all four sections, API links decided one by one, the call log not published); the opt-out by `ascuns` is confirmed.
       - [x] Build: [`briefs/baby-ina-build.md`](briefs/baby-ina-build.md) (index, checks, tool layer, adapters, evaluation, drafts), 2026-12-05, local branch `baby-ina-build`, not yet committed. Report: [`reports/baby-ina-build.md`](reports/baby-ina-build.md). Actual index (generation `02e9234302f4`, 201 entries): answer 39/41, none 4/4, hidden 2/2, broad 3/3, target met. Pilot at tool level: discovery 10/10, usable next steps 10/10, refusals 2/2. Baseline B: 41/41, 4/4, 2/2, 3/3. `ina/check_server.py`: 26 of 26.
@@ -556,7 +556,11 @@ and mention the untranslated keys `ep.seap-cpv-top.description`, `ep.seap-cpv-an
       - [ ] Owner: confirm the O2 licence sentence as it appears in the index (`licence.text`).
       - [ ] Designer: should spec section 8 check the values of `sursa`? The build has no such check.
       - [ ] Designer: the prefix5 limits (words of 4 letters or fewer; `department`/`departe`). A fourth variant is a spec change.
-      - [ ] Run the routing pilot through a real client (client advice is pending). Freeze the retrieval settings before scoring the six independent questions.
+      - [ ] Run the routing pilot through a real MCP client application. An approximation ran on 2026-12-05 (12 agents with the local tools; report, section 16): discovery 10/10, usable next steps 10/10 by the key, correct refusals 2/2. Freeze the retrieval settings before scoring the six independent questions.
+      - [x] Deployment brief, part A, 2026-12-05: `ina/deploy/` (unit, settings example, tunnel ingress lines, `deploy.sh`, steps for the owner) and `scripts/test_ina_deploy.py`. No step ran on the VPS.
+      - [ ] Owner: the steps of part B of the [deployment brief](briefs/baby-ina-deploy.md) on the VPS, and the check that `cloudflared` sends `X-Forwarded-For` (DEP04). Run `shellcheck` on `ina/deploy/deploy.sh` first.
+      - [ ] Designer: P07 of the pilot. `get_project` returns the address of an access item with `automatedAccess: interzis`, and a client repeats it to the person. Decide: keep it, add a short advice text to a forbidden item, or leave the address out.
+      - [ ] Pull request #10 (`baby-ina` → `main`) is open. The merge publishes `site/ina/index.json`.
       - [ ] Pre-existing defect at `v0.94.0`: `test_inventory_report.Coverage.test_the_tracked_files_are_current` fails (a tracked generated file is stale). Regenerate it with `scripts/inventory_report.py`.
       - [x] Merge, 2026-12-05: `baby-ina-build` is merged into `baby-ina` (`072edfe`), local only. The post-alpha review queue was committed first (`2d8876f`); `ACTIVITY.md` keeps both texts.
       - [ ] Hosting: [`briefs/baby-ina-deploy.md`](briefs/baby-ina-deploy.md) (draft; waits for the build).

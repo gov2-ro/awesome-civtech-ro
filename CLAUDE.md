@@ -27,6 +27,7 @@ uv run scripts/check_data_cards.py            # browser checks of the data-set c
 python3 scripts/build.py --with-inventory --with-ina [--reference-date YYYY-MM-DD]   # also site/ina/index.json (Baby INA index, contract baby-ina-index/1; git ignores it); a fixed reference date replays status and score
 python3 scripts/test_ina.py                 # Baby INA part A: intrebari.csv, ina-alias.csv, judete.csv, their checks, the index, the access recipe and the replay (offline; fixture roots from scripts/ina_fixture.py)
 python3 scripts/test_ina_server.py          # Baby INA part C: ina/server.py settings, refresh, rate limits and call log (offline; loopback index server)
+python3 scripts/test_ina_deploy.py          # Baby INA deployment files: ina/deploy/ against the settings of ina/server.py, the mcp pin and deploy.sh --dry-run (offline)
 uv run ina/server.py --stdio                # Baby INA MCP server over stdio (INA_INDEX=site/ina/index.json); --http HOST:PORT for Streamable HTTP (INA_ALLOWED_HOSTS needed)
 INA_INDEX=site/ina/index.json uv run ina/check_server.py   # SDK smoke check of the four tools over stdio and HTTP (CI runs it)
 python3 ina/eval/run.py --index site/ina/index.json [--pilot ina/eval/routing-pilot/prompts.json] [--set key=value]   # Baby INA evaluation set and routing pilot against an index (exit 1 on a zero-tolerance failure)

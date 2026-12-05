@@ -206,12 +206,19 @@ Locality names are not detected in version 1 (3,181 units, many shared names). S
 | `INA_INDEX` | `https://civtech.gov2.ro/ina/index.json` | Path or URL of the index. |
 | `INA_INDEX_REFRESH_S` | `600` | Seconds between refresh requests (URL only). |
 | `INA_CACHE_DIR` | none | Folder for the last good copy of the index. |
+| `INA_INDEX_MAX_AGE_S` | `86400` | Longest time since the last successful check of the remote index during which the server answers (URL only). |
 | `INA_ALLOWED_HOSTS`, `INA_ALLOWED_ORIGINS` | none (HTTP refuses to start without hosts) | Exact names; no wildcard. |
 | `INA_MAX_BODY_BYTES` | `65536` | Request body limit. |
 | `INA_RATE_GLOBAL_PER_MIN`, `INA_RATE_CLIENT_PER_MIN` | `600`, `60` | Tool calls for each minute. |
 | `INA_LOG_CALLS`, `INA_LOG_DIR`, `INA_LOG_MAX_BYTES` | `false`, none, `67108864` | The call log (section 7). |
 
 A refresh that fails, or that returns another contract, keeps the current index and writes a log line. The server never runs without a valid index.
+
+**Age bound (owner's decision, 2026-12-05).** A successful check is a valid index with status 200, or a 304 for the current copy.
+When the last successful check is older than `INA_INDEX_MAX_AGE_S`, each tool call returns `error` with the reason `busy` and one `retry` item. The server keeps the refresh running and answers again after the next successful check.
+The server saves the time of the last successful check with the cached copy. A restart keeps the age. A cached copy older than the bound does not start the server.
+Reason: an author can ask for `ascuns`. Without the bound, an outage of the index address keeps a hidden entry served for the whole outage. Cost: an outage of the catalogue site longer than the bound stops Baby INA too.
+An index read from a local path has no age bound.
 
 ## 6. Contracts
 

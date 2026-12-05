@@ -23,6 +23,7 @@ RO = {
     "error.unknown_slug": "Nu există o intrare cu acest cod în catalog.",
     "error.unknown_variable": "Nu există un grup de variabile cu acest cod.",
     "error.response_budget": "Rezultatul are {size} octeți. Limita este {max} octeți.",
+    "error.index_stale": "Baby INA nu poate verifica acum indexul catalogului. Nu dă niciun rezultat, pentru că indexul poate fi depășit.",
     "error.busy": "Serverul primește prea multe cereri. Încearcă din nou peste un minut.",
     # find_projects
     "find.ok": "Am găsit {total} intrări potrivite; arăt {shown}.",
@@ -51,6 +52,7 @@ RO = {
     "recovery.refine_topic": "Restrânge la subiectul „{label}” ({count} intrări).",
     "recovery.narrow_budget": "Cere mai puține rezultate sau adaugă un filtru.",
     "recovery.retry_later": "Trimite aceeași cerere peste un minut.",
+    "recovery.retry_index": "Trimite aceeași cerere mai târziu.",
 }
 
 EN = {
@@ -69,6 +71,7 @@ EN = {
     "error.unknown_slug": "The catalogue has no entry with this slug.",
     "error.unknown_variable": "There is no variable group with this id.",
     "error.response_budget": "The result is {size} bytes. The limit is {max} bytes.",
+    "error.index_stale": "Baby INA cannot check the catalogue index now. It gives no result, because the index can be out of date.",
     "error.busy": "The server gets too many requests. Try again in one minute.",
     "find.ok": "Found {total} matching entries; showing {shown}.",
     "find.no_match": "The search found no reliable entry for this request.",
@@ -93,6 +96,7 @@ EN = {
     "recovery.refine_topic": "Narrow to the topic \"{label}\" ({count} entries).",
     "recovery.narrow_budget": "Ask for fewer results or add a filter.",
     "recovery.retry_later": "Send the same request again in one minute.",
+    "recovery.retry_index": "Send the same request again later.",
 }
 
 CATALOGUES = {"ro": RO, "en": EN}

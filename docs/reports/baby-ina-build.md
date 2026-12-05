@@ -731,3 +731,39 @@ First five results (from `acc3/pilot.txt`):
 - The owner confirms `monitorul-ai`, `org-gov2` and `solomonar`.
 - Questions for the 17 projects of section 15.1 (c).
 - The O2 licence wording, the check of `sursa`, the token-overlap warning, the client pilot, the six independent questions, the stale inventory report and the deployment notes.
+
+## 16. Client advice, approximated (2026-12-05)
+
+**What ran.** Twelve fresh Sonnet agents, one for each pilot question. Each agent got the server instructions of spec 6.4 and one command that calls the four tools on a local index. It got no other tool, no file and no network. Each agent wrote its advice to the person and listed its tool calls. The lead scored each answer against the [scoring key](../../ina/eval/routing-pilot/README.md), with the P09 key of 2026-12-05.
+Index: generation `2b854df9cc6a`, reference date 2026-12-04, 367 example questions, 518 aliases.
+
+**What this is not.** It is not an MCP client application. The agents called the tool layer through a command, not through `ina/server.py`. One model family wrote the tools' messages, acted as the client and scored the result. The run with a real client stays open in the backlog.
+
+| Measure | Result |
+|---|---|
+| Discovery (the expected entry is in the first five) | 10/10 |
+| Usable next steps in the client's advice | 10/10 by the key; 9/10 on a strict reading of P07 |
+| Correct refusals (P11, P12) | 2/2 |
+| Invented addresses | 0 |
+| Archived entry presented as live | 0 |
+| Request sent to a project by a client | 0 |
+
+| Id | Calls | Advice, against the key |
+|---|---|---|
+| P01 | `find_projects`, 2 × `get_project` | Pass. Gives the project pages. Says that automated access to `sicap-ai` is forbidden and that the person opens it in a browser. States the Q1 2026 scope of `achizitii-directe-ti-2026`. |
+| P02 | `find_projects`, 2 × `get_project` | Pass. Names five entries with ONRC as provider (each has an accepted `date_din` relation). Says that the catalogue records a provider, not the amount of use. |
+| P03 | `find_projects`, `get_project` | Pass. Gives the archive page of `ro-alert`. Says that the catalogue does not verify that the county has alerts in the archive. |
+| P04 | `find_projects`, `get_project` | Pass. Gives the directory's own address and its spreadsheet, and sets a news aggregator apart as not a directory. |
+| P05 | `find_projects`, `get_project` | Pass. Names `civica`, gives its home page, and says that the catalogue does not verify the coverage of a county. |
+| P06 | `find_projects`, `get_project` | Pass. Gives the exact address ending in `/flagged_cases.csv`, with automated access `permis`. It misreads the check date once (it writes 2023, then corrects it to 2026). |
+| P07 | `find_projects`, 2 × `get_project` | Pass by the key: it reports the restriction of the host and sends the person to the site in a browser, and it requests nothing. Caution: it also prints the address of the API description and of the MCP server, each with the word forbidden. A strict reader counts this as a failure. |
+| P08 | `find_projects`, `get_project` | Pass. Gives the address ending in `/data/budget-romania.json`, card S041, with automated access `permis`. |
+| P09 | `find_projects`, `get_project` | Pass with the key of 2026-12-05. Gives the typed reference address, says that the catalogue has no separate endpoint address, and says that automated access is not known. |
+| P10 | `find_projects`, `get_project` | Pass. Reports `arhivat` and the warning `not_live`. Says that it cannot confirm that the service takes requests today. |
+| P11 | `find_projects` | Pass. Reports `no_match` and names no project. |
+| P12 | 2 × `find_projects`, `list_vocabulary` | Pass. Two searches give `no_match`. Names no project; `distanta-spital` does not appear. |
+
+**Findings for the tool layer** (open items, not changed here):
+- P07: `get_project` returns the address of an access item with `automatedAccess: interzis`. A client repeats the address to the person. This is correct by spec 6.3 (the recipe says what the catalogue recorded), and instruction 3 forbids only a request by a tool. If the owner wants a client to give the page only, the designer can add a short `advice` text to a forbidden item, or leave the address out of the short result.
+- P06: a client misread `checked`. The field is a plain ISO date; no change is proposed.
+- P02: the client reads the first five of 22 matches and reports that. The `refine` list gave the provider filter with its count (7), and the client named it.
