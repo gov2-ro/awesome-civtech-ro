@@ -1,5 +1,20 @@
 # Activity
 
+## 2026-12-05 — Baby INA is public at api-civtech.gov2.ro/mcp
+
+**Done**
+- The owner ran the install on the VPS: the clone, the user, the settings, the unit, `deploy.sh` (v0.95.1), the DNS route and two ingress lines in the tunnel `tempo-api`.
+- Measured from outside: GET `/mcp` 405; `tools/list` gives four tools; `find_projects` answers with generation `cb93de4d9412`; a 70,000-byte body gets 413; a burst of 70 calls gets 60 answers, then `busy`. `api-ins.gov2.ro` answers 200 after the tunnel restart.
+- `ina/deploy/README.md` holds the steps as they ran, an update procedure and a table of the problems seen.
+
+**Hard**
+- The first test of the public address printed nothing. The DNS route was not there yet, and `curl -s` hid the error.
+- The VPS session could not read the journal: `sudo` needs a password there.
+
+**Decided**
+- The acceptance checks DEP02, DEP03, DEP05 and DEP06, and the two-network check of DEP04, stay open. Reason: they need the owner on the VPS. Until then the service is public but not accepted.
+- The site does not present Baby INA yet. Reason: the owner asked for it after the checks.
+
 ## 2026-12-05 — Baby INA: first start on the VPS failed (HTTP 403 for the index)
 
 **Done**
