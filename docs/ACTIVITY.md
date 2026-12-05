@@ -1,5 +1,19 @@
 # Activity
 
+## 2026-12-05 — Baby INA: first start on the VPS failed (HTTP 403 for the index)
+
+**Done**
+- The owner merged pull request #10 and ran `deploy.sh` on the VPS. The service stopped at start: "No valid index: the URL failed (HTTP 403)".
+- Cause: `civtech.gov2.ro` is behind Cloudflare, and Cloudflare refuses the default client name of `urllib`. The same request with a client name gets 200.
+- Fix: `ina/server.py` sends `User-Agent: baby-ina/1 (+https://civtech.gov2.ro/)`. One test asserts the header on each request.
+- Measured from the laptop: the server starts against the live address, loads generation `cb93de4d9412`, writes the cache, and GET `/mcp` gives 405.
+
+**Hard**
+- No test and no check used the real index address before the deploy. The loopback test server accepts each client name.
+
+**Decided**
+- A fixed client name, no setting. Reason: the simplest fix. Cost: a change of the name needs a new deploy.
+
 ## 2026-12-05 — Baby INA: pull request, client advice, age bound and deployment files
 
 **Done**
