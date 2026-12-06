@@ -1,7 +1,7 @@
 # CivTech România
 
 > Colecție curatoriată de proiecte civic tech, organizații și resurse din România: instrumente civice, date deschise
-> și proiecte de bună guvernare. 147 proiecte, 16 organizații, 14 resurse, 27 analize și investigații.
+> și proiecte de bună guvernare. 148 proiecte, 16 organizații, 14 resurse, 27 analize și investigații.
 
 Fiecare intrare are o pagină proprie la https://civtech.gov2.ro/<tip>/<slug>/ (tip: proiect, organizatie, resursa, publicatie). Starea
 (activ, offline, arhivat) vine dintr-o verificare automată a site-ului; ultima verificare: 2026-12-06. Textele sunt în
@@ -26,6 +26,7 @@ limba română. Datele sunt reutilizabile conform EUPL v1.2.
 - [Date statistice INS](https://civtech.gov2.ro/proiect/ins-gov2/): Date de la Institutul Național de Statistică. Site: https://ins.gov2.ro
 - [destrajă.ro](https://civtech.gov2.ro/proiect/destraja/): Proiectele de lege din consultare la Senat, explicate și evaluate de trei modele AI. Site: https://destraja.ro/
 - [EuropeScope](https://civtech.gov2.ro/proiect/europescope/): Activitatea Parlamentului European și a Consiliului UE. Site: https://www.europescope.eu/
+- [Galagie](https://civtech.gov2.ro/proiect/galagie/): Subiectele zilei din presă și cum le citesc partidele parlamentare. Site: https://galagie.ro/
 - [gio](https://civtech.gov2.ro/proiect/gio/): Explorează relațiile din România citate în videourile lui Valeriu Nicolae. Site: https://gio.ciolan.io/
 - [Harta Politicii](https://civtech.gov2.ro/proiect/harta-politicii/) (offline): Site: https://www.hartapoliticii.ro
 - [Hotărâri.ro](https://civtech.gov2.ro/proiect/hotarari/): Arhivă căutabilă de hotărâri ale consiliilor locale din România. Site: https://hotarari.ro/

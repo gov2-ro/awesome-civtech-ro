@@ -6008,6 +6008,66 @@
       ]
     },
     {
+      "slug": "galagie",
+      "url": "https://galagie.ro/",
+      "state": "documentatie-gasita",
+      "inventory_completeness": "neanalizat",
+      "pages": [
+        {
+          "url": "https://galagie.ro/",
+          "final_url": "https://galagie.ro/",
+          "http_status": 200,
+          "fetched_at": "2026-12-06T21:49:38.971247+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "pagina",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Galagie – vorbe multe",
+          "sections": [],
+          "sha256": "411f54007114f9635654790bc5db2dc7ebb046008935d15d08ae39e830f078b5",
+          "snapshot": "pagini/c842279800b7f554860b6726.json",
+          "text_chars": 41246
+        },
+        {
+          "url": "https://galagie.ro/llms.txt",
+          "final_url": "https://galagie.ro/llms.txt",
+          "http_status": 200,
+          "fetched_at": "2026-12-06T21:49:39.924803+00:00",
+          "content_type": "text/plain",
+          "state": "colectat",
+          "kind": "llms",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "",
+          "sections": [],
+          "sha256": "cc89c1daad6600fffe0a6f608db6cf0245f6c0be51f2782e206e0f068f1d4cbc",
+          "snapshot": "pagini/f4e47830f9f890f5706bd872.json",
+          "text_chars": 2814
+        },
+        {
+          "url": "https://galagie.ro/metodologie/",
+          "final_url": "https://galagie.ro/metodologie/",
+          "http_status": 404,
+          "fetched_at": "2026-12-06T21:49:40.025073+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "metodologie",
+          "scope": "proiect"
+        },
+        {
+          "url": "https://galagie.ro/despre/",
+          "final_url": "https://galagie.ro/despre/",
+          "http_status": 404,
+          "fetched_at": "2026-12-06T21:49:40.158070+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "despre",
+          "scope": "proiect"
+        }
+      ]
+    },
+    {
       "slug": "geamanul-european",
       "url": "https://geamanuleuropean.ro/",
       "state": "documentatie-neconfirmata",
