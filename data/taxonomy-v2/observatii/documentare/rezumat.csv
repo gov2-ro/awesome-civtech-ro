@@ -4,6 +4,7 @@ slug,url,stare_colectare,pagini_colectate,metodologie,despre,llms,completitudine
 accesinfo,https://play.google.com/apps/testing/com.radautiul_civic.access_info,documentatie-neconfirmata,1,,,,neanalizat
 acelasi-drum-cu-trenul,https://nicolaeurs.ro/trenul/,documentatie-neconfirmata,2,,,,neanalizat
 achizitii-directe-ti-2026,https://achizitii-directe-ti-2026.mariuscomper.uk/,documentatie-gasita,1,https://achizitii-directe-ti-2026.mariuscomper.uk/,,,neanalizat
+adeveri,https://adeveri.com/,documentatie-gasita,2,,,https://adeveri.com/llms.txt,neanalizat
 aerlive,https://aerlive.ro/,documentatie-gasita,3,,https://aerlive.ro/category/despre-poluare/|https://aerlive.ro/initiatorii-proiectului/,,neanalizat
 afacut,https://afacut.ro/,documentatie-gasita,4,https://afacut.ro/,,,neanalizat
 ai-aflat,https://ai-aflat.ro/,documentatie-gasita,6,,https://ai-aflat.ro/despre|https://ai-aflat.ro/ghid/contestatie-amenda-circulatie|https://ai-aflat.ro/ghid/concediere-ce-drepturi-am|https://ai-aflat.ro/ghid/acte-succesiune-cost-durata,https://ai-aflat.ro/llms.txt,neanalizat
@@ -73,11 +74,13 @@ econtractauto,https://econtractauto.ro/,documentatie-neconfirmata,0,,,,neanaliza
 efor,https://expertforum.ro/,documentatie-neconfirmata,0,,,,neanalizat
 etherpad-situri-civice,https://tableta.ceata.org/p/situricivice,documentatie-neconfirmata,0,,,,neanalizat
 ethical-media,https://www.ethicalmedia.eu/,documentatie-neconfirmata,1,,,,neanalizat
+etnoatlas,https://etnoatlas.ro/,documentatie-gasita,3,https://etnoatlas.ro/despre.html,https://etnoatlas.ro/despre.html|https://etnoatlas.ro/about.html,,neanalizat
 europescope,https://www.europescope.eu/,documentatie-gasita,4,https://www.europescope.eu/methodology|https://www.europescope.eu/methodology/cosignatures,https://www.europescope.eu/parliament/upcoming-votes,,neanalizat
 evermed,https://evermed.ro/,documentatie-neconfirmata,1,,,,neanalizat
 executii-bugetare,https://executii-bugetare.g4d.ro/,documentatie-neconfirmata,0,,,,neanalizat
 factual,https://www.factual.ro/,documentatie-gasita,4,,https://www.factual.ro/despre/|https://www.factual.ro/declaratii/trunchiat-sorin-grindeanu-despre-partidele-politice-care-au-fost-la-guvernare-in-romania-in-ultimii-sapte-ani/|https://www.factual.ro/dezinformari-rs/fals-nicusor-dan-si-maia-sandu-ar-fi-discutat-la-telefon-despre-o-mobilizare-militara-comuna-impotriva-rusiei/,,neanalizat
 fiipregatit,https://fiipregatit.ro/,documentatie-gasita,2,,https://fiipregatit.ro/despre,,neanalizat
+firmdex,https://firmdex.ro/,documentatie-gasita,2,https://firmdex.ro/,,https://firmdex.ro/llms.txt,neanalizat
 funky-citizens,https://funky.ong/,documentatie-gasita,4,,https://funky.ong/despre-noi/|https://funky.ong/despre-funky-citizens/obiectivele-noastre/|https://funky.ong/utile/,,neanalizat
 geamanul-european,https://geamanuleuropean.ro/,documentatie-neconfirmata,1,,,,neanalizat
 generatiile-romaniei,https://romaniainteractiva.ro/generatii/,documentatie-gasita,1,https://romaniainteractiva.ro/generatii/,,,neanalizat
@@ -105,6 +108,7 @@ igov-analiza-presei,https://igov.ro/analiza-presei/,documentatie-neconfirmata,1,
 imobile-rapps,https://rapps.mirceaserdin.ro/,documentatie-neconfirmata,1,,,,neanalizat
 ineter,https://ineter.ro/,documentatie-gasita,5,https://ineter.ro/surse/|https://ineter.ro/wp-json/ineter/v1/sources,https://ineter.ro/despre/,https://ineter.ro/llms.txt,neanalizat
 inovarepublica,https://inovarepublica.ro/,documentatie-gasita,2,,https://inovarepublica.ro/|https://inovarepublica.ro/despre-noi/,,neanalizat
+inromania-work,https://inromania.work/,documentatie-gasita,5,,https://inromania.work/en/about/|https://inromania.work/en/facts/|https://inromania.work/en/facts.md,https://inromania.work/llms.txt,neanalizat
 ins-gov2,https://ins.gov2.ro/,documentatie-gasita,2,,,https://ins.gov2.ro/llms.txt,neanalizat
 insseption,https://insse.csaladen.es/,documentatie-gasita,2,,https://insse.csaladen.es/docs/en,,neanalizat
 interoperabilitate,https://interoperabilitate.ro/,documentatie-gasita,3,https://interoperabilitate.ro/|https://interoperabilitate.ro/despre/|https://interoperabilitate.ro/despre/,https://interoperabilitate.ro/despre/|https://interoperabilitate.ro/despre/,,neanalizat
