@@ -1,5 +1,19 @@
 # Activity
 
+## 2026-12-07 — New entries inromania.work and Galagie; main is green again
+
+**Done**
+- `/add-new-url` added `inromania-work` (resursa) and `galagie` (proiect), both `acceptat`. Relations L461–L462 and L465–L466 (authors Curaj Înainte and Uzina din Nori, `rol_neconfirmat`).
+- Pull request #15 (the `textdelege` test fix) merged into `main`, then Galagie and a backlog item (editor flags: featured, notes, hidden rank).
+- Measured: 1657 unit tests, all pass, 10 skipped. `validate.py --publication`: 0 errors, 3 warnings. Build: 205 entries.
+
+**Hard**
+- Two sessions added entries in parallel. Both took the next free `L` numbers (L463–L464), so Galagie moved to L465–L466. A separate branch for each content change caused the clash and a stacked pull request.
+- Serper has no credits. Brave sends no query for an entry whose name equals its domain (`search.plan`), so inromania.work has no mention rows. All 20 Brave rows of Galagie are unrelated: „gălăgie” is a common word.
+
+**Decided**
+- Content (new entries) goes straight to `main`, without a branch or pull request. The owner asked for it. Cost: no CI run before the merge, so run `validate.py --publication` and the unit tests before the push.
+
 ## 2026-12-05 — Six tests failed on main after an entry was hidden
 
 **Done**

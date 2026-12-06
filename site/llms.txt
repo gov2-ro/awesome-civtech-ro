@@ -7,6 +7,9 @@ Fiecare intrare are o pagină proprie la https://civtech.gov2.ro/<tip>/<slug>/ (
 (activ, offline, arhivat) vine dintr-o verificare automată a site-ului; ultima verificare: 2026-12-06. Textele sunt în
 limba română. Datele sunt reutilizabile conform EUPL v1.2.
 
+Agenții pot interoga catalogul prin serverul MCP Baby INA (https://api-civtech.gov2.ro/mcp; unelte: find_projects, get_project,
+get_variable, list_vocabulary). Explicația: https://github.com/gov2-ro/awesome-civtech-ro/blob/main/docs/baby-ina/explicatie.md
+
 ## Date
 
 - [data.json](https://civtech.gov2.ro/data.json): toate intrările, cu taxonomia, linkurile, starea și scorul de relevanță
