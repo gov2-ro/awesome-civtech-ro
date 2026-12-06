@@ -44,4 +44,7 @@ Second row (good, but weaker or slower): `solomonar` (146.791 declarații de ave
 
 ## Next step
 
+The owner wants a script that fetches new figures from all sites, and a dashboard on civtech.gov2.ro (backlog, 2026-12-07). This list is its first input.
+
+
 A Sonnet brief, under the rules of package F: for candidates 1–8, find a machine-readable source (at most 6 requests for each host), record the recipe, the licence and CORS, and stop at a login, a key or a CAPTCHA.

@@ -4,14 +4,17 @@
 
 **Done**
 - Chrome loaded each catalogue URL once (214 entries, 6 at a time) and saved a screenshot and the page text. The 8 entries on forbidden hosts got no request. Six Sonnet agents read the screenshots, gave a verdict, and copied the headline figures.
-- `intrari.csv`: 12 entries `offline`, 3 `arhivat`; the evidence and the date are in `nota`. For sale (Nameshift): `bani-pierduti`, `harta-banilor-publici`, `mari-corupti`. No DNS: `domnule-primar`, `harta-taierilor`, `hoover`, `jailando`, `nu-astepta-supereroi`, `political-colours`. Hosting default page: `multumesc`. HTTP 404: `muzeul-coruptiei`. Paused Vercel deployment: `testvot`. `arhivat`: `harta-politicii`, `site-uri-utile-funky`, `etherpad-situri-civice`. `hoover` is also `ascuns` (the owner's note).
+- `intrari.csv`: 14 entries `offline`, 3 `arhivat`; the evidence and the date are in `nota`. For sale (Nameshift): `bani-pierduti`, `harta-banilor-publici`, `mari-corupti`. No DNS: `domnule-primar`, `harta-taierilor`, `hoover`, `jailando`, `nu-astepta-supereroi`, `political-colours`. Hosting default page: `multumesc`. HTTP 404: `muzeul-coruptiei`. Paused Vercel deployment: `testvot`. `arhivat`: `harta-politicii`, `site-uri-utile-funky`, `etherpad-situri-civice`. `hoover` is also `ascuns` (the owner's note).
+- Owner decision: `banii-nostri` (Cloudflare 521) and `statul-digital` (HTTP 410, „Acest proiect a fost retras”) are `offline` and `ascuns`. Their data-set cards S007, S052 and S053 are removed (two were `acceptat`).
+- Backlog: a script that fetches the figures from all sites, and a dashboard on this site (owner request).
 - `docs/reports/site-check-2026-12-07.csv` (verdict for each entry) and `docs/reports/civic-figures-candidates-2026-12-07.md` (12 ranked candidates for the civic section of gov2.ro).
 - `inventory_report.py` ran again: `acoperire.csv` and `inventory-expansion.md` follow the new states.
-- Measured: verdicts 173 activ, 16 offline, 12 not checked, 7 stale, 3 for sale, 2 moved, 1 bot wall. 1657 unit tests, all pass, 10 skipped. `validate.py --publication`: 0 errors, 5 warnings (3 before). Build: 204 public entries, 184 activ, 6 arhivat, 13 offline.
+- Measured: verdicts 173 activ, 16 offline, 12 not checked, 7 stale, 3 for sale, 2 moved, 1 bot wall. 1657 unit tests, all pass, 10 skipped. `validate.py --publication`: 0 errors, 8 warnings (3 before; the 5 new ones are accepted questions of `hoover` and `banii-nostri`). Build: 202 public entries, 182 activ, 6 arhivat, 13 offline.
 
 **Hard**
-- `offline` on `banii-nostri` and `statul-digital` gave 3 errors: an inactive entry may not have a data-set card, and the owner accepted two of those cards. The two entries keep an empty `stare` and a note.
+- `offline` on `banii-nostri` and `statul-digital` gave 3 errors: an inactive entry may not have a data-set card. The owner then removed the cards.
 - `inventory_report.py` must run after any change of `stare`, or `test_inventory_report` fails.
+- Hiding `banii-nostri` broke the setup of `test_ina.Admission` and `ToolAdmission`. A selector of a real variable group still names the hidden entry, and the fixture looked it up in the public index. The fixture now skips an entry that is not public. The fixtures copy the real data root, so the same defect can return (see 2026-12-05).
 - Five live sites refused the cookie CSS (CSP `style-src 'self'`); the first pass counted them as errors. The retry ignores that failure. `scoalapentrudemocratie.ro` failed once (HTTP/2 error), then answered 200.
 - Two reviewers read mostly the page text, not every screenshot. I checked the 9 status changes on the screenshots myself.
 

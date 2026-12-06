@@ -300,7 +300,8 @@ class Admission(unittest.TestCase):
                 for s in g["selectors"]:
                     for slug in s["projects"]:
                         alone = sum(slug in t["projects"] for t in g["selectors"]) == 1
-                        if alone and any(v["id"] == g["id"] for v in entry(R, slug)["variables"]) and not cls.picks:
+                        public = any(e["slug"] == slug for e in R["entries"])  # a selector can still name a hidden entry
+                        if alone and public and any(v["id"] == g["id"] for v in entry(R, slug)["variables"]) and not cls.picks:
                             s["stare"] = "propus"
                             cls.picks = {"group": g["id"], "slug": slug}
 

@@ -1,7 +1,7 @@
 # CivTech România
 
 > Colecție curatoriată de proiecte civic tech, organizații și resurse din România: instrumente civice, date deschise
-> și proiecte de bună guvernare. 147 proiecte, 16 organizații, 14 resurse, 27 analize și investigații.
+> și proiecte de bună guvernare. 146 proiecte, 16 organizații, 14 resurse, 26 analize și investigații.
 
 Fiecare intrare are o pagină proprie la https://civtech.gov2.ro/<tip>/<slug>/ (tip: proiect, organizatie, resursa, publicatie). Starea
 (activ, offline, arhivat) vine dintr-o verificare automată a site-ului; ultima verificare: 2026-12-06. Textele sunt în
@@ -70,7 +70,6 @@ get_variable, list_vocabulary). Explicația: https://github.com/gov2-ro/awesome-
 
 - [Achiziții directe TI 2026](https://civtech.gov2.ro/proiect/achizitii-directe-ti-2026/): Dashboard cu semnale de verificat în achizițiile directe, T1 2026. Site: https://achizitii-directe-ti-2026.mariuscomper.uk/
 - [A Făcut?](https://civtech.gov2.ro/proiect/afacut/): Verifică investițiile publice din localitatea ta. Site: https://afacut.ro/
-- [Banii Noștri](https://civtech.gov2.ro/proiect/banii-nostri/): Achiziții publice, buget și finanțare politică. Site: https://baniinostri.info
 - [Bani pierduți](https://civtech.gov2.ro/proiect/bani-pierduti/) (offline): Site: https://www.banipierduti.ro
 - [Ce cumpără primăria](https://civtech.gov2.ro/proiect/ce-cumpara-primaria/): Achizițiile primăriilor, pe localități. Site: https://cecumparaprimaria.vercel.app/
 - [ChatCodFiscal](https://civtech.gov2.ro/proiect/chatcodfiscal/): Legislația fiscală, pentru oameni și agenți AI, prin MCP. Site: https://chatcodfiscal.ro/
@@ -246,7 +245,6 @@ get_variable, list_vocabulary). Explicația: https://github.com/gov2-ro/awesome-
 ## Analize & investigații
 
 - [429 de primării mai puțin](https://civtech.gov2.ro/publicatie/comasarea-comunelor/): Harta comunelor sub 1.500 de locuitori înainte și după comasare, cu costul administrației. Site: https://romaniainteractiva.ro/comasare/
-- [Arhitectura invizibilă a statului digital](https://civtech.gov2.ro/publicatie/statul-digital/): Harta celor 136 de baze de date din Cloudul Privat Guvernamental. Site: https://mariuscomper.uk/statul-digital/
 - [Calendarul strategic al României](https://civtech.gov2.ro/publicatie/calendar-strategic/): Cele 89 de strategii guvernamentale pe o cronologie: adoptare, întârziere, expirare. Site: https://romaniainteractiva.ro/strategii/
 - [Ce face statul cu 1.000 de lei?](https://civtech.gov2.ro/publicatie/ce-face-statul-cu-1000-de-lei/): Veniturile și cheltuielile statului, explicate la 1.000 de lei. Site: https://mariuscomper.uk/ce-face-statul-cu-1000-de-lei/
 - [Câți pacienți are un medic?](https://civtech.gov2.ro/publicatie/pacienti-medic/): Locuitori la un medic, pe județe, 2012–2025, și comune fără medic de familie. Site: https://romaniainteractiva.ro/pacienti-medic/
