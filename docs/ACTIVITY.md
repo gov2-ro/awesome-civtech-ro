@@ -1,5 +1,20 @@
 # Activity
 
+## 2026-12-05 — Six tests failed on main after an entry was hidden
+
+**Done**
+- `textdelege` became `arhivat` and `ascuns` (pull request #13). Six unit tests failed on `main` after that; the site still deployed.
+- `scripts/data_cards_fixture.py`: the fixture now sets the state of its own entry in the temporary copy (public, not retired). Four tests of `test_data_cards` pass again.
+- `scripts/test_taxonomy_v2.py`: the warning test compares with the warning count of the unchanged data, not with the fixed number 1.
+- `scripts/inventory_report.py` ran: `acoperire.csv` and `docs/reports/inventory-expansion.md` are current.
+- Measured: 1657 unit tests, all pass, 10 skipped. `validate.py --publication`: 0 errors, 3 warnings.
+
+**Hard**
+- The fixtures copy the real data root. A change of one real row broke tests of an unrelated feature.
+
+**Decided**
+- The accepted questions Q318 to Q320 of the hidden entry stay `acceptat`. Reason: the entry is hidden because its site is switched off for a time; the index already omits the questions. Cost: `validate.py` prints 3 warnings until the owner decides on the entry.
+
 ## 2026-12-05 — Baby INA on the site
 
 **Done**
