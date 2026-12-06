@@ -175,7 +175,7 @@ distanta-spital,proiect,,neinvestigat-in-lot,0,0,,0,0,0,,,,,,"Căutați document
 mortalitate-evitabila,publicatie,baza,cu-surse-structurate,1,29,0,0,0,29,0,0,1,Citit ca literale de script; limita de eșantionare a fost atinsă. Setul Eurostat hlth_cd_apr nu a fost cerut separat.,,Verificați setul Eurostat hlth_cd_apr ca sursă proprie (INS/Eurostat) și propuneți furnizorul.
 pacienti-medic,publicatie,,neinvestigat-in-lot,0,0,,0,0,0,,,,,,"Căutați documentație, o schemă sau un export. Lipsa extragerii nu înseamnă lipsa datelor."
 uniranking-ro,proiect,,neinvestigat-in-lot,0,0,,0,0,0,,,,,,"Căutați documentație, o schemă sau un export. Lipsa extragerii nu înseamnă lipsa datelor."
-textdelege,proiect,,neinvestigat-in-lot,0,0,,0,0,0,,,,,,"Căutați documentație, o schemă sau un export. Lipsa extragerii nu înseamnă lipsa datelor."
+textdelege,proiect,,inactiv,0,0,,0,0,0,,,,,,
 nedrept,proiect,,neinvestigat-in-lot,0,0,,0,0,0,,,,,,"Căutați documentație, o schemă sau un export. Lipsa extragerii nu înseamnă lipsa datelor."
 civicom,proiect,,neinvestigat-in-lot,0,0,,0,0,0,,,,,,"Căutați documentație, o schemă sau un export. Lipsa extragerii nu înseamnă lipsa datelor."
 prevehub,organizatie,,in-afara-ariei,0,0,,0,0,0,,,,,,
@@ -208,3 +208,4 @@ ro-vibe,resursa,,neinvestigat-in-lot,0,0,,0,0,0,,,,,,"Căutați documentație, o
 tabela-gara-de-nord,proiect,,neinvestigat-in-lot,0,0,,0,0,0,,,,,,
 acelasi-drum-cu-trenul,proiect,,neinvestigat-in-lot,0,0,,0,0,0,,,,,,"Căutați documentație, o schemă sau un export. Lipsa extragerii nu înseamnă lipsa datelor."
 structured-world,organizatie,,in-afara-ariei,0,0,,0,0,0,,,,,,
+inromania-work,resursa,,fara-date,0,0,,0,0,0,,,,,,

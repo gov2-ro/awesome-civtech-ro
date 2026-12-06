@@ -1,11 +1,14 @@
 # CivTech România
 
 > Colecție curatoriată de proiecte civic tech, organizații și resurse din România: instrumente civice, date deschise
-> și proiecte de bună guvernare. 145 proiecte, 16 organizații, 13 resurse, 27 analize și investigații.
+> și proiecte de bună guvernare. 144 proiecte, 16 organizații, 14 resurse, 27 analize și investigații.
 
 Fiecare intrare are o pagină proprie la https://civtech.gov2.ro/<tip>/<slug>/ (tip: proiect, organizatie, resursa, publicatie). Starea
-(activ, offline, arhivat) vine dintr-o verificare automată a site-ului; ultima verificare: 2026-12-02. Textele sunt în
+(activ, offline, arhivat) vine dintr-o verificare automată a site-ului; ultima verificare: 2026-12-06. Textele sunt în
 limba română. Datele sunt reutilizabile conform EUPL v1.2.
+
+Agenții pot interoga catalogul prin serverul MCP Baby INA (https://api-civtech.gov2.ro/mcp; unelte: find_projects, get_project,
+get_variable, list_vocabulary). Explicația: https://github.com/gov2-ro/awesome-civtech-ro/blob/main/docs/baby-ina/explicatie.md
 
 ## Date
 
@@ -100,7 +103,6 @@ limba română. Datele sunt reutilizabile conform EUPL v1.2.
 - [Onorata Instanță](https://civtech.gov2.ro/proiect/onorata-instanta/): Site: https://www.onoratainstanta.ro
 - [Păgubiți.ro](https://civtech.gov2.ro/proiect/pagubiti/): Procese de masă și acțiuni colective din instanțe, după pârât. Site: https://endimion2k.github.io/zamolxis/
 - [Portal Just Modern](https://civtech.gov2.ro/proiect/portal-just-modern/): Căutarea dosarelor și termenelor din instanțe. Site: https://portaljustmodern.ro/
-- [Textdelege](https://civtech.gov2.ro/proiect/textdelege/): Legile României cu istoricul fiecărui articol. Site: https://textdelege.ro/
 
 ## Proiecte: Media și informare
 
@@ -224,6 +226,7 @@ limba română. Datele sunt reutilizabile conform EUPL v1.2.
 - [Ghiduri politici publice, monitorizare date](https://civtech.gov2.ro/resursa/ghiduri-efor/): Detectorul de bani publici, ghid politici publice, baze de date pentru investigații financiare. Site: https://expertforum.ro/ghiduri/
 - [gov2.ro](https://civtech.gov2.ro/resursa/gov2-ro/): Proiecte independente care fac datele publice mai ușor de găsit și de folosit. Site: https://gov2.ro/
 - [Hack for Facts](https://civtech.gov2.ro/resursa/hack-for-facts/): Catalog curatoriat de proiecte civic tech din România, pe categorii. Site: https://hackforfacts.amplifyong.ro/proiecte
+- [inromania.work](https://civtech.gov2.ro/resursa/inromania-work/): Ghid gratuit pentru lucrătorii străini în România, în 16 limbi. Site: https://inromania.work/
 - [Listă publicații independente](https://civtech.gov2.ro/resursa/jurnalism-independent/): Listă filtrabilă a publicațiilor de presă independentă din România. Site: https://gov2.ro/liste/jurnalism/
 - [Marius Comper · Proiecte publice](https://civtech.gov2.ro/resursa/marius-comper/): Biblioteca proiectelor lui Marius Comper, cu filtre pe subiect, format și limbă. Site: https://mariuscomper.uk/proiecte/
 - [Monitorizarea Planului Național privind Deceniul Digital](https://civtech.gov2.ro/resursa/monitorizare-plan-digital-national/): și evaluarea progresului inițiativelor de incluziune digitală din România. Site: https://www.crpe.ro/ro/295766-2/

@@ -12204,6 +12204,99 @@
         "Inventar parțial. Controalele HTML și tipurile observate nu definesc întregul model de date.",
         "Nu s-a verificat un dicționar sau o schemă de date în această trecere."
       ]
+    },
+    {
+      "slug": "inromania-work",
+      "nume": "inromania.work",
+      "stare": "propunere",
+      "completitudine": "partial",
+      "scop": "Ghid gratuit pentru lucrătorii străini în România, în 16 limbi",
+      "permite": [],
+      "formate_catalogate": [
+        "Ghid"
+      ],
+      "baza_descrierii": {
+        "tabel": "intrari.csv",
+        "slug": "inromania-work"
+      },
+      "intrari_utilizator": [
+        {
+          "nume": "wr-cc-stats",
+          "rol": "control-utilizator",
+          "tip_control_html": "checkbox",
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://inromania.work/",
+            "sha256": "07ea8394944890fcdee23dd56da8849878760bac3ccd76ce834f69ad14f84dbf",
+            "sha256_lista_controale": "4bcfa2ceebcc2e8d4f23e57ccf1645ced0b7c3015038c4a65114e8df60b49dd5",
+            "pointer_snapshot": "/input_candidates/1",
+            "snapshot": "documentare/pagini/4208a2bdf5eabd85a12245a4.json"
+          }
+        },
+        {
+          "nume": "wr-cc-ads",
+          "rol": "control-utilizator",
+          "tip_control_html": "checkbox",
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://inromania.work/",
+            "sha256": "07ea8394944890fcdee23dd56da8849878760bac3ccd76ce834f69ad14f84dbf",
+            "sha256_lista_controale": "4bcfa2ceebcc2e8d4f23e57ccf1645ced0b7c3015038c4a65114e8df60b49dd5",
+            "pointer_snapshot": "/input_candidates/2",
+            "snapshot": "documentare/pagini/4208a2bdf5eabd85a12245a4.json"
+          }
+        },
+        {
+          "nume": "text",
+          "rol": "control-utilizator",
+          "tip_control_html": null,
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://inromania.work/en/about/",
+            "sha256": "2b19db3685ad3a580e7b2da66ff3270e4bf9031f261e57cdf22dc4144806612a",
+            "sha256_lista_controale": "2483a7471afc51866a86a249bd86841bc57ce951e54eecb6864214df681d9e84",
+            "pointer_snapshot": "/input_candidates/3",
+            "snapshot": "documentare/pagini/d85f8d0e788573dfb56c0c22.json"
+          }
+        },
+        {
+          "nume": "contact",
+          "rol": "control-utilizator",
+          "tip_control_html": "text",
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://inromania.work/en/about/",
+            "sha256": "2b19db3685ad3a580e7b2da66ff3270e4bf9031f261e57cdf22dc4144806612a",
+            "sha256_lista_controale": "2483a7471afc51866a86a249bd86841bc57ce951e54eecb6864214df681d9e84",
+            "pointer_snapshot": "/input_candidates/4",
+            "snapshot": "documentare/pagini/d85f8d0e788573dfb56c0c22.json"
+          }
+        },
+        {
+          "nume": "website",
+          "rol": "control-utilizator",
+          "tip_control_html": "text",
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://inromania.work/en/about/",
+            "sha256": "2b19db3685ad3a580e7b2da66ff3270e4bf9031f261e57cdf22dc4144806612a",
+            "sha256_lista_controale": "2483a7471afc51866a86a249bd86841bc57ce951e54eecb6864214df681d9e84",
+            "pointer_snapshot": "/input_candidates/5",
+            "snapshot": "documentare/pagini/d85f8d0e788573dfb56c0c22.json"
+          }
+        }
+      ],
+      "surse_structurate": [],
+      "campuri_din_surse": 0,
+      "lacune": [
+        "Inventar parțial. Controalele HTML și tipurile observate nu definesc întregul model de date.",
+        "Nu s-a verificat un dicționar sau o schemă de date în această trecere."
+      ]
     }
   ]
 }

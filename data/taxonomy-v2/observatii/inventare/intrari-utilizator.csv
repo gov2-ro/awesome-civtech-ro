@@ -472,3 +472,8 @@ acelasi-drum-cu-trenul,inA,,,https://nicolaeurs.ro/trenul/,/input_candidates/0,c
 acelasi-drum-cu-trenul,inB,,,https://nicolaeurs.ro/trenul/,/input_candidates/1,control-html-candidat
 acelasi-drum-cu-trenul,chg,checkbox,,https://nicolaeurs.ro/trenul/,/input_candidates/2,control-html-candidat
 acelasi-drum-cu-trenul,inG,,,https://nicolaeurs.ro/trenul/,/input_candidates/3,control-html-candidat
+inromania-work,wr-cc-stats,checkbox,,https://inromania.work/,/input_candidates/1,control-html-candidat
+inromania-work,wr-cc-ads,checkbox,,https://inromania.work/,/input_candidates/2,control-html-candidat
+inromania-work,text,,,https://inromania.work/en/about/,/input_candidates/3,control-html-candidat
+inromania-work,contact,text,,https://inromania.work/en/about/,/input_candidates/4,control-html-candidat
+inromania-work,website,text,,https://inromania.work/en/about/,/input_candidates/5,control-html-candidat

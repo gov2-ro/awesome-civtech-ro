@@ -7463,6 +7463,100 @@
       ]
     },
     {
+      "slug": "inromania-work",
+      "url": "https://inromania.work/",
+      "state": "documentatie-gasita",
+      "inventory_completeness": "neanalizat",
+      "pages": [
+        {
+          "url": "https://inromania.work/",
+          "final_url": "https://inromania.work/",
+          "http_status": 200,
+          "fetched_at": "2026-12-06T07:18:20.578786+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "pagina",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Work in Romania: permits, rights, pay and help in your language | inromania.work",
+          "sections": [],
+          "sha256": "07ea8394944890fcdee23dd56da8849878760bac3ccd76ce834f69ad14f84dbf",
+          "snapshot": "pagini/4208a2bdf5eabd85a12245a4.json",
+          "text_chars": 7604
+        },
+        {
+          "url": "https://inromania.work/llms.txt",
+          "final_url": "https://inromania.work/llms.txt",
+          "http_status": 200,
+          "fetched_at": "2026-12-06T07:18:20.782316+00:00",
+          "content_type": "text/plain",
+          "state": "colectat",
+          "kind": "llms",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "",
+          "sections": [],
+          "sha256": "eb90a24f4d24482d751734a95d9c3b22ac88295a4e186fb7300488d1a3a5ba70",
+          "snapshot": "pagini/5b43c079b374abc02e31318c.json",
+          "text_chars": 4728
+        },
+        {
+          "url": "https://inromania.work/en/about/",
+          "final_url": "https://inromania.work/en/about/",
+          "http_status": 200,
+          "fetched_at": "2026-12-06T07:18:21.347216+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "despre",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "About inromania.work: who we are and how we translate | inromania.work",
+          "sections": [
+            {
+              "kind": "despre",
+              "heading": "About this site",
+              "url": "https://inromania.work/en/about/"
+            }
+          ],
+          "sha256": "2b19db3685ad3a580e7b2da66ff3270e4bf9031f261e57cdf22dc4144806612a",
+          "snapshot": "pagini/d85f8d0e788573dfb56c0c22.json",
+          "text_chars": 4101
+        },
+        {
+          "url": "https://inromania.work/en/facts/",
+          "final_url": "https://inromania.work/en/facts/",
+          "http_status": 200,
+          "fetched_at": "2026-12-06T07:18:22.165434+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "despre",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Fun facts about Romania | inromania.work",
+          "sections": [],
+          "sha256": "d5505be8313b0cb89f1a570815c8017884fa05997d9cd1c746ac221e93c5c9fe",
+          "snapshot": "pagini/7a0cd60a02270d602f4b65ab.json",
+          "text_chars": 5572
+        },
+        {
+          "url": "https://inromania.work/en/facts.md",
+          "final_url": "https://inromania.work/en/facts.md",
+          "http_status": 200,
+          "fetched_at": "2026-12-06T07:18:22.317926+00:00",
+          "content_type": "text/markdown",
+          "state": "colectat",
+          "kind": "despre",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "",
+          "sections": [],
+          "sha256": "d08cd368327078c4ae314f913ba11adfcb3dc6cb64fe2a01dd43b178c26c54dd",
+          "snapshot": "pagini/e72fe016465f820a04cdb4fd.json",
+          "text_chars": 3151
+        }
+      ]
+    },
+    {
       "slug": "ins-gov2",
       "url": "https://ins.gov2.ro/",
       "state": "documentatie-gasita",
