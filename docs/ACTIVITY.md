@@ -55,6 +55,23 @@
 **Decided**
 - Content (new entries) goes straight to `main`, without a branch or pull request. The owner asked for it. Cost: no CI run before the merge, so run `validate.py --publication` and the unit tests before the push.
 
+## 2026-12-06 — Three new entries: FirmDex, EtnoAtlas, Adeveri (`/add-new-url`)
+
+**Done**
+- `firmdex`, `etnoatlas` and `adeveri` are in `intrari.csv` as `acceptat` (PR #17, commit `7d1769c`). The PR also carries the pending `inromania-work` row.
+- `relatii.csv`: L463 (EtnoAtlas → Cătălin Alexa) and L464 (Adeveri → STEMDARK S.R.L.), both `rol_neconfirmat`. FirmDex names no operator, so it has no row.
+- `registru.horecaos.org` is already the entry `registrul-firmelor`. Nothing was added.
+- Public build: 204 entries. The three pages return HTTP 200 on civtech.gov2.ro.
+
+**Hard**
+- Serper answered `HTTP 400 Not enough credits`. The search used Brave only (one request for each entry).
+- Mentions: FirmDex 16 rows, all `firmdex.net` / `firmdex.de` (other companies). EtnoAtlas 8 rows, 1 relevant. Adeveri 18 rows, 1 relevant; the other 17 are dictionary pages of the verb „a adeveri”. No row was pruned.
+- `validate.py` refuses a child subject (`subiect:firme`) in `subiect_principal` or `subiecte`. Only root groups go there; the children go in `teme`.
+
+**Decided**
+- Adeveri: `civictech_original=1`. The first classification said „commercial” (0). That was wrong: I read only the table of contents of `/termeni`, which names „Planuri plătite”. Section 11 says that the service has no paid plans. The owner corrected it.
+- PR #17 was merged with failed `data` and `browser` checks. The same tests fail on `main` since `textdelege` is hidden (see BACKLOG, Bugs). The PR added no new failure, and it fixed `test_inventory_report`.
+
 ## 2026-12-05 — Six tests failed on main after an entry was hidden
 
 **Done**

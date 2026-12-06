@@ -6,6 +6,8 @@ Statuses: `[ ]` open, `[~]` in progress, `[x]` done, `[-]` dropped.
 
 - [x] `validate.yml` fails since at least 2026-11-24 on one test: `test_data_cards.ValidateScript.test_an_error_fails_the_publication_gate_and_names_the_line`. The workflow sets `GITHUB_ACTIONS`, so `validate.py` prints a GitHub annotation. The test expects the plain format `fise-date.csv:3: error: …`. Fixed 2026-11-28: the test removes `GITHUB_ACTIONS` from the environment of the script. Seen in runs 45389824682, 45652556845 and 46178499864.
 
+- [x] `validate.yml` fails on `main` since `textdelege` is hidden (PR #13). Five unit tests use its fixture data-set card: `test_data_cards.Build` (2), `Checks.test_the_fixture_cards_are_clean`, `ValidateScript.test_the_fixture_cards_pass_the_publication_gate`, and `test_taxonomy_v2.RelationToData.test_validate_warns_when_a_fara_date_entry_has_extracted_fields_and_does_not_fail` (it counts warnings; the three `textdelege` question warnings change the count). The browser check „an entry with a card and no inventory shows the card” fails for the same reason. Fix: move the fixture card to a visible entry, and count only the warning under test. Seen in runs 47700147501 (PR #17) and the last `main` run before it. Fixed 2026-12-05 (PR #15, commit `fae0505`): the fixtures set the state of their own entry, and the warning test compares with the unchanged data.
+
 ## Site check — 2026-12-07
 
 One Chrome load of each catalogue URL, a screenshot, and a Sonnet review. Results: `docs/reports/site-check-2026-12-07.csv`.
