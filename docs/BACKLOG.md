@@ -6,6 +6,14 @@ Statuses: `[ ]` open, `[~]` in progress, `[x]` done, `[-]` dropped.
 
 - [x] `validate.yml` fails since at least 2026-11-24 on one test: `test_data_cards.ValidateScript.test_an_error_fails_the_publication_gate_and_names_the_line`. The workflow sets `GITHUB_ACTIONS`, so `validate.py` prints a GitHub annotation. The test expects the plain format `fise-date.csv:3: error: …`. Fixed 2026-11-28: the test removes `GITHUB_ACTIONS` from the environment of the script. Seen in runs 45389824682, 45652556845 and 46178499864.
 
+## Editor flags: featured, notes and a hidden rank — 2026-12-06
+
+Waits for owner: the owner wants to mark some entries "featured", write notes, and give each entry a hidden rank that feeds the "Relevanță" sort. Not now; the owner will say when.
+- [ ] Decide the storage. A column added by hand in the Sheet tab `v2-intrari` breaks `sheets.py pull` and `push` (row 1 must equal the schema headers). A new column needs the schema (`schema.json` headers, `common.py`, `build.py`, `DATA-SCHEMA.md`) and then a Sheet push. A separate Sheet tab keyed by `slug` needs no schema change but needs a loader.
+- [ ] Featured flag: a column and a "featured" filter or section on the site, if the site must show it.
+- [ ] Hidden rank: a numeric editor column, never shown. `score` in `build.py` (activity 30, reach 25, volume 15, longevity 15, documentation 15) would add it or use it as a tie-break. Decide the weight first.
+- [ ] Notes: `nota` already holds editor notes and syncs; the owner uses it now.
+
 ## External review of `/date/` and the taxonomy — 2026-11-23
 
 Source: „Revizie: awesome-civtech-ro și civtech.gov2.ro/date” (23 Nov 2026, 7 pages, counted at commit `7b476a5`), sent by [eek](https://github.com/eek) — thanks, local copy `tmp/261123/Revizie civtech.gov2.ro_date.pdf` (not tracked). It also summarises two other model reviews (Gemini, GPT); their full answers are not in this repository.
