@@ -1,7 +1,7 @@
 # CivTech România
 
 > Colecție curatoriată de proiecte civic tech, organizații și resurse din România: instrumente civice, date deschise
-> și proiecte de bună guvernare. 148 proiecte, 16 organizații, 14 resurse, 27 analize și investigații.
+> și proiecte de bună guvernare. 147 proiecte, 16 organizații, 14 resurse, 27 analize și investigații.
 
 Fiecare intrare are o pagină proprie la https://civtech.gov2.ro/<tip>/<slug>/ (tip: proiect, organizatie, resursa, publicatie). Starea
 (activ, offline, arhivat) vine dintr-o verificare automată a site-ului; ultima verificare: 2026-12-06. Textele sunt în
@@ -31,7 +31,7 @@ get_variable, list_vocabulary). Explicația: https://github.com/gov2-ro/awesome-
 - [EuropeScope](https://civtech.gov2.ro/proiect/europescope/): Activitatea Parlamentului European și a Consiliului UE. Site: https://www.europescope.eu/
 - [Galagie](https://civtech.gov2.ro/proiect/galagie/): Subiectele zilei din presă și cum le citesc partidele parlamentare. Site: https://galagie.ro/
 - [gio](https://civtech.gov2.ro/proiect/gio/): Explorează relațiile din România citate în videourile lui Valeriu Nicolae. Site: https://gio.ciolan.io/
-- [Harta Politicii](https://civtech.gov2.ro/proiect/harta-politicii/) (offline): Site: https://www.hartapoliticii.ro
+- [Harta Politicii](https://civtech.gov2.ro/proiect/harta-politicii/) (arhivat): Site: https://www.hartapoliticii.ro
 - [Hotărâri.ro](https://civtech.gov2.ro/proiect/hotarari/): Arhivă căutabilă de hotărâri ale consiliilor locale din România. Site: https://hotarari.ro/
 - [iGov](https://civtech.gov2.ro/proiect/igov/): Rapoarte verificabile din surse publice. Site: https://igov.ro/
 - [ineter](https://civtech.gov2.ro/proiect/ineter/): Comunicarea statului român, direct de la sursă, într-un singur flux. Site: https://ineter.ro/
@@ -48,7 +48,7 @@ get_variable, list_vocabulary). Explicația: https://github.com/gov2-ro/awesome-
 - [Parlament Transparent](https://civtech.gov2.ro/proiect/parlament-transparent/) (offline): Site: https://parlament.openpolitics.ro
 - [Pe propria răspundere](https://civtech.gov2.ro/proiect/monitorul-ai-integritate/): Analiză declarații avere & interese. Site: https://monitorul.ai/integritate
 - [Piața de Șpagă](https://civtech.gov2.ro/proiect/piata-de-spaga/) (offline): Site: https://www.piatadespaga.ro
-- [Political Colours](https://civtech.gov2.ro/proiect/political-colours/) (arhivat): Culoarea politică a primarilor, pe hartă. Site: https://www.politicalcolours.ro
+- [Political Colours](https://civtech.gov2.ro/proiect/political-colours/) (offline): Culoarea politică a primarilor, pe hartă. Site: https://www.politicalcolours.ro
 - [Politicieni Corupți](https://civtech.gov2.ro/proiect/politicieni-corupti/): Arhivă independentă despre corupție și integritate. Site: https://politicieni-corupti.ro/
 - [Rezultate Vot](https://civtech.gov2.ro/proiect/rezultate-vot/): Site: https://rezultatevot.ro/
 - [România Interactivă](https://civtech.gov2.ro/proiect/romania-interactiva/): Clasamente, calculatoare și vizualizări din date oficiale. Site: https://romaniainteractiva.ro/
@@ -58,7 +58,7 @@ get_variable, list_vocabulary). Explicația: https://github.com/gov2-ro/awesome-
 - [Sondajele României](https://civtech.gov2.ro/proiect/sondajele-romaniei/): Media ponderată a sondajelor electorale din România, din 2004 încoace. Site: https://sondajeleromaniei.ro/
 - [Sondaje România](https://civtech.gov2.ro/proiect/sondaje-romania/): Agregator de sondaje electorale. Site: https://sondajeromania.ro/
 - [Statul meu](https://civtech.gov2.ro/proiect/statul-meu/): Joc despre politică, cu trei întrebări zilnice despre România reală. Site: https://statulmeu.ro/
-- [Testvot](https://civtech.gov2.ro/proiect/testvot/): Test de afinitate politică. Site: https://www.testvot.eu
+- [Testvot](https://civtech.gov2.ro/proiect/testvot/) (offline): Test de afinitate politică. Site: https://www.testvot.eu
 - [Tipizatul](https://civtech.gov2.ro/proiect/tipizatul/): Formulare tipizate emise de instituțiile publice. Site: https://www.tipizatul.eu/
 - [Toate guvernele României de după 1989](https://civtech.gov2.ro/proiect/guverne-dupa-1989/): Cele 28 de guverne de după 1989: durată, coaliții și cum s-a încheiat fiecare. Site: https://romaniainteractiva.ro/guverne/
 - [VicHub Data](https://civtech.gov2.ro/proiect/vichub-data/): Date publice despre România, în grafice și hărți. Site: https://data.vichub.dev/
@@ -99,7 +99,7 @@ get_variable, list_vocabulary). Explicația: https://github.com/gov2-ro/awesome-
 - [Drepturi civile](https://civtech.gov2.ro/proiect/drepturi-civile/) (arhivat): Ghid despre drepturile tale în relația cu autoritățile. Site: https://www.drepturicivile.ro
 - [eContractAuto](https://civtech.gov2.ro/proiect/econtractauto/): Contractul de vânzare-cumpărare auto în trei pași. Site: https://econtractauto.ro/
 - [Ia statul la întrebări](https://civtech.gov2.ro/proiect/ia-statul-la-intrebari/) (arhivat): Cereri de informații publice (Legea 544). Site: https://www.romaniacurata.ro
-- [Jailando](https://civtech.gov2.ro/proiect/jailando/) (arhivat): Politicieni condamnați la închisoare. Site: http://jailando.com/
+- [Jailando](https://civtech.gov2.ro/proiect/jailando/) (offline): Politicieni condamnați la închisoare. Site: http://jailando.com/
 - [Monitor cetățenie](https://civtech.gov2.ro/proiect/monitor-cetatenie/): Statistici despre cererile de cetățenie română. Site: https://www.gregorieu.com/cetatenie/ro
 - [Nedrept](https://civtech.gov2.ro/proiect/nedrept/): Cazuri în care statul a acționat împotriva unor persoane. Site: https://nedrept.ro/
 - [Onorata Instanță](https://civtech.gov2.ro/proiect/onorata-instanta/): Site: https://www.onoratainstanta.ro
@@ -126,7 +126,7 @@ get_variable, list_vocabulary). Explicația: https://github.com/gov2-ro/awesome-
 - [București Verde](https://civtech.gov2.ro/proiect/bucuresti-verde/): Documentarea și sesizarea tăierilor de arbori. Site: https://bucurestiverde.ro
 - [Calendar ridicare gunoi Arad](https://civtech.gov2.ro/proiect/reciclare-arad/): Site: https://baditaflorin.github.io/calendar-ridicare-gunoi-arad/
 - [Calitatea Aerului Rădăuți](https://civtech.gov2.ro/proiect/calitate-aer-radauti/): Rețea proprie de senzori pentru calitatea aerului. Site: https://calitateaer.radautiulcivic.ro/
-- [Harta tăierilor de păduri](https://civtech.gov2.ro/proiect/harta-taierilor/) (arhivat): Site: http://harta.plantamfaptebune.ro/Public
+- [Harta tăierilor de păduri](https://civtech.gov2.ro/proiect/harta-taierilor/) (offline): Site: http://harta.plantamfaptebune.ro/Public
 - [Monitor Energie](https://civtech.gov2.ro/proiect/monitor-energie/): Platformă de monitorizare în timp real a Sistemului Energetic Național. Producția de energie electrică, consumul național, importul, exportul și fluxurile transfrontaliere din România, actualizate…. Site: https://monitorenergie.ro/
 - [Preț Baterie](https://civtech.gov2.ro/proiect/bateriefotovoltaica/): Verifică dacă oferta pentru baterie fotovoltaică are preț corect. Site: https://bateriefotovoltaica.ro/
 
@@ -158,7 +158,7 @@ get_variable, list_vocabulary). Explicația: https://github.com/gov2-ro/awesome-
 - [Civiti](https://civtech.gov2.ro/proiect/civiti/): Sesizări către primărie prin email, cu presiune colectivă. Site: https://civiti.ro/
 - [Codul urbanismului](https://civtech.gov2.ro/proiect/codurbanism/): Ce reguli se aplică terenului sau dosarului tău după Legea 169/2026. Site: https://mariuscomper.uk/codurbanism/
 - [Câte mașini are județul tău](https://civtech.gov2.ro/proiect/parc-auto-judete/): Parcul auto pe județe, 2012–2025: mașini la 1.000 de locuitori, combustibil, mărci. Site: https://romaniainteractiva.ro/masini/
-- [Domnule Primar](https://civtech.gov2.ro/proiect/domnule-primar/) (arhivat): Sesizări către primărie. Site: https://www.domnuleprimar.ro
+- [Domnule Primar](https://civtech.gov2.ro/proiect/domnule-primar/) (offline): Sesizări către primărie. Site: https://www.domnuleprimar.ro
 - [Geamănul european al județului tău](https://civtech.gov2.ro/proiect/geamanul-european/): Regiunea UE care seamănă cel mai mult cu județul tău, pe date Eurostat. Site: https://geamanuleuropean.ro/
 - [Județul tău în 8 recensăminte](https://civtech.gov2.ro/proiect/judetul-tau-in-8-recensaminte/): Populația fiecărui județ la cele opt recensăminte din 1948 până în 2021. Site: https://romaniainteractiva.ro/recensaminte/
 - [Onești City](https://civtech.gov2.ro/proiect/onesti-city/): Știri locale, anunțuri ale primăriei și sesizări. Site: https://www.onesti.city/
@@ -183,7 +183,6 @@ get_variable, list_vocabulary). Explicația: https://github.com/gov2-ro/awesome-
 
 - [Barometrul Digital](https://civtech.gov2.ro/proiect/barometrul-digital/): Securitatea site-urilor instituțiilor publice. Site: https://barometrul-digital.ro/
 - [De Obște](https://civtech.gov2.ro/proiect/de-obste/): Prototip de platformă de servicii publice digitale. Site: https://in.deobste.ro/
-- [Hoover](https://civtech.gov2.ro/proiect/hoover/) (arhivat): Motor de căutare în colecții mari de documente. Site: https://hoover.grep.ro
 - [Orașe digitale](https://civtech.gov2.ro/proiect/orase-digitale/): Indexul e-guvernării locale: 325 de orașe, 46 de indicatori, 2020–2026. Site: https://orase-digitale.ro/
 - [ro-api-hub](https://civtech.gov2.ro/proiect/ro-api-hub/): Catalog open-source al API-urilor publice și private din România. Site: https://github.com/Jamaalx/ro-api-hub
 
@@ -236,8 +235,8 @@ get_variable, list_vocabulary). Explicația: https://github.com/gov2-ro/awesome-
 - [Monitorizarea Planului Național privind Deceniul Digital](https://civtech.gov2.ro/resursa/monitorizare-plan-digital-national/): și evaluarea progresului inițiativelor de incluziune digitală din România. Site: https://www.crpe.ro/ro/295766-2/
 - [Proiecte geo-spatial.org](https://civtech.gov2.ro/resursa/proiecte-geo-spatial/): GIS. Site: https://geo-spatial.org/initiative
 - [Ro-VIBE](https://civtech.gov2.ro/resursa/ro-vibe/): Hartă a locurilor cu valoare istorică, documentate de liceeni. Site: https://ro-vibe.ro/
-- [Site-uri utile pentru cetățeni](https://civtech.gov2.ro/resursa/site-uri-utile-funky/): Lista Funky Citizens. Site: http://www.funkycitizens.org/site-uri-utile-pentru-cetateni/
-- [Situri civice (Etherpad)](https://civtech.gov2.ro/resursa/etherpad-situri-civice/): Listă colaborativă de site-uri civice. Site: https://tableta.ceata.org/p/situricivice
+- [Site-uri utile pentru cetățeni](https://civtech.gov2.ro/resursa/site-uri-utile-funky/) (arhivat): Lista Funky Citizens. Site: http://www.funkycitizens.org/site-uri-utile-pentru-cetateni/
+- [Situri civice (Etherpad)](https://civtech.gov2.ro/resursa/etherpad-situri-civice/) (arhivat): Listă colaborativă de site-uri civice. Site: https://tableta.ceata.org/p/situricivice
 - [Uzina din nori](https://civtech.gov2.ro/resursa/uzina-din-nori/): Instrumente AI pentru informare corectă, monitorizare media și fact-checking. Site: https://uzinadinnori.ro/
 
 ## Resurse: Publicație

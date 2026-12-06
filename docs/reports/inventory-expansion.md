@@ -34,7 +34,7 @@ Field-level meaning is thinner than group-level meaning. Source-declared field d
 
 ## 2. Coverage before and after
 
-The 197 projects and resources of the catalogue (the finder lists the 144 that are in scope):
+The 197 projects and resources of the catalogue (the finder lists the 143 that are in scope):
 
 | Measure | Baseline | Now |
 | --- | ---: | ---: |
@@ -57,7 +57,7 @@ The 197 projects and resources of the catalogue (the finder lists the 144 that a
 
 Review state, counted from the tracked files. Provider items (`camp` `surse_date`): 118 in all; deschis 10, acceptat 94, respins 11, amanat 0, tehnic 3. Variable groups: 46 in all; propus 0, revizuit 46, respins 0, amanat 0. Group members (selectors): 236 in all; propus 0, confirmat 236, exclus 0.
 
-Scope of the data finder (`/date/`): 144 of the 189 public projects and resources are in scope. An entry is in scope when it is not inactive (`offline`, `arhivat`) and its `relatie_date` is `date-publice`, `date-proprii` or `calcul`. The finder leaves out 45: 28 without data (`fara-date`), 0 not assessed (empty value), 17 inactive (counted first: an inactive entry is never counted as another reason). 8 hidden entries (`ascuns`) are in no count of this paragraph.
+Scope of the data finder (`/date/`): 143 of the 188 public projects and resources are in scope. An entry is in scope when it is not inactive (`offline`, `arhivat`) and its `relatie_date` is `date-publice`, `date-proprii` or `calcul`. The finder leaves out 45: 26 without data (`fara-date`), 0 not assessed (empty value), 19 inactive (counted first: an inactive entry is never counted as another reason). 9 hidden entries (`ascuns`) are in no count of this paragraph.
 
 Field records by evidence type now: observat-in-esantion-json 5,156, declarat-in-schema 2,300, declarat-in-cod-sursa 1,328, neprecizat-in-antet-csv 415, exemplu-in-documentatie 364, antet-tabel-html 236, declarat-in-lista-baza 171, declarat-in-metadate 68, declarat-in-tabel-documentatie 53, declarat-in-documentatie-api 48, declarat-in-lista-documentatie 40, declarat-in-text-documentatie 36, utilizat-in-cod-pagina 28.
 
@@ -84,9 +84,9 @@ All 214 catalogue entries (hidden entries included):
 | --- | ---: |
 | blocat | 6 |
 | cu-surse-structurate | 87 |
-| fara-date | 28 |
+| fara-date | 26 |
 | in-afara-ariei | 17 |
-| inactiv | 20 |
+| inactiv | 22 |
 | investigat-fara-surse | 4 |
 | neevaluat | 2 |
 | neinvestigat-in-lot | 50 |

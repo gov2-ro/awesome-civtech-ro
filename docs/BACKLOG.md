@@ -6,9 +6,21 @@ Statuses: `[ ]` open, `[~]` in progress, `[x]` done, `[-]` dropped.
 
 - [x] `validate.yml` fails since at least 2026-11-24 on one test: `test_data_cards.ValidateScript.test_an_error_fails_the_publication_gate_and_names_the_line`. The workflow sets `GITHUB_ACTIONS`, so `validate.py` prints a GitHub annotation. The test expects the plain format `fise-date.csv:3: error: …`. Fixed 2026-11-28: the test removes `GITHUB_ACTIONS` from the environment of the script. Seen in runs 45389824682, 45652556845 and 46178499864.
 
+## Site check — 2026-12-07
+
+One Chrome load of each catalogue URL, a screenshot, and a Sonnet review. Results: `docs/reports/site-check-2026-12-07.csv`.
+- [x] `stare` set for 15 entries (12 `offline`, 3 `arhivat`; the reason and the date are in `nota`). `hoover` is also `ascuns`.
+- [ ] Waits for owner: `banii-nostri` (Cloudflare 521 in two checks, about 3 hours apart) and `statul-digital` (HTTP 410, „Acest proiect a fost retras”) look dead, but each has data-set cards that the owner accepted (S007; S052 `propus`, S053). `validate.py` refuses a card on an inactive entry. Choose: remove or retire the cards and set `offline`, or let a card stay on an inactive entry (a spec change in `docs/specs/data-set-card.md`). Note: the access point of S007 is on data.g4d.ro, not on baniinostri.info.
+- [ ] Waits for owner: `hoover` is hidden. The owner wrote „putem șterge”. Delete the row (and its relation in `relatii.csv`, the questions Q168–Q169, and `rezultate.csv`), or keep it hidden. The two accepted questions give 2 new `validate.py` warnings until then.
+- [ ] Waits for owner: `testvot` shows the Vercel page „This deployment is temporarily paused” (HTTP 402). It is `offline` now. Ask the author (Median Research Centre) if it returns before the next election.
+- [ ] Waits for owner: stale, but still on line (no change made): `monitor-social` (data from 2023), `votdiaspora` and `votez-info` (still about the 2025 presidential election), `apti-unelte-democratie` (an article of 2014), `civicom` (every event slot says „În curând”).
+- [ ] `ro-alert` (lab.gov2.ro): the data stops at 2026-08-31. Tell the owner of the gov2 project.
+- [ ] Rerun `profile.py --force` later: `profil.csv` is from October for 157 entries. The manual `stare` wins in the build, so the site is correct now.
+
 ## Editor flags: featured, notes and a hidden rank — 2026-12-06
 
 Waits for owner: the owner wants to mark some entries "featured", write notes, and give each entry a hidden rank that feeds the "Relevanță" sort. Not now; the owner will say when.
+- Input: the owner's marks of 2026-12-07 are in the column `nota` of `tmp/civtech.gov2.ro - proiecte.csv` (an export of the v1 Sheet tab, not tracked): `featured` on 12 entries, ranks `x2` to `x5`.
 - [ ] Decide the storage. A column added by hand in the Sheet tab `v2-intrari` breaks `sheets.py pull` and `push` (row 1 must equal the schema headers). A new column needs the schema (`schema.json` headers, `common.py`, `build.py`, `DATA-SCHEMA.md`) and then a Sheet push. A separate Sheet tab keyed by `slug` needs no schema change but needs a loader.
 - [ ] Featured flag: a column and a "featured" filter or section on the site, if the site must show it.
 - [ ] Hidden rank: a numeric editor column, never shown. `score` in `build.py` (activity 30, reach 25, volume 15, longevity 15, documentation 15) would add it or use it as a tie-break. Decide the weight first.

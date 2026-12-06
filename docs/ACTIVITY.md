@@ -1,5 +1,26 @@
 # Activity
 
+## 2026-12-07 — Site check of all entries, and civic figures for gov2.ro
+
+**Done**
+- Chrome loaded each catalogue URL once (214 entries, 6 at a time) and saved a screenshot and the page text. The 8 entries on forbidden hosts got no request. Six Sonnet agents read the screenshots, gave a verdict, and copied the headline figures.
+- `intrari.csv`: 12 entries `offline`, 3 `arhivat`; the evidence and the date are in `nota`. For sale (Nameshift): `bani-pierduti`, `harta-banilor-publici`, `mari-corupti`. No DNS: `domnule-primar`, `harta-taierilor`, `hoover`, `jailando`, `nu-astepta-supereroi`, `political-colours`. Hosting default page: `multumesc`. HTTP 404: `muzeul-coruptiei`. Paused Vercel deployment: `testvot`. `arhivat`: `harta-politicii`, `site-uri-utile-funky`, `etherpad-situri-civice`. `hoover` is also `ascuns` (the owner's note).
+- `docs/reports/site-check-2026-12-07.csv` (verdict for each entry) and `docs/reports/civic-figures-candidates-2026-12-07.md` (12 ranked candidates for the civic section of gov2.ro).
+- `inventory_report.py` ran again: `acoperire.csv` and `inventory-expansion.md` follow the new states.
+- Measured: verdicts 173 activ, 16 offline, 12 not checked, 7 stale, 3 for sale, 2 moved, 1 bot wall. 1657 unit tests, all pass, 10 skipped. `validate.py --publication`: 0 errors, 5 warnings (3 before). Build: 204 public entries, 184 activ, 6 arhivat, 13 offline.
+
+**Hard**
+- `offline` on `banii-nostri` and `statul-digital` gave 3 errors: an inactive entry may not have a data-set card, and the owner accepted two of those cards. The two entries keep an empty `stare` and a note.
+- `inventory_report.py` must run after any change of `stare`, or `test_inventory_report` fails.
+- Five live sites refused the cookie CSS (CSP `style-src 'self'`); the first pass counted them as errors. The retry ignores that failure. `scoalapentrudemocratie.ro` failed once (HTTP/2 error), then answered 200.
+- Two reviewers read mostly the page text, not every screenshot. I checked the 9 status changes on the screenshots myself.
+
+**Decided**
+- A domain for sale or a parked domain gets `offline`, with the reason in `nota`. Reason: `stare` allows only `arhivat` or `offline`. Cost: the site does not say „de vânzare”.
+- A site that is on line but old gets `arhivat` only when the owner marked it, or when nothing changed for years (2014–2016). Election sites between elections stay `activ`.
+- `hoover` is hidden, not deleted. Reason: a hidden row is reversible, and the public site is the same. Cost: 2 more warnings.
+- The figures on the screenshots are leads, not sources. Package F needs a machine-readable source for each figure; that is the next brief.
+
 ## 2026-12-07 — New entries inromania.work and Galagie; main is green again
 
 **Done**
