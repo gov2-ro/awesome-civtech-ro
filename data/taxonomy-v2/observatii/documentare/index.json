@@ -338,6 +338,66 @@
       ]
     },
     {
+      "slug": "adeveri",
+      "url": "https://adeveri.com/",
+      "state": "documentatie-gasita",
+      "inventory_completeness": "neanalizat",
+      "pages": [
+        {
+          "url": "https://adeveri.com/",
+          "final_url": "https://adeveri.com/",
+          "http_status": 200,
+          "fetched_at": "2026-12-06T20:40:16.971576+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "pagina",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Adeveri: caută în legislația României, direct în Monitorul Oficial",
+          "sections": [],
+          "sha256": "d9ef1307be0598fee6282b4718588fb5daa5b689fcf7363b145038180b448ca8",
+          "snapshot": "pagini/c4bbd0fcc50204e8b59fc9dc.json",
+          "text_chars": 3827
+        },
+        {
+          "url": "https://adeveri.com/llms.txt",
+          "final_url": "https://adeveri.com/llms.txt",
+          "http_status": 200,
+          "fetched_at": "2026-12-06T20:40:17.055712+00:00",
+          "content_type": "text/plain",
+          "state": "colectat",
+          "kind": "llms",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "",
+          "sections": [],
+          "sha256": "01b2d4672d0ec6dbde997f6b5bcacc5182e0e8dffc4ac1614a62482d866af6df",
+          "snapshot": "pagini/262892c485010eae04ccc0ae.json",
+          "text_chars": 2912
+        },
+        {
+          "url": "https://adeveri.com/metodologie/",
+          "final_url": "https://adeveri.com/metodologie/",
+          "http_status": 404,
+          "fetched_at": "2026-12-06T20:40:17.151560+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "metodologie",
+          "scope": "proiect"
+        },
+        {
+          "url": "https://adeveri.com/despre/",
+          "final_url": "https://adeveri.com/despre/",
+          "http_status": 404,
+          "fetched_at": "2026-12-06T20:40:17.217270+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "despre",
+          "scope": "proiect"
+        }
+      ]
+    },
+    {
       "slug": "aerlive",
       "url": "https://aerlive.ro/",
       "state": "documentatie-gasita",
@@ -5382,6 +5442,94 @@
       ]
     },
     {
+      "slug": "etnoatlas",
+      "url": "https://etnoatlas.ro/",
+      "state": "documentatie-gasita",
+      "inventory_completeness": "neanalizat",
+      "pages": [
+        {
+          "url": "https://etnoatlas.ro/",
+          "final_url": "https://etnoatlas.ro/",
+          "http_status": 200,
+          "fetched_at": "2026-12-06T20:33:24.382804+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "pagina",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "EtnoAtlas | Atlas etnografic interactiv",
+          "sections": [],
+          "sha256": "047fcfb892dc317e660695d6d9737a9ef132cf646d3750287baf060ea2839c52",
+          "snapshot": "pagini/8231c7b7dd6f9ca53c8e2601.json",
+          "text_chars": 706
+        },
+        {
+          "url": "https://etnoatlas.ro/llms.txt",
+          "final_url": "https://etnoatlas.ro/llms.txt",
+          "http_status": 404,
+          "fetched_at": "2026-12-06T20:33:24.431938+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "llms",
+          "scope": "proiect"
+        },
+        {
+          "url": "https://etnoatlas.ro/despre.html",
+          "final_url": "https://etnoatlas.ro/despre.html",
+          "http_status": 200,
+          "fetched_at": "2026-12-06T20:33:24.471844+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "despre",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Despre EtnoAtlas | Atlas etnografic interactiv",
+          "sections": [
+            {
+              "kind": "despre",
+              "heading": "Cum funcționează",
+              "url": "https://etnoatlas.ro/despre.html"
+            },
+            {
+              "kind": "metodologie",
+              "heading": "Surse bibliografice",
+              "url": "https://etnoatlas.ro/despre.html"
+            }
+          ],
+          "sha256": "c64f6cce881bf71472099c078cfe1c3a95ef5615f7ed8358db6f5585979c0ad5",
+          "snapshot": "pagini/11671035916ade568e0c41da.json",
+          "text_chars": 3024
+        },
+        {
+          "url": "https://etnoatlas.ro/about.html",
+          "final_url": "https://etnoatlas.ro/about.html",
+          "http_status": 200,
+          "fetched_at": "2026-12-06T20:33:24.524816+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "despre",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "About EtnoAtlas | Interactive Ethnographic Atlas",
+          "sections": [
+            {
+              "kind": "despre",
+              "heading": "About EtnoAtlas",
+              "url": "https://etnoatlas.ro/about.html"
+            },
+            {
+              "kind": "despre",
+              "heading": "How it works",
+              "url": "https://etnoatlas.ro/about.html"
+            }
+          ],
+          "sha256": "fba97b424de1e27ac4e8a3a22bca5f14b34e8eb7c1b6822660ece0717be2b1dc",
+          "snapshot": "pagini/2c41de376a5f2009561ef9b8.json",
+          "text_chars": 2786
+        }
+      ]
+    },
+    {
       "slug": "europescope",
       "url": "https://www.europescope.eu/",
       "state": "documentatie-gasita",
@@ -5711,6 +5859,62 @@
           "state": "eroare-http",
           "error": "HTTP Error 404: Not Found",
           "kind": "metodologie",
+          "scope": "proiect"
+        }
+      ]
+    },
+    {
+      "slug": "firmdex",
+      "url": "https://firmdex.ro/",
+      "state": "documentatie-gasita",
+      "inventory_completeness": "neanalizat",
+      "pages": [
+        {
+          "url": "https://firmdex.ro/",
+          "final_url": "https://firmdex.ro/",
+          "http_status": 200,
+          "fetched_at": "2026-12-06T20:15:23.288930+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "pagina",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "FirmDex — Date complete despre firmele din România",
+          "sections": [
+            {
+              "kind": "metodologie",
+              "heading": "Surse date",
+              "url": "https://firmdex.ro/"
+            }
+          ],
+          "sha256": "0945352548c857e1be01de2366d342c2b28a2c3bc886793aa326d589b3723531",
+          "snapshot": "pagini/3b7d5758a2faba1c77a78827.json",
+          "text_chars": 6463
+        },
+        {
+          "url": "https://firmdex.ro/llms.txt",
+          "final_url": "https://firmdex.ro/llms.txt",
+          "http_status": 200,
+          "fetched_at": "2026-12-06T20:15:23.752980+00:00",
+          "content_type": "text/plain",
+          "state": "colectat",
+          "kind": "llms",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "",
+          "sections": [],
+          "sha256": "210c804b053120517cbbe95ca71fff6c5cf98dd1b03e3c24e8859b29a75dbcb4",
+          "snapshot": "pagini/9aaaabccdeeb8817021a187a.json",
+          "text_chars": 3406
+        },
+        {
+          "url": "https://firmdex.ro/despre/",
+          "final_url": "https://firmdex.ro/despre/",
+          "http_status": 404,
+          "fetched_at": "2026-12-06T20:15:24.055832+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "despre",
           "scope": "proiect"
         }
       ]
@@ -7459,6 +7663,100 @@
           "sha256": "de08c6d561c0596dadc5bcb982e29f85339f35dc5923dfef1dff06c75444555b",
           "snapshot": "pagini/59031bf130802cd9a77dd773.json",
           "text_chars": 7520
+        }
+      ]
+    },
+    {
+      "slug": "inromania-work",
+      "url": "https://inromania.work/",
+      "state": "documentatie-gasita",
+      "inventory_completeness": "neanalizat",
+      "pages": [
+        {
+          "url": "https://inromania.work/",
+          "final_url": "https://inromania.work/",
+          "http_status": 200,
+          "fetched_at": "2026-12-06T07:18:20.578786+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "pagina",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Work in Romania: permits, rights, pay and help in your language | inromania.work",
+          "sections": [],
+          "sha256": "07ea8394944890fcdee23dd56da8849878760bac3ccd76ce834f69ad14f84dbf",
+          "snapshot": "pagini/4208a2bdf5eabd85a12245a4.json",
+          "text_chars": 7604
+        },
+        {
+          "url": "https://inromania.work/llms.txt",
+          "final_url": "https://inromania.work/llms.txt",
+          "http_status": 200,
+          "fetched_at": "2026-12-06T07:18:20.782316+00:00",
+          "content_type": "text/plain",
+          "state": "colectat",
+          "kind": "llms",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "",
+          "sections": [],
+          "sha256": "eb90a24f4d24482d751734a95d9c3b22ac88295a4e186fb7300488d1a3a5ba70",
+          "snapshot": "pagini/5b43c079b374abc02e31318c.json",
+          "text_chars": 4728
+        },
+        {
+          "url": "https://inromania.work/en/about/",
+          "final_url": "https://inromania.work/en/about/",
+          "http_status": 200,
+          "fetched_at": "2026-12-06T07:18:21.347216+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "despre",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "About inromania.work: who we are and how we translate | inromania.work",
+          "sections": [
+            {
+              "kind": "despre",
+              "heading": "About this site",
+              "url": "https://inromania.work/en/about/"
+            }
+          ],
+          "sha256": "2b19db3685ad3a580e7b2da66ff3270e4bf9031f261e57cdf22dc4144806612a",
+          "snapshot": "pagini/d85f8d0e788573dfb56c0c22.json",
+          "text_chars": 4101
+        },
+        {
+          "url": "https://inromania.work/en/facts/",
+          "final_url": "https://inromania.work/en/facts/",
+          "http_status": 200,
+          "fetched_at": "2026-12-06T07:18:22.165434+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "despre",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Fun facts about Romania | inromania.work",
+          "sections": [],
+          "sha256": "d5505be8313b0cb89f1a570815c8017884fa05997d9cd1c746ac221e93c5c9fe",
+          "snapshot": "pagini/7a0cd60a02270d602f4b65ab.json",
+          "text_chars": 5572
+        },
+        {
+          "url": "https://inromania.work/en/facts.md",
+          "final_url": "https://inromania.work/en/facts.md",
+          "http_status": 200,
+          "fetched_at": "2026-12-06T07:18:22.317926+00:00",
+          "content_type": "text/markdown",
+          "state": "colectat",
+          "kind": "despre",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "",
+          "sections": [],
+          "sha256": "d08cd368327078c4ae314f913ba11adfcb3dc6cb64fe2a01dd43b178c26c54dd",
+          "snapshot": "pagini/e72fe016465f820a04cdb4fd.json",
+          "text_chars": 3151
         }
       ]
     },
