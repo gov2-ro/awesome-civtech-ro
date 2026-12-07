@@ -816,6 +816,29 @@ entries stay contiguous. The Sheet links of the other entries do not move: `row`
 another entry to a hidden entry shows its name but no link. A hidden entry is not a draft: `draft` ignores it. The profiler writes
 its images to `site/img/`, which the public site would serve, so remove the images of a hidden entry (`profile.py --force --only <slug>` makes them again).
 
+## summary.json (`site/summary.json`)
+
+`build.py` writes it for a v2 root, after `data.json` (function `summary`). It is a small export for another site: gov2.ro reads it for the counters, the subject links and the newest analyses. It holds counts and text as the catalogue gives it. Contract `schema` 1; the dashboard brief is in `docs/briefs/2026-12-06-summary-json.md`.
+
+| Key | Content |
+|---|---|
+| `schema` | `1`. |
+| `generated_at` | The time of the build, ISO 8601 UTC (`2026-12-05T16:08:00Z`). |
+| `checked` | The newest `checked` date of the entries (same value as `data.json`). |
+| `site` | `https://civtech.gov2.ro/`. |
+| `total` | The number of entries in `data.json`. |
+| `kinds` | The four sections: `key`, `label`, `n`, `url` (the archive page). |
+| `status` | `key`, `label`, `n` for each status, the largest first. The labels repeat `STATUS` of `app.js`. |
+| `subjects` | The 13 subjects, the largest first: `key` (the id without `subiect:`), `label`, `n`, `url`. `n` counts the entries of all sections that `app.js` finds for the facet `subj` (the subjects of the entry, plus the roots of its topics). `url` is `?subj=subiect%3A<key>`; the facet takes the full id, so `?subj=<key>` alone finds nothing. `app.js` shows that filter on the tab `proiect`, so the list there can be shorter than `n`. |
+| `topics` | The 12 largest topics, same shape, `url` `?topic=subiect%3A<key>`. `n` counts an entry that has the topic or a narrower one. |
+| `providers` | The 10 largest data providers: `key`, `label` (short name), `n` entries. A source name that an accepted row of `furnizori.csv` maps counts for that provider; another name counts under its own name. An entry counts once for a provider. |
+| `api`, `mcp` | `slug`, `name`, `url` of each entry with a link of the role `api` (`mcp`) or the format `format:api` (the technology `tehnologie:mcp`). |
+| `code` | `with_link`: the entries with a source code link. |
+| `newest` | The 8 newest live entries (not `offline`, not `arhivat`) of all sections: `slug`, `kind`, `name`, `tagline`, `added`, `url`, `icon` (an address, or `null`). |
+| `analyses` | The 8 newest live entries of the section `publicatie`: `slug`, `name`, `tagline`, `added`, `url`. |
+
+`added` is the date of the first commit that showed the entry (`added_dates()`, the same value as the feed). Without the full git history it falls back to `since`, the first trace on the web. The file has no date of the publication itself.
+
 ## Keeping this file complete
 
 Every column of `PROIECTE_COLS`, `ORGS_COLS`, `PROFIL_COLS`, `MENTIUNI_COLS` and `ETICHETE_COLS`, and every header of

@@ -797,6 +797,8 @@ class Site(unittest.TestCase):
                 data = p.read_bytes()
                 if p.name == "data.json":  # the only clock reading of a build: the time of day
                     data = re.sub(rb'"generated":"[^"]*"', b'"generated":""', data, count=1)
+                elif p.name == "summary.json":  # the same clock reading, as `generated_at`
+                    data = re.sub(rb'"generated_at":"[^"]*"', b'"generated_at":""', data, count=1)
                 elif p.name == "feed.xml":
                     data = re.sub(rb"<lastBuildDate>[^<]*</lastBuildDate>", b"", data)
                 found[p.relative_to(folder).as_posix()] = data
