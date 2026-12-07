@@ -69,6 +69,22 @@
 **Decided**
 - Content (new entries) goes straight to `main`, without a branch or pull request. The owner asked for it. Cost: no CI run before the merge, so run `validate.py --publication` and the unit tests before the push.
 
+## 2026-12-06 — summary.json for the gov2.ro dashboard
+
+**Done**
+- `build.summary()` writes `site/summary.json` (schema 1) after `data.json`. `summary.json` is in `GENERATED`. `feed()` takes an optional `added`, so one `git log` serves the feed and the summary.
+- `scripts/test_summary.py`: 5 offline tests on fixture entries. Columns and keys: `docs/DATA-SCHEMA.md`, section `summary.json`.
+- Build into `/private/tmp/claude-501/s/483421640996/scratchpad/dash/civtech/site/`: 201 entries, `summary.json` 10,216 bytes (limit 15 KB). `site/` was not rebuilt.
+
+**Hard**
+- The tree holds `inromania-work` with state `propus` (another session). A build without `--allow-draft` refuses it, so the scratch build used `--allow-draft`: total 201, not 200. Ten tests of `test_taxonomy_v2.RelationToData` fail for the same reason, on the unchanged tree too.
+- `test_ina.Site` compares two builds byte by byte and masks the clock reading of `data.json` and `feed.xml`. `summary.json` has the same reading (`generated_at`), so two tests failed. The code is right; the test now masks `generated_at` too (`scripts/test_ina.py`, one `elif`).
+- The brief writes `?subj=<key>`. `app.js` matches the full id, so the address is `?subj=subiect%3A<key>`. The facet applies to the tab `proiect`.
+
+**Decided**
+- `providers` use the accepted rows of `furnizori.csv` (cost: one extra argument; the alternative, raw source names, gave `Institutul Național de Statistică (INS)` as the label and split one provider).
+- `newest` and `analyses` skip `offline` and `arhivat` entries, as the feed does; the counts include them.
+- `analyses` holds 8 entries (the amendment), not 5. `added` falls back to `since` when git has no full history.
 ## 2026-12-06 — Three new entries: FirmDex, EtnoAtlas, Adeveri (`/add-new-url`)
 
 **Done**

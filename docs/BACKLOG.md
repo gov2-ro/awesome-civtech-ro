@@ -23,6 +23,14 @@ Statuses: `[ ]` open, `[~]` in progress, `[x]` done, `[-]` dropped.
 - [x] The owner accepted `cinecastiga` (cinecastiga.ro, proiect) on 2026-12-07. It is `acceptat` and on `main`.
 - [ ] Its session ran no check of the mention search results. Review the 22 cinecastiga rows in `observatii/mentiuni.csv` (column `editor`).
 
+## gov2.ro dashboard — 2026-12-06
+
+- [x] `site/summary.json` for the gov2.ro dashboard (brief: [`briefs/2026-12-06-summary-json.md`](briefs/2026-12-06-summary-json.md)). Built 2026-12-06 in `build.summary`; committed 2026-12-07 on the branch `summary-json`, not released.
+- [~] Owner: review the pull request `summary-json` (`scripts/build.py`, `scripts/test_summary.py` and the docs); a release then publishes `summary.json` (the Pages workflow builds it).
+- [ ] `STATUS_LABELS` in `build.py` repeats `STATUS` of `app.js`. Merge them if a third place needs the labels.
+- [ ] `analyses` has no date of the publication itself, only `added`. Add one when the catalogue has a trustworthy date.
+
+
 ## Site check — 2026-12-07
 
 One Chrome load of each catalogue URL, a screenshot, and a Sonnet review. Results: `docs/reports/site-check-2026-12-07.csv`.

@@ -31,6 +31,7 @@ from xml.sax.saxutils import escape
 from datetime import date, datetime, timezone
 
 from pathlib import Path
+from urllib.parse import quote
 
 import common
 import entry_page
@@ -55,7 +56,7 @@ MOVED = {**dict.fromkeys(("statul-digital", "complet-online", "prima-cifra", "pe
                           "calendar-strategic", "orase-vii", "pacienti-medic", "cat-costa-un-vot", "cate-voturi-aduce-un-primar",
                           "generatiile-romaniei", "unul-din-100", "ce-face-statul-cu-1000-de-lei"), "proiect")}  # 2026-11-18
 DEFAULT_SHARE = {"src": "img/share.png", "w": 1106, "h": 558}
-GENERATED = ("data.json", "feed.xml", "llms.txt", "sitemap.xml", "indexnow.json", "inventar", "date", "entitati", "ina", *PAGE_KINDS)  # what a build writes; never copied from site/
+GENERATED = ("data.json", "summary.json", "feed.xml", "llms.txt", "sitemap.xml", "indexnow.json", "inventar", "date", "entitati", "ina", *PAGE_KINDS)  # what a build writes; never copied from site/
 
 
 def pick_desc(desc: str, prof: dict) -> tuple[str, str]:
@@ -253,10 +254,10 @@ def added_dates() -> dict[str, str]:
     return out
 
 
-def feed(items: list[dict], generated: datetime, vocabulary: dict | None = None) -> str:
+def feed(items: list[dict], generated: datetime, vocabulary: dict | None = None, added: dict[str, str] | None = None) -> str:
     """RSS 2.0 of the live entries of every section, newest first by the date added to the catalogue (git history), else by `since`
     (first trace on the web). Each item carries the subjects and topics as categories, the description and the original URL."""
-    added = added_dates()
+    added = added_dates() if added is None else added
     label = {c["id"]: c["label"] for c in (vocabulary or {}).get("concepts", [])}
     live = [i for i in items if (added.get(i["slug"]) or i["since"]) and i["status"] not in ("offline", "arhivat")]
     when = lambda i: added.get(i["slug"]) or i["since"]
@@ -282,6 +283,57 @@ def feed(items: list[dict], generated: datetime, vocabulary: dict | None = None)
 {chr(10).join(out)}
 </channel></rss>
 """
+
+
+STATUS_LABELS = {"activ": "Activ", "offline": "Offline", "arhivat": "Arhivat", "necunoscut": "Neconfirmat", "neverificat": "Neverificat"}  # as STATUS in site/app.js
+
+
+def summary(items: list[dict], vocabulary: dict, added: dict[str, str], generated: datetime | None = None, checked: str = "",
+            providers: list[dict] = ()) -> dict:
+    """site/summary.json (schema 1): the counts and the newest entries that another site (gov2.ro) shows. Only counts and text as the
+    catalogue gives it. The filter addresses use the values that app.js reads (`?subj=subiect%3A<id>`). `added` is the result of added_dates();
+    an entry it does not date falls back to `since`, as in the feed. `providers` are the rows of furnizori.csv (an accepted row maps a source name)."""
+    concepts = {c["id"]: c for c in vocabulary.get("concepts", []) if c["scheme"] == "subiect"}
+    roots = list(vocabulary["subjectOrder"])
+    up = lambda i: [a for t in concepts.get(i, {}).get("broader", []) for a in (t, *up(t))]  # all broader concepts
+    subj, topic = Counter(), Counter()
+    for i in items:  # the same sets as `_f.subj` and `_f.topic` in app.js
+        t = set(i["topics"]) | {a for x in i["topics"] for a in up(x) if concepts.get(a, {}).get("broader")}
+        s = set(i["subjects"]) | {a for x in i["topics"] for a in up(x) if not concepts.get(a, {}).get("broader")} | t
+        subj.update(s & set(roots))
+        topic.update(x for x in t if concepts.get(x, {}).get("broader"))
+    label = lambda c: concepts[c]["label"]
+    short = lambda c: c.split(":", 1)[1]
+    ranked = lambda cnt, keys: sorted(keys, key=lambda c: (-cnt[c], label(c)))
+    mapped = {r["nume_sursa"]: r for r in providers if r["stare"] == "acceptat"}
+    prov, prov_label = Counter(), {}
+    for i in items:
+        names = {(r["furnizor"], common.provider_short_name(r["nume"], r["nume_scurt"])) if (r := mapped.get(d["name"]))
+                 else (re.sub(r"[^a-z0-9]+", "-", d["name"].lower()).strip("-"), common.provider_short_name(d["name"])) for d in i["dataSources"]}
+        prov.update(k for k, _ in names)
+        prov_label.update(dict(names))
+    link = lambda i, role: any(l["role"] == role for l in i["links"])
+    ref = lambda i: {"slug": i["slug"], "name": i["name"], "url": f"{SITE_URL}{i['kind']}/{i['slug']}/"}
+    when = lambda i: added.get(i["slug"]) or i["since"]
+    live = sorted((i for i in items if when(i) and i["status"] not in ("offline", "arhivat")), key=lambda i: (when(i), i["since"]), reverse=True)
+    card = lambda i: {"slug": i["slug"], "name": i["name"], "tagline": i["tagline"], "added": when(i), "url": ref(i)["url"]}
+    return {
+        "schema": 1,
+        "generated_at": (generated or datetime.now(timezone.utc)).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "checked": checked,
+        "site": SITE_URL,
+        "total": len(items),
+        "kinds": [{"key": k["key"], "label": k["label"], "n": sum(i["kind"] == k["key"] for i in items), "url": f"{SITE_URL}{k['key']}/"} for k in vocabulary["kinds"]],
+        "status": [{"key": k, "label": STATUS_LABELS.get(k, k), "n": n} for k, n in sorted(Counter(i["status"] for i in items).items(), key=lambda kv: (-kv[1], kv[0]))],
+        "subjects": [{"key": short(c), "label": label(c), "n": subj[c], "url": f"{SITE_URL}?subj={quote(c, safe='')}"} for c in ranked(subj, roots)],
+        "topics": [{"key": short(c), "label": label(c), "n": topic[c], "url": f"{SITE_URL}?topic={quote(c, safe='')}"} for c in ranked(topic, topic)[:12]],
+        "providers": [{"key": k, "label": prov_label[k], "n": n} for k, n in sorted(prov.items(), key=lambda kv: (-kv[1], prov_label[kv[0]]))[:10]],
+        "api": [ref(i) for i in items if link(i, "api") or "format:api" in i["formats"]],
+        "mcp": [ref(i) for i in items if link(i, "mcp") or "tehnologie:mcp" in i["technologies"]],
+        "code": {"with_link": sum(bool(i["code"]) for i in items)},
+        "newest": [{"slug": i["slug"], "kind": i["kind"], **card(i), "icon": SITE_URL + i["icon"] if i["icon"] else None} for i in live[:8]],
+        "analyses": [card(i) for i in live if i["kind"] == "publicatie"][:8],
+    }
 
 
 def data_pages(site: Path) -> list[str]:
@@ -918,7 +970,11 @@ def _main():
     by = {}
     for i in items:
         by[i["status"]] = by.get(i["status"], 0) + 1
-    (site / "feed.xml").write_text(feed(items, now, out.get("vocabulary")))
+    added = added_dates()  # one `git log` for the feed and the summary
+    (site / "feed.xml").write_text(feed(items, now, out.get("vocabulary"), added))
+    if v2:  # the summary reads the v2 vocabulary
+        (site / "summary.json").write_text(json.dumps(summary(items, out["vocabulary"], added, now, out["checked"],
+                                                              common.read_providers(common.providers_path(data_dir))), ensure_ascii=False, separators=(",", ":")))
     stamp_assets(site)
     if v2:
         pages = entry_pages(items, site, out)
