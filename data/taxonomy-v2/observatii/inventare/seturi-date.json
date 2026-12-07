@@ -52547,6 +52547,585 @@
       "baza_tipului": "esantion-date"
     },
     {
+      "url": "https://cinecastiga.ro/metodologie/constants.json",
+      "final_url": "https://cinecastiga.ro/metodologie/constants.json",
+      "http_status": 200,
+      "fetched_at": "2026-12-07T15:35:56.179059+00:00",
+      "content_type": "application/json",
+      "state": "ok",
+      "id": "08045784c257e7351c90",
+      "campuri": [
+        {
+          "nume": "methodology",
+          "cale": "$.methodology",
+          "tipuri_observate": [
+            "string"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/methodology"
+        },
+        {
+          "nume": "source",
+          "cale": "$.source",
+          "tipuri_observate": [
+            "string"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/source"
+        },
+        {
+          "nume": "license",
+          "cale": "$.license",
+          "tipuri_observate": [
+            "string"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/license"
+        },
+        {
+          "nume": "formula",
+          "cale": "$.score.formula",
+          "tipuri_observate": [
+            "string"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/formula"
+        },
+        {
+          "nume": "weight",
+          "cale": "$.score.weight",
+          "tipuri_observate": [
+            "number"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/weight"
+        },
+        {
+          "nume": "familyRest",
+          "cale": "$.score.familyRest",
+          "tipuri_observate": [
+            "number"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/familyRest"
+        },
+        {
+          "nume": "da_above_ceiling",
+          "cale": "$.score.family.da_above_ceiling",
+          "tipuri_observate": [
+            "string"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/family/da_above_ceiling"
+        },
+        {
+          "nume": "da_split",
+          "cale": "$.score.family.da_split",
+          "tipuri_observate": [
+            "string"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/family/da_split"
+        },
+        {
+          "nume": "da_round",
+          "cale": "$.score.family.da_round",
+          "tipuri_observate": [
+            "string"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/family/da_round"
+        },
+        {
+          "nume": "da_concentration",
+          "cale": "$.score.family.da_concentration",
+          "tipuri_observate": [
+            "string"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/family/da_concentration"
+        },
+        {
+          "nume": "da_dependence",
+          "cale": "$.score.family.da_dependence",
+          "tipuri_observate": [
+            "string"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/family/da_dependence"
+        },
+        {
+          "nume": "da_year_end",
+          "cale": "$.score.family.da_year_end",
+          "tipuri_observate": [
+            "string"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/family/da_year_end"
+        },
+        {
+          "nume": "da_capacity",
+          "cale": "$.score.family.da_capacity",
+          "tipuri_observate": [
+            "string"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/family/da_capacity"
+        },
+        {
+          "nume": "da_first_month",
+          "cale": "$.score.family.da_first_month",
+          "tipuri_observate": [
+            "string"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/family/da_first_month"
+        },
+        {
+          "nume": "fin_young_reliance",
+          "cale": "$.score.family.fin_young_reliance",
+          "tipuri_observate": [
+            "string"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/family/fin_young_reliance"
+        },
+        {
+          "nume": "avoid",
+          "cale": "$.score.familyCap.authority.avoid",
+          "tipuri_observate": [
+            "integer"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/familyCap/authority/avoid"
+        },
+        {
+          "nume": "relation",
+          "cale": "$.score.familyCap.authority.relation",
+          "tipuri_observate": [
+            "integer"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/familyCap/authority/relation"
+        },
+        {
+          "nume": "calendar",
+          "cale": "$.score.familyCap.authority.calendar",
+          "tipuri_observate": [
+            "number"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/familyCap/authority/calendar"
+        },
+        {
+          "nume": "capacity",
+          "cale": "$.score.familyCap.authority.capacity",
+          "tipuri_observate": [
+            "integer"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/familyCap/authority/capacity"
+        },
+        {
+          "nume": "start",
+          "cale": "$.score.familyCap.authority.start",
+          "tipuri_observate": [
+            "integer"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/familyCap/authority/start"
+        },
+        {
+          "nume": "avoid",
+          "cale": "$.score.familyCap.supplier.avoid",
+          "tipuri_observate": [
+            "integer"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/familyCap/supplier/avoid"
+        },
+        {
+          "nume": "relation",
+          "cale": "$.score.familyCap.supplier.relation",
+          "tipuri_observate": [
+            "integer"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/familyCap/supplier/relation"
+        },
+        {
+          "nume": "calendar",
+          "cale": "$.score.familyCap.supplier.calendar",
+          "tipuri_observate": [
+            "integer"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/familyCap/supplier/calendar"
+        },
+        {
+          "nume": "capacity",
+          "cale": "$.score.familyCap.supplier.capacity",
+          "tipuri_observate": [
+            "integer"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/familyCap/supplier/capacity"
+        },
+        {
+          "nume": "start",
+          "cale": "$.score.familyCap.supplier.start",
+          "tipuri_observate": [
+            "integer"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/familyCap/supplier/start"
+        },
+        {
+          "nume": "capacityAlone",
+          "cale": "$.score.capacityAlone",
+          "tipuri_observate": [
+            "number"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/capacityAlone"
+        },
+        {
+          "nume": "slab",
+          "cale": "$.score.bandMin.slab",
+          "tipuri_observate": [
+            "integer"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/bandMin/slab"
+        },
+        {
+          "nume": "moderat",
+          "cale": "$.score.bandMin.moderat",
+          "tipuri_observate": [
+            "integer"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/bandMin/moderat"
+        },
+        {
+          "nume": "puternic",
+          "cale": "$.score.bandMin.puternic",
+          "tipuri_observate": [
+            "integer"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/bandMin/puternic"
+        },
+        {
+          "nume": "minDas",
+          "cale": "$.score.evidenceGate.minDas",
+          "tipuri_observate": [
+            "integer"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/evidenceGate/minDas"
+        },
+        {
+          "nume": "fullDas",
+          "cale": "$.score.evidenceGate.fullDas",
+          "tipuri_observate": [
+            "integer"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/evidenceGate/fullDas"
+        },
+        {
+          "nume": "valueFromDas",
+          "cale": "$.score.evidenceGate.valueFromDas",
+          "tipuri_observate": [
+            "integer"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/evidenceGate/valueFromDas"
+        },
+        {
+          "nume": "value[][0]",
+          "cale": "$.score.evidenceGate.value[][0]",
+          "tipuri_observate": [
+            "integer"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/evidenceGate/value/0/0"
+        },
+        {
+          "nume": "value[][1]",
+          "cale": "$.score.evidenceGate.value[][1]",
+          "tipuri_observate": [
+            "integer"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/evidenceGate/value/0/1"
+        },
+        {
+          "nume": "cap",
+          "cale": "$.score.firmDuty.cap",
+          "tipuri_observate": [
+            "number"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/firmDuty/cap"
+        },
+        {
+          "nume": "from",
+          "cale": "$.score.firmDuty.from",
+          "tipuri_observate": [
+            "number"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/firmDuty/from"
+        },
+        {
+          "nume": "concentrated",
+          "cale": "$.score.firmDuty.concentrated",
+          "tipuri_observate": [
+            "number"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/firmDuty/concentrated"
+        },
+        {
+          "nume": "cpvPrefix",
+          "cale": "$.score.splitRecurring.cpvPrefix",
+          "tipuri_observate": [
+            "string"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/splitRecurring/cpvPrefix"
+        },
+        {
+          "nume": "minOrders",
+          "cale": "$.score.splitRecurring.minOrders",
+          "tipuri_observate": [
+            "integer"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/splitRecurring/minOrders"
+        },
+        {
+          "nume": "maxMeanShare",
+          "cale": "$.score.splitRecurring.maxMeanShare",
+          "tipuri_observate": [
+            "number"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/splitRecurring/maxMeanShare"
+        },
+        {
+          "nume": "minExpected",
+          "cale": "$.score.roundEvidence.minExpected",
+          "tipuri_observate": [
+            "number"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/roundEvidence/minExpected"
+        },
+        {
+          "nume": "level2",
+          "cale": "$.score.roundEvidence.level2",
+          "tipuri_observate": [
+            "integer"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/roundEvidence/level2"
+        },
+        {
+          "nume": "level3",
+          "cale": "$.score.roundEvidence.level3",
+          "tipuri_observate": [
+            "integer"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/score/roundEvidence/level3"
+        },
+        {
+          "nume": "authority[]",
+          "cale": "$.patterns.authority[]",
+          "tipuri_observate": [
+            "string"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/patterns/authority/0"
+        },
+        {
+          "nume": "supplier[]",
+          "cale": "$.patterns.supplier[]",
+          "tipuri_observate": [
+            "string"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/patterns/supplier/0"
+        },
+        {
+          "nume": "minimumPeers",
+          "cale": "$.comparison.minimumPeers",
+          "tipuri_observate": [
+            "integer"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/comparison/minimumPeers"
+        },
+        {
+          "nume": "firmDomainMinimum",
+          "cale": "$.comparison.firmDomainMinimum",
+          "tipuri_observate": [
+            "integer"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/comparison/firmDomainMinimum"
+        },
+        {
+          "nume": "validFrom",
+          "cale": "$.directAwardCeilings[].validFrom",
+          "tipuri_observate": [
+            "string"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/directAwardCeilings/0/validFrom"
+        },
+        {
+          "nume": "validTo",
+          "cale": "$.directAwardCeilings[].validTo",
+          "tipuri_observate": [
+            "string",
+            "null"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/directAwardCeilings/0/validTo"
+        },
+        {
+          "nume": "goodsServices",
+          "cale": "$.directAwardCeilings[].goodsServices",
+          "tipuri_observate": [
+            "integer"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/directAwardCeilings/0/goodsServices"
+        },
+        {
+          "nume": "works",
+          "cale": "$.directAwardCeilings[].works",
+          "tipuri_observate": [
+            "integer"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/directAwardCeilings/0/works"
+        },
+        {
+          "nume": "law",
+          "cale": "$.directAwardCeilings[].law",
+          "tipuri_observate": [
+            "string"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/directAwardCeilings/0/law"
+        },
+        {
+          "nume": "cui",
+          "cale": "$.reviewedBuyers[].cui",
+          "tipuri_observate": [
+            "string"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/reviewedBuyers/0/cui"
+        },
+        {
+          "nume": "regime",
+          "cale": "$.reviewedBuyers[].regime",
+          "tipuri_observate": [
+            "string"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/reviewedBuyers/0/regime"
+        },
+        {
+          "nume": "name",
+          "cale": "$.reviewedBuyers[].name",
+          "tipuri_observate": [
+            "string"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/reviewedBuyers/0/name"
+        },
+        {
+          "nume": "why",
+          "cale": "$.reviewedBuyers[].why",
+          "tipuri_observate": [
+            "string"
+          ],
+          "stare_tip": "observat-in-esantion-json",
+          "rol": "camp-date",
+          "pointer": "/reviewedBuyers/0/why"
+        }
+      ],
+      "completitudine": "partial",
+      "snapshot": "surse/08045784c257e7351c90-a8363e5fb7f949b2.json",
+      "sha256": "a8363e5fb7f949b273fc03c6d1a9921cd30c2ca6c9d7f966da442940fcfc34b2",
+      "format": "json",
+      "stare": "analizat",
+      "limita_atinsa": false,
+      "baza_tipului": "esantion-date"
+    },
+    {
       "url": "https://civia.ro/api/v2/open311/requests.json",
       "final_url": "https://civia.ro/api/v2/open311/requests.json",
       "http_status": 200,

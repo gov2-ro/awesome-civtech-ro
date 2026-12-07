@@ -12450,6 +12450,134 @@
         "Inventar parțial. Controalele HTML și tipurile observate nu definesc întregul model de date.",
         "Nu s-a verificat un dicționar sau o schemă de date în această trecere."
       ]
+    },
+    {
+      "slug": "cinecastiga",
+      "nume": "cinecâștigă?",
+      "stare": "propunere",
+      "completitudine": "partial",
+      "scop": "Cine câștigă contractele publice: autorități, firme și semnale de risc",
+      "permite": [
+        "Caută și consultă",
+        "Analizează date",
+        "Compară"
+      ],
+      "formate_catalogate": [
+        "Hartă",
+        "Vizualizare de date",
+        "Registru sau bază de date"
+      ],
+      "baza_descrierii": {
+        "tabel": "intrari.csv",
+        "slug": "cinecastiga"
+      },
+      "intrari_utilizator": [
+        {
+          "nume": "q",
+          "rol": "control-utilizator",
+          "tip_control_html": "search",
+          "descriere": "Caută un subiect, un loc, o instituție, o firmă sau un CUI",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://cinecastiga.ro/",
+            "sha256": "20640db312989eb531f07f794c28fe41f68c71e3d956e954e3e4c6d60e305412",
+            "sha256_lista_controale": "b08edff0a8fd9e4e01a404c641b3b47b0e605f7fd3494271f61ef0b8acd6acf2",
+            "pointer_snapshot": "/input_candidates/0",
+            "snapshot": "documentare/pagini/8fde1f2011f7ea7866560e2c.json"
+          }
+        },
+        {
+          "nume": "discovery-county",
+          "rol": "control-utilizator",
+          "tip_control_html": null,
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://cinecastiga.ro/",
+            "sha256": "20640db312989eb531f07f794c28fe41f68c71e3d956e954e3e4c6d60e305412",
+            "sha256_lista_controale": "b08edff0a8fd9e4e01a404c641b3b47b0e605f7fd3494271f61ef0b8acd6acf2",
+            "pointer_snapshot": "/input_candidates/2",
+            "snapshot": "documentare/pagini/8fde1f2011f7ea7866560e2c.json"
+          }
+        },
+        {
+          "nume": "_R_1javbb_-q",
+          "rol": "control-utilizator",
+          "tip_control_html": null,
+          "descriere": "De exemplu: Cisnădie",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://cinecastiga.ro/",
+            "sha256": "20640db312989eb531f07f794c28fe41f68c71e3d956e954e3e4c6d60e305412",
+            "sha256_lista_controale": "b08edff0a8fd9e4e01a404c641b3b47b0e605f7fd3494271f61ef0b8acd6acf2",
+            "pointer_snapshot": "/input_candidates/3",
+            "snapshot": "documentare/pagini/8fde1f2011f7ea7866560e2c.json"
+          }
+        },
+        {
+          "nume": "_R_fbH1_-message",
+          "rol": "control-utilizator",
+          "tip_control_html": null,
+          "descriere": "De exemplu: instituția, contractul sau cifra și ce nu se potrivește.",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://cinecastiga.ro/",
+            "sha256": "20640db312989eb531f07f794c28fe41f68c71e3d956e954e3e4c6d60e305412",
+            "sha256_lista_controale": "b08edff0a8fd9e4e01a404c641b3b47b0e605f7fd3494271f61ef0b8acd6acf2",
+            "pointer_snapshot": "/input_candidates/5",
+            "snapshot": "documentare/pagini/8fde1f2011f7ea7866560e2c.json"
+          }
+        },
+        {
+          "nume": "website",
+          "rol": "control-utilizator",
+          "tip_control_html": null,
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://cinecastiga.ro/",
+            "sha256": "20640db312989eb531f07f794c28fe41f68c71e3d956e954e3e4c6d60e305412",
+            "sha256_lista_controale": "b08edff0a8fd9e4e01a404c641b3b47b0e605f7fd3494271f61ef0b8acd6acf2",
+            "pointer_snapshot": "/input_candidates/7",
+            "snapshot": "documentare/pagini/8fde1f2011f7ea7866560e2c.json"
+          }
+        },
+        {
+          "nume": "_R_79a9avivbb_",
+          "rol": "control-utilizator",
+          "tip_control_html": "search",
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://cinecastiga.ro/metodologie",
+            "sha256": "fabbe910a0652cd532042d45e3f6120c7380049d0e0b4e8071f1ea4e74e6735a",
+            "sha256_lista_controale": "23cce2de87a1ee7e21b54fe8fec952a1ca4fc2f8ed840af5d3e513c486db4c15",
+            "pointer_snapshot": "/input_candidates/1",
+            "snapshot": "documentare/pagini/dd14423aed3f99ad46b11836.json"
+          }
+        },
+        {
+          "nume": "nume",
+          "rol": "control-utilizator",
+          "tip_control_html": "search",
+          "descriere": "Ex.: spital, primăria Cluj",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://cinecastiga.ro/metodologie/excluderi",
+            "sha256": "d0162a58ae7461a2944ef1ac976c8f0b8c66c6b4c619ec22570131bd663dd7d5",
+            "sha256_lista_controale": "cf87be9cfb9aff59e6df40483b60aa86e5cb4c98a2bb25d03c153f7d0039667a",
+            "pointer_snapshot": "/input_candidates/1",
+            "snapshot": "documentare/pagini/d7e875a093e1da995fc335d1.json"
+          }
+        }
+      ],
+      "surse_structurate": [
+        "08045784c257e7351c90"
+      ],
+      "campuri_din_surse": 56,
+      "lacune": [
+        "Inventar parțial. Controalele HTML și tipurile observate nu definesc întregul model de date."
+      ]
     }
   ]
 }

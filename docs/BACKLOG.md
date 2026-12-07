@@ -8,6 +8,21 @@ Statuses: `[ ]` open, `[~]` in progress, `[x]` done, `[-]` dropped.
 
 - [x] `validate.yml` fails on `main` since `textdelege` is hidden (PR #13). Five unit tests use its fixture data-set card: `test_data_cards.Build` (2), `Checks.test_the_fixture_cards_are_clean`, `ValidateScript.test_the_fixture_cards_pass_the_publication_gate`, and `test_taxonomy_v2.RelationToData.test_validate_warns_when_a_fara_date_entry_has_extracted_fields_and_does_not_fail` (it counts warnings; the three `textdelege` question warnings change the count). The browser check „an entry with a card and no inventory shows the card” fails for the same reason. Fix: move the fixture card to a visible entry, and count only the warning under test. Seen in runs 47700147501 (PR #17) and the last `main` run before it. Fixed 2026-12-05 (PR #15, commit `fae0505`): the fixtures set the state of their own entry, and the warning test compares with the unchanged data.
 
+## Pinz notes widget — 2026-12-07
+
+- [ ] Install Pinz, the self-hosted notes and highlights widget (owner request, 2026-12-07). Features: a comment on a page, a comment on a page element, and text highlights (penciled.org). The recipe with the exact steps and the script tag is `~/xdev/t/pinz/docs/recipes/civtech.gov2.ro.md` (Pinz repository on the Mac). Summary:
+  - Copy the Pinz `dist/` build to `site/pinz/`.
+  - Add one `<script>` tag to every page template, with `data-site="civtech"` and `data-root="main:not([hidden])"`.
+  - Call `window.Pinz && window.Pinz.refresh()` in `app.js` after a slot is shown.
+  - Pinz v1 has no server part and keeps the notes in the visitor's browser.
+  - The push needs the owner's yes.
+
+
+## cinecastiga — 2026-12-07
+
+- [ ] Waits for owner: accept `cinecastiga` (cinecastiga.ro, proiect; `clasificare_stare` is `propus`). The publication gate refuses a `propus` entry, so this branch (`add-cinecastiga`) cannot go to `main` before that. After the decision: set `acceptat`, run `validate.py --publication`, `build.py --with-inventory`, the unit tests, and push to `main`.
+- [ ] Its session wrote no activity entry and ran no mention search check. Review `observatii/mentiuni.csv` (22 rows) before the merge.
+
 ## Site check — 2026-12-07
 
 One Chrome load of each catalogue URL, a screenshot, and a Sonnet review. Results: `docs/reports/site-check-2026-12-07.csv`.

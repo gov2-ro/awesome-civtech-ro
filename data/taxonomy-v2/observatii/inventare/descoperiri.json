@@ -1283,6 +1283,31 @@
       ]
     },
     {
+      "proiect": "cinecastiga",
+      "url": "https://cinecastiga.ro/metodologie/constants.json",
+      "sursa_id": "08045784c257e7351c90",
+      "stare": "activ",
+      "metoda": "link-in-documentatie",
+      "parinte": "https://cinecastiga.ro/metodologie",
+      "link_original": "https://cinecastiga.ro/metodologie/constants.json",
+      "dovada": {
+        "url": "https://cinecastiga.ro/metodologie",
+        "sha256": "fabbe910a0652cd532042d45e3f6120c7380049d0e0b4e8071f1ea4e74e6735a",
+        "snapshot": "documentare/pagini/dd14423aed3f99ad46b11836.json",
+        "pointer": "/links/79"
+      },
+      "locator_stare": "cunoscut",
+      "descoperit_la": "2026-12-07T15:35:54.180757+00:00",
+      "prioritate": 2,
+      "retras": null,
+      "istoric": [
+        {
+          "eveniment": "admis",
+          "la": "2026-12-07T15:35:55.967515+00:00"
+        }
+      ]
+    },
+    {
       "proiect": "civia",
       "url": "https://civia.ro/api/v2/open311/requests.json",
       "sursa_id": "746d11aa087c62c3a090",

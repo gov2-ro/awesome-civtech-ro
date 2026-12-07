@@ -479,3 +479,10 @@ inromania-work,contact,text,,https://inromania.work/en/about/,/input_candidates/
 inromania-work,website,text,,https://inromania.work/en/about/,/input_candidates/5,control-html-candidat
 firmdex,Caută firmă după CUI sau denumire,search,Caută firmă după CUI sau denumire,https://firmdex.ro/,/input_candidates/0,control-html-candidat
 etnoatlas,search,search,Caută un termen...,https://etnoatlas.ro/,/input_candidates/0,control-html-candidat
+cinecastiga,q,search,"Caută un subiect, un loc, o instituție, o firmă sau un CUI",https://cinecastiga.ro/,/input_candidates/0,control-html-candidat
+cinecastiga,discovery-county,,,https://cinecastiga.ro/,/input_candidates/2,control-html-candidat
+cinecastiga,_R_1javbb_-q,,De exemplu: Cisnădie,https://cinecastiga.ro/,/input_candidates/3,control-html-candidat
+cinecastiga,_R_fbH1_-message,,"De exemplu: instituția, contractul sau cifra și ce nu se potrivește.",https://cinecastiga.ro/,/input_candidates/5,control-html-candidat
+cinecastiga,website,,,https://cinecastiga.ro/,/input_candidates/7,control-html-candidat
+cinecastiga,_R_79a9avivbb_,search,,https://cinecastiga.ro/metodologie,/input_candidates/1,control-html-candidat
+cinecastiga,nume,search,"Ex.: spital, primăria Cluj",https://cinecastiga.ro/metodologie/excluderi,/input_candidates/1,control-html-candidat
