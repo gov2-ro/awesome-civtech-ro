@@ -26,7 +26,7 @@ Statuses: `[ ]` open, `[~]` in progress, `[x]` done, `[-]` dropped.
 ## gov2.ro dashboard — 2026-12-06
 
 - [x] `site/summary.json` for the gov2.ro dashboard (brief: [`briefs/2026-12-06-summary-json.md`](briefs/2026-12-06-summary-json.md)). Built 2026-12-06 in `build.summary`; committed 2026-12-07 on the branch `summary-json`, not released.
-- [~] Owner: review the pull request `summary-json` (`scripts/build.py`, `scripts/test_summary.py` and the docs); a release then publishes `summary.json` (the Pages workflow builds it).
+- [x] The owner merged PR #19 (`summary-json`) on 2026-12-07. `https://civtech.gov2.ro/summary.json` is live (HTTP 200, JSON).
 - [ ] `STATUS_LABELS` in `build.py` repeats `STATUS` of `app.js`. Merge them if a third place needs the labels.
 - [ ] `analyses` has no date of the publication itself, only `added`. Add one when the catalogue has a trustworthy date.
 
