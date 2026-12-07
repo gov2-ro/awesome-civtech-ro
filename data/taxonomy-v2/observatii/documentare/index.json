@@ -1115,6 +1115,78 @@
       ]
     },
     {
+      "slug": "apti",
+      "url": "https://apti.ro/",
+      "state": "documentatie-gasita",
+      "inventory_completeness": "neanalizat",
+      "pages": [
+        {
+          "url": "https://apti.ro/",
+          "final_url": "https://apti.ro/",
+          "http_status": 200,
+          "fetched_at": "2026-12-07T12:53:00.203456+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "pagina",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "ApTI",
+          "sections": [
+            {
+              "kind": "despre",
+              "heading": "Cum funcționează sistemul Big Brother al primăriilor din București. Primar: „Lucrăm să integrăm AI pentru a identifica automat comportamentele anormale”",
+              "url": "https://apti.ro/"
+            }
+          ],
+          "sha256": "1ffa497e1adc95585ed0984c2b127ad5c228733f86248f5e07cab12d63a1873c",
+          "snapshot": "pagini/847cec113fce4dcd0c9494db.json",
+          "text_chars": 4077
+        },
+        {
+          "url": "https://apti.ro/llms.txt",
+          "final_url": "https://apti.ro/llms.txt",
+          "http_status": 404,
+          "fetched_at": "2026-12-07T12:53:00.439401+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "llms",
+          "scope": "proiect"
+        },
+        {
+          "url": "https://apti.ro/despre-noi/",
+          "final_url": "https://apti.ro/despre-noi/",
+          "http_status": 200,
+          "fetched_at": "2026-12-07T12:53:00.533966+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "despre",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Despre noi | ApTI",
+          "sections": [
+            {
+              "kind": "despre",
+              "heading": "Despre noi",
+              "url": "https://apti.ro/despre-noi/"
+            }
+          ],
+          "sha256": "57b1bc54a0b3da03c66298cca33f0dc8fc42259c286522eea1b6a1c3ec0c6692",
+          "snapshot": "pagini/dc6d90b8b4bfd8f0ee5f5cc1.json",
+          "text_chars": 2454
+        },
+        {
+          "url": "https://apti.ro/metodologie/",
+          "final_url": "https://apti.ro/metodologie/",
+          "http_status": 404,
+          "fetched_at": "2026-12-07T12:53:00.720328+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "metodologie",
+          "scope": "proiect"
+        }
+      ]
+    },
+    {
       "slug": "apti-unelte-democratie",
       "url": "https://www.apti.ro/top-zece-cele-mai-bune-unelte-de-democratie-digitala",
       "state": "documentatie-neconfirmata",

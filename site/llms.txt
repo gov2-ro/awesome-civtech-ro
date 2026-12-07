@@ -1,10 +1,10 @@
 # CivTech România
 
 > Colecție curatoriată de proiecte civic tech, organizații și resurse din România: instrumente civice, date deschise
-> și proiecte de bună guvernare. 146 proiecte, 16 organizații, 14 resurse, 26 analize și investigații.
+> și proiecte de bună guvernare. 146 proiecte, 17 organizații, 13 resurse, 26 analize și investigații.
 
 Fiecare intrare are o pagină proprie la https://civtech.gov2.ro/<tip>/<slug>/ (tip: proiect, organizatie, resursa, publicatie). Starea
-(activ, offline, arhivat) vine dintr-o verificare automată a site-ului; ultima verificare: 2026-12-06. Textele sunt în
+(activ, offline, arhivat) vine dintr-o verificare automată a site-ului; ultima verificare: 2026-12-07. Textele sunt în
 limba română. Datele sunt reutilizabile conform EUPL v1.2.
 
 Agenții pot interoga catalogul prin serverul MCP Baby INA (https://api-civtech.gov2.ro/mcp; unelte: find_projects, get_project,
@@ -207,6 +207,7 @@ get_variable, list_vocabulary). Explicația: https://github.com/gov2-ro/awesome-
 
 - [AI parte](https://civtech.gov2.ro/organizatie/ai-parte/): Rețea a părinților și catalog al școlilor din România, plus cursuri de AI. Site: https://aiparte.ro/
 - [AmpliFY ONG](https://civtech.gov2.ro/organizatie/amplify/): sprijinim organizațiile, persoanele și inițiativele cu impact social. Site: https://amplifyong.ro/
+- [ApTI](https://civtech.gov2.ro/organizatie/apti/): Asociație pentru drepturi digitale, viața privată și tehnologii deschise. Site: https://apti.ro/
 - [Asociația Curaj Înainte](https://civtech.gov2.ro/organizatie/curaj-inainte/): ONG care promovează România, democrația și informarea corectă. Site: https://curajinainte.org/
 - [Centrul de Resurse pentru Participare Publică](https://civtech.gov2.ro/organizatie/cere/): Organizare comunitară și advocacy pentru participare publică. Site: https://cere.ong/
 - [Centrul pentru Inovare Publică](https://civtech.gov2.ro/organizatie/inovarepublica/): Asociație pentru democrație, educație civică și societate incluzivă. Site: https://inovarepublica.ro/
@@ -237,10 +238,6 @@ get_variable, list_vocabulary). Explicația: https://github.com/gov2-ro/awesome-
 - [Site-uri utile pentru cetățeni](https://civtech.gov2.ro/resursa/site-uri-utile-funky/) (arhivat): Lista Funky Citizens. Site: http://www.funkycitizens.org/site-uri-utile-pentru-cetateni/
 - [Situri civice (Etherpad)](https://civtech.gov2.ro/resursa/etherpad-situri-civice/) (arhivat): Listă colaborativă de site-uri civice. Site: https://tableta.ceata.org/p/situricivice
 - [Uzina din nori](https://civtech.gov2.ro/resursa/uzina-din-nori/): Instrumente AI pentru informare corectă, monitorizare media și fact-checking. Site: https://uzinadinnori.ro/
-
-## Resurse: Publicație
-
-- [Top 10 unelte de democrație digitală](https://civtech.gov2.ro/resursa/apti-unelte-democratie/): Selecția ApTI. Site: https://www.apti.ro/top-zece-cele-mai-bune-unelte-de-democratie-digitala
 
 ## Analize & investigații
 

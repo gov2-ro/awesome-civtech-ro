@@ -1,5 +1,22 @@
 # Activity
 
+## 2026-12-07 — ApTI added as an organisation; its 2014 article is hidden
+
+**Done**
+- `apti` (organizatie, `acceptat`, `incredere` mare): the homepage, `/despre-noi/`, `/contact/` and `/implicare/` were read. Links: Facebook, Instagram, LinkedIn, Telegram, Mastodon, and the donation page `/implicare/`.
+- `apti-unelte-democratie` (the article from 2014) is `ascuns`, at the owner's request. Its author relation `L073` now points to `apti`.
+- Not added: the three ApTI projects on the homepage (FACT, I'll miss you when I scroll, Independent Media CoLab). They have no rows.
+- Search: Serper returned HTTP 400 "Not enough credits" (0 usable calls). Brave: 1 query for "ApTI", 20 rows, about $0.005. 2 rows are ApTI's own pages; 18 are other "Apti" organisations.
+- Measured: `validate.py --publication`: 0 errors, 8 warnings. Public build: 202 entries. 1657 unit tests, all pass, 10 skipped.
+
+**Hard**
+- The first draft row was `propus`. Its publication-gate tests failed in 26 blocks of the test output. The row is `acceptat` now.
+- `origin/main` moved (L465 and L466 are taken by Galagie). The edits were made in a clean worktree at `origin/main`, not on the dirty branch.
+
+**Decided**
+- A homepage on a domain that has a 2014 article gets its own organisation row. Reason: the author relation then points to an entry, not to a name. Cost: one more row.
+- `nivel_acoperire` national is inferred from the Romanian association. The site does not state it.
+
 ## 2026-12-07 — Site check of all entries, and civic figures for gov2.ro
 
 **Done**
