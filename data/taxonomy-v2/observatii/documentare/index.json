@@ -2803,6 +2803,104 @@
       ]
     },
     {
+      "slug": "cinecastiga",
+      "url": "https://cinecastiga.ro/",
+      "state": "documentatie-gasita",
+      "inventory_completeness": "neanalizat",
+      "pages": [
+        {
+          "url": "https://cinecastiga.ro/",
+          "final_url": "https://cinecastiga.ro/",
+          "http_status": 200,
+          "fetched_at": "2026-12-07T15:35:53.750609+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "pagina",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "cinecâștigă? — Cine câștigă banii publici din România — și cum",
+          "sections": [],
+          "sha256": "20640db312989eb531f07f794c28fe41f68c71e3d956e954e3e4c6d60e305412",
+          "snapshot": "pagini/8fde1f2011f7ea7866560e2c.json",
+          "text_chars": 5493
+        },
+        {
+          "url": "https://cinecastiga.ro/llms.txt",
+          "final_url": "https://cinecastiga.ro/llms.txt",
+          "http_status": 404,
+          "fetched_at": "2026-12-07T15:35:54.060784+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "llms",
+          "scope": "proiect"
+        },
+        {
+          "url": "https://cinecastiga.ro/metodologie",
+          "final_url": "https://cinecastiga.ro/metodologie",
+          "http_status": 200,
+          "fetched_at": "2026-12-07T15:35:54.180757+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "metodologie",
+          "scope": "proiect",
+          "truncated": true,
+          "title": "Ghid · Cum citim banii publici — cinecâștigă?",
+          "sections": [
+            {
+              "kind": "despre",
+              "heading": "despre cinecâștigă?",
+              "url": "https://cinecastiga.ro/metodologie#despre"
+            },
+            {
+              "kind": "metodologie",
+              "heading": "Surse, acoperire și actualizare →",
+              "url": "https://cinecastiga.ro/metodologie#acoperire"
+            },
+            {
+              "kind": "metodologie",
+              "heading": "Surse, acoperire și actualizare →",
+              "url": "https://cinecastiga.ro/metodologie#acoperire"
+            }
+          ],
+          "sha256": "fabbe910a0652cd532042d45e3f6120c7380049d0e0b4e8071f1ea4e74e6735a",
+          "snapshot": "pagini/dd14423aed3f99ad46b11836.json",
+          "text_chars": 60000
+        },
+        {
+          "url": "https://cinecastiga.ro/despre",
+          "final_url": "https://cinecastiga.ro/despre",
+          "http_status": 200,
+          "fetched_at": "2026-12-07T15:35:54.804261+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "despre",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Despre și contact — cinecâștigă?",
+          "sections": [],
+          "sha256": "27ed4f76247e1237f9b243acb3b1a8b26c9e48a9e10f9a17a06ad79e4726fb36",
+          "snapshot": "pagini/975843cb22c0906f2be59d4b.json",
+          "text_chars": 3537
+        },
+        {
+          "url": "https://cinecastiga.ro/metodologie/excluderi",
+          "final_url": "https://cinecastiga.ro/metodologie/excluderi",
+          "http_status": 200,
+          "fetched_at": "2026-12-07T15:35:54.990802+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "metodologie",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Excluderi temporare din totaluri — cinecâștigă?",
+          "sections": [],
+          "sha256": "d0162a58ae7461a2944ef1ac976c8f0b8c66c6b4c619ec22570131bd663dd7d5",
+          "snapshot": "pagini/d7e875a093e1da995fc335d1.json",
+          "text_chars": 6413
+        }
+      ]
+    },
+    {
       "slug": "civia",
       "url": "https://civia.ro/",
       "state": "documentatie-gasita",
@@ -5284,6 +5382,100 @@
           "sha256": "4972aa9eb598d5be147bc032c713c6197bb0f2b590b51fa3c59e4e0534b59b6d",
           "snapshot": "pagini/25110fe055ca9a40ec784e33.json",
           "text_chars": 3451
+        }
+      ]
+    },
+    {
+      "slug": "easyapi",
+      "url": "https://easyapi.ro/",
+      "state": "documentatie-gasita",
+      "inventory_completeness": "neanalizat",
+      "pages": [
+        {
+          "url": "https://easyapi.ro/",
+          "final_url": "https://easyapi.ro/",
+          "http_status": 200,
+          "fetched_at": "2026-12-07T22:11:35.349800+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "pagina",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "API unificat pentru serviciile statului român · EasyAPI",
+          "sections": [
+            {
+              "kind": "despre",
+              "heading": "Cum funcționează",
+              "url": "https://easyapi.ro/"
+            }
+          ],
+          "sha256": "6de568769f2b500b8ffd6667544829d29264e9990c21d8b0757da8a004dce56e",
+          "snapshot": "pagini/7598b8b140fc3a78a1fb3fb8.json",
+          "text_chars": 11811
+        },
+        {
+          "url": "https://easyapi.ro/llms.txt",
+          "final_url": "https://easyapi.ro/llms.txt",
+          "http_status": 200,
+          "fetched_at": "2026-12-07T22:11:35.626784+00:00",
+          "content_type": "text/markdown",
+          "state": "colectat",
+          "kind": "llms",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "",
+          "sections": [],
+          "sha256": "dee47597968b738f9b7749773e2d8c38f8d78da369fdfe6d1a8a802d9d92fd34",
+          "snapshot": "pagini/50af500d6715afdae2e14dfc.json",
+          "text_chars": 6068
+        },
+        {
+          "url": "https://easyapi.ro/docs",
+          "final_url": "https://easyapi.ro/docs",
+          "http_status": 200,
+          "fetched_at": "2026-12-07T22:11:35.781899+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "despre",
+          "scope": "proiect",
+          "truncated": true,
+          "title": "Documentație API · EasyAPI",
+          "sections": [],
+          "sha256": "b8b0c262609e2e91fe35bebd630b3f1b1a266f4efb65dbd8d8df4d263276a1a6",
+          "snapshot": "pagini/34d5adef954f94e85dcff01f.json",
+          "text_chars": 60000
+        },
+        {
+          "url": "https://easyapi.ro/how-it-works",
+          "final_url": "https://easyapi.ro/how-it-works",
+          "http_status": 200,
+          "fetched_at": "2026-12-07T22:11:36.161533+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "despre",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Cum funcționează · EasyAPI",
+          "sections": [],
+          "sha256": "cfce6f37c98089dcff9df9a468213268475a0b2fc04e76dd3f00c4679ae8b1dd",
+          "snapshot": "pagini/040f8602d1a362cb6e1ed4ff.json",
+          "text_chars": 1428
+        },
+        {
+          "url": "https://easyapi.ro/en/docs",
+          "final_url": "https://easyapi.ro/en/docs",
+          "http_status": 200,
+          "fetched_at": "2026-12-07T22:11:36.323109+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "despre",
+          "scope": "proiect",
+          "truncated": true,
+          "title": "API Documentation · EasyAPI",
+          "sections": [],
+          "sha256": "497ad5c6e4848d37b5bedbe395239c684c24d7c4769dcf56baadf91293dbc9bf",
+          "snapshot": "pagini/b3ad401914b648da18841bcb.json",
+          "text_chars": 60000
         }
       ]
     },
@@ -14761,104 +14953,6 @@
           "sha256": "dda0651a5c04a4c90de4a7fcaa982a43dbe26cd218557b1de3dfccfdae8feb56",
           "snapshot": "pagini/8226e0aa5509e35877364dd6.json",
           "text_chars": 7507
-        }
-      ]
-    },
-    {
-      "slug": "cinecastiga",
-      "url": "https://cinecastiga.ro/",
-      "state": "documentatie-gasita",
-      "inventory_completeness": "neanalizat",
-      "pages": [
-        {
-          "url": "https://cinecastiga.ro/",
-          "final_url": "https://cinecastiga.ro/",
-          "http_status": 200,
-          "fetched_at": "2026-12-07T15:35:53.750609+00:00",
-          "content_type": "text/html",
-          "state": "colectat",
-          "kind": "pagina",
-          "scope": "proiect",
-          "truncated": false,
-          "title": "cinecâștigă? — Cine câștigă banii publici din România — și cum",
-          "sections": [],
-          "sha256": "20640db312989eb531f07f794c28fe41f68c71e3d956e954e3e4c6d60e305412",
-          "snapshot": "pagini/8fde1f2011f7ea7866560e2c.json",
-          "text_chars": 5493
-        },
-        {
-          "url": "https://cinecastiga.ro/llms.txt",
-          "final_url": "https://cinecastiga.ro/llms.txt",
-          "http_status": 404,
-          "fetched_at": "2026-12-07T15:35:54.060784+00:00",
-          "state": "eroare-http",
-          "error": "HTTP Error 404: Not Found",
-          "kind": "llms",
-          "scope": "proiect"
-        },
-        {
-          "url": "https://cinecastiga.ro/metodologie",
-          "final_url": "https://cinecastiga.ro/metodologie",
-          "http_status": 200,
-          "fetched_at": "2026-12-07T15:35:54.180757+00:00",
-          "content_type": "text/html",
-          "state": "colectat",
-          "kind": "metodologie",
-          "scope": "proiect",
-          "truncated": true,
-          "title": "Ghid · Cum citim banii publici — cinecâștigă?",
-          "sections": [
-            {
-              "kind": "despre",
-              "heading": "despre cinecâștigă?",
-              "url": "https://cinecastiga.ro/metodologie#despre"
-            },
-            {
-              "kind": "metodologie",
-              "heading": "Surse, acoperire și actualizare →",
-              "url": "https://cinecastiga.ro/metodologie#acoperire"
-            },
-            {
-              "kind": "metodologie",
-              "heading": "Surse, acoperire și actualizare →",
-              "url": "https://cinecastiga.ro/metodologie#acoperire"
-            }
-          ],
-          "sha256": "fabbe910a0652cd532042d45e3f6120c7380049d0e0b4e8071f1ea4e74e6735a",
-          "snapshot": "pagini/dd14423aed3f99ad46b11836.json",
-          "text_chars": 60000
-        },
-        {
-          "url": "https://cinecastiga.ro/despre",
-          "final_url": "https://cinecastiga.ro/despre",
-          "http_status": 200,
-          "fetched_at": "2026-12-07T15:35:54.804261+00:00",
-          "content_type": "text/html",
-          "state": "colectat",
-          "kind": "despre",
-          "scope": "proiect",
-          "truncated": false,
-          "title": "Despre și contact — cinecâștigă?",
-          "sections": [],
-          "sha256": "27ed4f76247e1237f9b243acb3b1a8b26c9e48a9e10f9a17a06ad79e4726fb36",
-          "snapshot": "pagini/975843cb22c0906f2be59d4b.json",
-          "text_chars": 3537
-        },
-        {
-          "url": "https://cinecastiga.ro/metodologie/excluderi",
-          "final_url": "https://cinecastiga.ro/metodologie/excluderi",
-          "http_status": 200,
-          "fetched_at": "2026-12-07T15:35:54.990802+00:00",
-          "content_type": "text/html",
-          "state": "colectat",
-          "kind": "metodologie",
-          "scope": "proiect",
-          "truncated": false,
-          "title": "Excluderi temporare din totaluri — cinecâștigă?",
-          "sections": [],
-          "sha256": "d0162a58ae7461a2944ef1ac976c8f0b8c66c6b4c619ec22570131bd663dd7d5",
-          "snapshot": "pagini/d7e875a093e1da995fc335d1.json",
-          "text_chars": 6413
         }
       ]
     }

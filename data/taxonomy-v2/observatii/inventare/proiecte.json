@@ -12578,6 +12578,32 @@
       "lacune": [
         "Inventar parțial. Controalele HTML și tipurile observate nu definesc întregul model de date."
       ]
+    },
+    {
+      "slug": "easyapi",
+      "nume": "EasyAPI",
+      "stare": "propunere",
+      "completitudine": "neconfirmat",
+      "scop": "API unic pentru ANAF, e-Factura, e-Transport, REGES și date publice despre firme",
+      "permite": [
+        "Caută și consultă",
+        "Verifică informații",
+        "Primește alerte"
+      ],
+      "formate_catalogate": [
+        "API oferit"
+      ],
+      "baza_descrierii": {
+        "tabel": "intrari.csv",
+        "slug": "easyapi"
+      },
+      "intrari_utilizator": [],
+      "surse_structurate": [],
+      "campuri_din_surse": 0,
+      "lacune": [
+        "Inventar parțial. Controalele HTML și tipurile observate nu definesc întregul model de date.",
+        "Nu s-a verificat un dicționar sau o schemă de date în această trecere."
+      ]
     }
   ]
 }
