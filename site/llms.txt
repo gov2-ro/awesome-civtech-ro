@@ -1,7 +1,7 @@
 # CivTech România
 
 > Colecție curatoriată de proiecte civic tech, organizații și resurse din România: instrumente civice, date deschise
-> și proiecte de bună guvernare. 146 proiecte, 17 organizații, 13 resurse, 26 analize și investigații.
+> și proiecte de bună guvernare. 147 proiecte, 17 organizații, 13 resurse, 26 analize și investigații.
 
 Fiecare intrare are o pagină proprie la https://civtech.gov2.ro/<tip>/<slug>/ (tip: proiect, organizatie, resursa, publicatie). Starea
 (activ, offline, arhivat) vine dintr-o verificare automată a site-ului; ultima verificare: 2026-12-07. Textele sunt în
@@ -74,6 +74,7 @@ get_variable, list_vocabulary). Explicația: https://github.com/gov2-ro/awesome-
 - [Ce cumpără primăria](https://civtech.gov2.ro/proiect/ce-cumpara-primaria/): Achizițiile primăriilor, pe localități. Site: https://cecumparaprimaria.vercel.app/
 - [ChatCodFiscal](https://civtech.gov2.ro/proiect/chatcodfiscal/): Legislația fiscală, pentru oameni și agenți AI, prin MCP. Site: https://chatcodfiscal.ro/
 - [Chitanța orașului](https://civtech.gov2.ro/proiect/chitanta-orasului/): Cât plătești orașului prin taxe și pe ce a cheltuit primăria în 2025. Site: https://nicolaeurs.ro/chitantaorasului/
+- [cinecâștigă?](https://civtech.gov2.ro/proiect/cinecastiga/): Cine câștigă contractele publice: autorități, firme și semnale de risc. Site: https://cinecastiga.ro/
 - [Companiile de stat](https://civtech.gov2.ro/proiect/companii-de-stat/): Câți bani, câte pierderi și cine le conduce. Site: https://companiidestat.ro/
 - [Companii Publice — România](https://civtech.gov2.ro/proiect/companii-publice-ro/): Site: https://cosettechichirau.github.io/companiipublice/
 - [Data Expert Forum](https://civtech.gov2.ro/proiect/data-expertforum/): Seturi de date compilate de Expert Forum pe alegeri, achiziții și sănătate. Site: https://data.expertforum.ro/

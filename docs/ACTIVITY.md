@@ -1,17 +1,18 @@
 # Activity
 
-## 2026-12-07 — cinecastiga carried over from the shared working tree
+## 2026-12-07 — cinecastiga carried over from the shared working tree, and accepted
 
 **Done**
 - Another session onboarded `cinecastiga` (cinecastiga.ro) in the main working tree, on a base from before Galagie, ApTI and the site check. I moved its changes onto `origin/main`: the entry row (`propus`), the relation (renumbered L465 → L467, because Galagie holds L465 on `main`), the profile row, 22 mention rows, the inventory and documentation records, and two images.
 - Generated JSON (`inventare/proiecte.json`, `documentare/index.json`): merged by slug. `main` keeps its records; the cinecastiga record is added. ApTI differed only in fetch times, so `main`'s copy stays.
 - `inventory_report.py` ran again.
+- The owner accepted the entry on 2026-12-07. `clasificare_stare` is `acceptat`. `validate.py --publication`: 0 errors. `build.py --with-inventory`: 203 entries (183 activ, 6 arhivat, 13 offline, 1 neverificat). Unit tests: 1657 ran, all pass (9 skipped).
 
 **Hard**
 - A commit of the shared tree as it was would have reverted Galagie, the ApTI row and the 17 status changes of the site check.
 
 **Decided**
-- The entry stays `propus`, on the branch `add-cinecastiga`. Reason: only the owner accepts an entry, and the publication gate refuses `propus`. Cost: the entry is not on the site until the owner decides.
+- The entry stayed `propus` on the branch `add-cinecastiga` until the owner accepted it. Reason: only the owner accepts an entry, and the publication gate refuses `propus`.
 
 ## 2026-12-07 — ApTI added as an organisation; its 2014 article is hidden
 

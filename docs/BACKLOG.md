@@ -20,8 +20,8 @@ Statuses: `[ ]` open, `[~]` in progress, `[x]` done, `[-]` dropped.
 
 ## cinecastiga — 2026-12-07
 
-- [ ] Waits for owner: accept `cinecastiga` (cinecastiga.ro, proiect; `clasificare_stare` is `propus`). The publication gate refuses a `propus` entry, so this branch (`add-cinecastiga`) cannot go to `main` before that. After the decision: set `acceptat`, run `validate.py --publication`, `build.py --with-inventory`, the unit tests, and push to `main`.
-- [ ] Its session wrote no activity entry and ran no mention search check. Review `observatii/mentiuni.csv` (22 rows) before the merge.
+- [x] The owner accepted `cinecastiga` (cinecastiga.ro, proiect) on 2026-12-07. It is `acceptat` and on `main`.
+- [ ] Its session ran no check of the mention search results. Review the 22 cinecastiga rows in `observatii/mentiuni.csv` (column `editor`).
 
 ## Site check — 2026-12-07
 
