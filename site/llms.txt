@@ -4,7 +4,7 @@
 > și proiecte de bună guvernare. 148 proiecte, 17 organizații, 13 resurse, 26 analize și investigații.
 
 Fiecare intrare are o pagină proprie la https://civtech.gov2.ro/<tip>/<slug>/ (tip: proiect, organizatie, resursa, publicatie). Starea
-(activ, offline, arhivat) vine dintr-o verificare automată a site-ului; ultima verificare: 2026-12-07. Textele sunt în
+(activ, offline, arhivat) vine dintr-o verificare automată a site-ului; ultima verificare: 2026-12-08. Textele sunt în
 limba română. Datele sunt reutilizabile conform EUPL v1.2.
 
 Agenții pot interoga catalogul prin serverul MCP Baby INA (https://api-civtech.gov2.ro/mcp; unelte: find_projects, get_project,
