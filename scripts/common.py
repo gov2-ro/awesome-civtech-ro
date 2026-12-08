@@ -444,7 +444,7 @@ RESERVED_DATA_SLUGS = ("lista", "furnizori", "formate", "licente", "gazde")
 # --- Pinz, the notes and highlights widget (docs/briefs/2026-12-08-zeus-pinz-cdn.md) -------------------------------------------
 # Loaded from jsDelivr at an exact version: an update is a change of PINZ_VERSION and a build. Never use @latest or a range.
 # data-site and data-root are part of each stored note's id: a change orphans the notes of every visitor.
-PINZ_VERSION = "v0.1.0"
+PINZ_VERSION = "v0.2.0"
 PINZ_SRC = f"https://cdn.jsdelivr.net/gh/pax/pinz@{PINZ_VERSION}/dist/pinz.js"
 PINZ_TAG = (f'<script src="{PINZ_SRC}" defer\n'
             '  data-site="civtech"\n  data-root="main:not([hidden])"\n  data-email="cancelarie@gov2.ro"></script>')

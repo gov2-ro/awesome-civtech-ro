@@ -1,5 +1,6 @@
 # Releases
 
+- **v0.97.1** (2026-12-09): Pinz `v0.2.0` from jsDelivr. The panel opens on the "Pagina" tab; notes from `v0.1.0` stay.
 - **v0.97.0** (2026-12-08): Pinz, the notes and highlights widget, on every page, from jsDelivr at `v0.1.0` (`common.PINZ_VERSION`, `common.with_pinz()`); `app.js` refreshes Pinz after each view change.
 
 - **v0.96.0** (2026-12-05): Baby INA on the site: a header link `MCP` and a footer link to the explainer on GitHub, section 11 of `METODOLOGIE.md`, a line in `llms.txt` (constant `INA_MCP_URL` in `build.py`, one test). The three documents in `docs/baby-ina/` say that version 1 runs, in an alpha test period, at `https://api-civtech.gov2.ro/mcp`; the section "Cum îl conectezi" is new.
