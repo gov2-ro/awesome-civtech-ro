@@ -1,5 +1,6 @@
 # Releases
 
+- **v0.97.2** (2026-12-09): Pinz from the jsDelivr major alias `@1` (now 1.0.0). Each 1.x release reaches the site with no change here.
 - **v0.97.1** (2026-12-09): Pinz `v0.2.0` from jsDelivr. The panel opens on the "Pagina" tab; notes from `v0.1.0` stay.
 - **v0.97.0** (2026-12-08): Pinz, the notes and highlights widget, on every page, from jsDelivr at `v0.1.0` (`common.PINZ_VERSION`, `common.with_pinz()`); `app.js` refreshes Pinz after each view change.
 

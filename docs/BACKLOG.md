@@ -11,7 +11,7 @@ Statuses: `[ ]` open, `[~]` in progress, `[x]` done, `[-]` dropped.
 ## Pinz notes widget — 2026-12-07
 
 - [x] Install Pinz, the notes and highlights widget (owner request, 2026-12-07). Features: a comment on a page, a comment on a page element, and text highlights (penciled.org). Done 2026-12-08 after the brief `docs/briefs/2026-12-08-zeus-pinz-cdn.md`, which replaces the copy of `dist/` with a CDN install:
-  - The pages load `https://cdn.jsdelivr.net/gh/pax/pinz@v0.2.0/dist/pinz.js` with `data-site="civtech"`, `data-root="main:not([hidden])"` and `data-email="cancelarie@gov2.ro"`. There is no `site/pinz/`.
+  - The pages load `https://cdn.jsdelivr.net/gh/pax/pinz@1/dist/pinz.js` with `data-site="civtech"`, `data-root="main:not([hidden])"` and `data-email="cancelarie@gov2.ro"`. There is no `site/pinz/`.
   - `common.PINZ_VERSION` holds the version. `common.with_pinz()` writes the tag into `site/index.html` (so also the entry pages), the archive pages, the `/date/` pages and `/entitati/`. An update is a change of the constant and a build.
   - `app.js` calls `window.Pinz && window.Pinz.refresh()` at the end of `renderView()`.
   - Never change `data-site` or `data-root`: a change orphans the notes of every visitor.
