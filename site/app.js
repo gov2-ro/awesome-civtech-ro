@@ -1238,6 +1238,8 @@ function renderView(focus = true) {
   }
   renderTabs();
   if (it) { lastSlug = it.slug; renderEntry(it, focus); }
+  // Pinz reads the page and its root <main> on pushState, maybe before the slot above changes; read them again now.
+  window.Pinz && window.Pinz.refresh();
 }
 function openEntry(slug) {
   const it = BY_SLUG.get(slug);

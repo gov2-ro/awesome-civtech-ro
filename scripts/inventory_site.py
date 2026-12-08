@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 
 from collect_docs import is_saved
-from common import RESERVED_DATA_SLUGS, inventory_exclusion, observation_paths, provider_short_name, provider_table, providers_path, public_reason, read_providers
+from common import RESERVED_DATA_SLUGS, with_pinz, inventory_exclusion, observation_paths, provider_short_name, provider_table, providers_path, public_reason, read_providers
 from inventory_concepts import PUBLIC_BASIS_LABELS, active_groups, as_list, group_state, selector_matches
 from inventory_persons import is_marked
 
@@ -172,7 +172,7 @@ def publish_finder(items, root, site, projections, vocabulary=None, entity_looku
         doc = doc.replace(f'{asset}?v=BUILD', f'{asset}?v={digest}')
     page = site / 'date'
     page.mkdir(exist_ok=True)
-    (page / 'index.html').write_text(doc)
+    (page / 'index.html').write_text(with_pinz(doc))
     publish_overview(items, site, projections, concepts, families)
     from inventory_views import publish_source_views  # a late import: that module uses this one
     table = provider_table(read_providers(providers_path(root)))
@@ -249,7 +249,7 @@ def write_view(site, name, title, description, content):
         doc = doc.replace(f'{asset}?v=BUILD', f'{asset}?v={digest}')
     page = site / PAGE_DIR / name
     page.mkdir(parents=True, exist_ok=True)
-    (page / 'index.html').write_text(doc)
+    (page / 'index.html').write_text(with_pinz(doc))
 
 
 def provider_slug(name):
@@ -591,7 +591,7 @@ def publish_variable_pages(items, site, projections, concepts, families, vocabul
             doc = doc.replace(f'{asset}?v=BUILD', f'{asset}?v={digest}')
         folder = base / slug
         folder.mkdir(exist_ok=True)
-        (folder / 'index.html').write_text(doc)
+        (folder / 'index.html').write_text(with_pinz(doc))
         written.append(slug)
     for stale in base.iterdir():
         if stale.is_dir() and stale.name not in RESERVED_DATA_SLUGS and stale.name not in written:

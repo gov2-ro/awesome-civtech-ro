@@ -6,6 +6,7 @@ import json
 import tempfile
 from pathlib import Path
 
+from common import with_pinz
 from structure_curation import apply_recipe, profile_urls
 from structure_discovery import safe_url
 from structure_state import StructureError, blank, check, key, load, read, require
@@ -157,5 +158,5 @@ def publish_preview(items, site, store_path=None):
     for asset in ('style.css', 'structure.css', 'entities.js'):
         digest = hashlib.sha1((site / asset).read_bytes()).hexdigest()[:10]
         template = template.replace(asset + '?v=BUILD', asset + '?v=' + digest)
-    (folder / 'index.html').write_text(template, encoding='utf-8')
+    (folder / 'index.html').write_text(with_pinz(template), encoding='utf-8')
     return payload

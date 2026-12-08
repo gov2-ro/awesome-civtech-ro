@@ -12,7 +12,7 @@ from pathlib import Path
 from unittest.mock import patch
 from urllib.parse import urljoin, urlsplit
 
-from common import RESERVED_DATA_SLUGS
+from common import PINZ_SRC, RESERVED_DATA_SLUGS
 from inventory_concepts import BASIS_LABELS, EVIDENCE_BASES, PUBLIC_BASIS_LABELS
 from inventory_site import (DESCRIPTION_LIMIT, FIELD_BASIS_LABELS, GROUP_STATE_LABELS, ROLE_LABELS, TYPE_LABELS, clip, compact_facts, declared, declared_facts,
                             declared_schema, declared_sets, family_columns, field_groups, group_hits, has_page, publish_finder, publish_preview,
@@ -277,8 +277,8 @@ class Pages(unittest.TestCase):
             base = urljoin(here, '../../')
             self.assertEqual(base, 'https://civtech.example/')
             for tag, name, value in parse(page).links:
-                if value.startswith('https://') and tag == 'a':
-                    continue
+                if value.startswith('https://') and tag == 'a' or value == PINZ_SRC:
+                    continue  # the notes widget is the one file that comes from a CDN
                 self.assertFalse(value.startswith('#'), f'a bare anchor {value} would leave the page through the base')
                 self.assertFalse(value.startswith('/'), f'{value}: a link that starts at the root would ignore the folder of the site')
                 target = urlsplit(urljoin(base, value))

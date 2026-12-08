@@ -10,12 +10,12 @@ Statuses: `[ ]` open, `[~]` in progress, `[x]` done, `[-]` dropped.
 
 ## Pinz notes widget — 2026-12-07
 
-- [ ] Install Pinz, the self-hosted notes and highlights widget (owner request, 2026-12-07). Features: a comment on a page, a comment on a page element, and text highlights (penciled.org). The recipe with the exact steps and the script tag is `~/xdev/t/pinz/docs/recipes/civtech.gov2.ro.md` (Pinz repository on the Mac). Summary:
-  - Copy the Pinz `dist/` build to `site/pinz/`.
-  - Add one `<script>` tag to every page template, with `data-site="civtech"` and `data-root="main:not([hidden])"`.
-  - Call `window.Pinz && window.Pinz.refresh()` in `app.js` after a slot is shown.
-  - Pinz v1 has no server part and keeps the notes in the visitor's browser.
-  - The push needs the owner's yes.
+- [x] Install Pinz, the notes and highlights widget (owner request, 2026-12-07). Features: a comment on a page, a comment on a page element, and text highlights (penciled.org). Done 2026-12-08 after the brief `docs/briefs/2026-12-08-zeus-pinz-cdn.md`, which replaces the copy of `dist/` with a CDN install:
+  - The pages load `https://cdn.jsdelivr.net/gh/pax/pinz@v0.1.0/dist/pinz.js` with `data-site="civtech"`, `data-root="main:not([hidden])"` and `data-email="cancelarie@gov2.ro"`. There is no `site/pinz/`.
+  - `common.PINZ_VERSION` holds the version. `common.with_pinz()` writes the tag into `site/index.html` (so also the entry pages), the archive pages, the `/date/` pages and `/entitati/`. An update is a change of the constant and a build.
+  - `app.js` calls `window.Pinz && window.Pinz.refresh()` at the end of `renderView()`.
+  - Never change `data-site` or `data-root`: a change orphans the notes of every visitor.
+- [ ] Waits for owner: the push that deploys Pinz on civtech.gov2.ro (local commit only).
 
 
 ## cinecastiga — 2026-12-07

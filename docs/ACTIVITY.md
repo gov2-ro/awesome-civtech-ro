@@ -1,5 +1,20 @@
 # Activity
 
+## 2026-12-08 — Pinz on the site, from jsDelivr
+
+**Done**
+- The brief `docs/briefs/2026-12-08-zeus-pinz-cdn.md` (from Zeus) is done, as a local commit. The pages load Pinz `v0.1.0` from jsDelivr. The tag has `data-site="civtech"`, `data-root="main:not([hidden])"` and `data-email="cancelarie@gov2.ro"`.
+- One constant, `common.PINZ_VERSION`, and one helper, `common.with_pinz()`. The helper replaces an old Pinz tag, or puts the tag before `</body>`. Callers: `build.stamp_assets` (`site/index.html`, therefore every entry page), the archive pages in `build.py`, three page writers in `inventory_site.py`, and `structure_site.py`.
+- `app.js`: `renderView()` ends with `window.Pinz && window.Pinz.refresh()`, after the list or entry slot changes `hidden`.
+- Browser check (Playwright, `python3 -m http.server -d site 8000`, a scratch script): the launcher shows; a page note saves, and the launcher label counts 1 open note; an element note saves. The root is the visible `<main>` on the list (`/`), after a pushState to an entry (`/proiect/galagie/`) and back, on a static entry page, on an archive page and on `/date/`. Console errors: none. `pinz.js`, `pinz-annotate.js`, `pinz-list.js`, `pinz-markers.js`, four `chunk-*.js` and `penciled.css` all load from `cdn.jsdelivr.net`; none from `localhost`.
+
+**Hard**
+- The Pinz panel is not reachable with Playwright role locators. The check drives it through `Pinz.shell.root`.
+
+**Decided**
+- The build writes the tag, not a hand edit of each template. Reason: one constant, so an update is one line. Cost of the alternative: six copies of the version.
+- `refresh()` runs on every `renderView()`, not only when the slot changes. Reason: j/k moves from entry to entry without a slot change, and the page key changes. The call is cheap (`check(true)` compares the page key and the root).
+
 ## 2026-12-07 — cinecastiga carried over from the shared working tree, and accepted
 
 **Done**

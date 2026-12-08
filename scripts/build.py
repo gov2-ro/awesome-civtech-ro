@@ -390,6 +390,7 @@ def stamp_assets(site: Path = SITE) -> bool:
         doc, n = re.subn(rx, lambda m: f"{m.group(1)}?v={digest}{m.group(3)}", doc)
         if n != 1:
             raise SystemExit(f"{path} must link {name} exactly once (found {n})")
+    doc = common.with_pinz(doc)
     changed = doc != path.read_text(encoding="utf-8")
     if changed:
         path.write_text(doc, encoding="utf-8")
@@ -553,7 +554,7 @@ def write_archives(items: list[dict], kinds: dict[str, str], groups, meta, site:
 </body>
 </html>
 """
-        (site / kind / "index.html").write_text(page, encoding="utf-8")
+        (site / kind / "index.html").write_text(common.with_pinz(page), encoding="utf-8")
     return len(kinds)
 
 
