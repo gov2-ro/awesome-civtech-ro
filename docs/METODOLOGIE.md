@@ -311,6 +311,10 @@ Nu răspunde la întrebare, nu apelează niciun model AI și nu trimite nicio ce
 Serverul este în perioadă de test (alpha). Adresa lui este `https://api-civtech.gov2.ro/mcp`.
 Explicația, în română: [`baby-ina/explicatie.md`](baby-ina/explicatie.md).
 
+## 12. Notițe și evidențieri
+
+Pentru notițe și evidențieri, acest site folosește Pinz, încărcat de la jsDelivr (cdn.jsdelivr.net). Ca orice server care trimite fișiere, jsDelivr vede adresa IP a vizitatorului. Notițele rămân în browserul vizitatorului. Ele pleacă doar când vizitatorul le trimite prin e-mail.
+
 ## Limite
 
 - Starea arată ce s-a văzut la data verificării. Verificarea nu rulează continuu.
