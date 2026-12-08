@@ -11795,6 +11795,421 @@
       ]
     },
     {
+      "proiect": "uat-atlas",
+      "url": "https://uat.gov2.ro/date/entities.csv",
+      "sursa_id": "e245d7429dcbaac6d1d2",
+      "stare": "activ",
+      "metoda": "link-in-documentatie",
+      "parinte": "https://uat.gov2.ro/metoda/",
+      "link_original": "https://uat.gov2.ro/date/entities.csv",
+      "dovada": {
+        "url": "https://uat.gov2.ro/metoda/",
+        "sha256": "63678885ea42b0cafc4734d6976c49567002044da2635035380068df7f4fa7cc",
+        "snapshot": "documentare/pagini/8de55d3c1893a529c8349ed7.json",
+        "pointer": "/links/16"
+      },
+      "locator_stare": "cunoscut",
+      "descoperit_la": "2026-12-07T22:54:26.929469+00:00",
+      "prioritate": 1,
+      "retras": null,
+      "istoric": [
+        {
+          "eveniment": "admis",
+          "la": "2026-12-07T22:54:28.245612+00:00"
+        }
+      ]
+    },
+    {
+      "proiect": "uat-atlas",
+      "url": "https://uat.gov2.ro/date/ins-FOM104D_localitate.csv",
+      "sursa_id": "c9a4e59c01505ebe47ea",
+      "stare": "activ",
+      "metoda": "link-in-documentatie",
+      "parinte": "https://uat.gov2.ro/metoda/",
+      "link_original": "https://uat.gov2.ro/date/ins-FOM104D_localitate.csv",
+      "dovada": {
+        "url": "https://uat.gov2.ro/metoda/",
+        "sha256": "63678885ea42b0cafc4734d6976c49567002044da2635035380068df7f4fa7cc",
+        "snapshot": "documentare/pagini/8de55d3c1893a529c8349ed7.json",
+        "pointer": "/links/51"
+      },
+      "locator_stare": "cunoscut",
+      "descoperit_la": "2026-12-07T22:54:26.929469+00:00",
+      "prioritate": 1,
+      "retras": null,
+      "istoric": [
+        {
+          "eveniment": "admis",
+          "la": "2026-12-07T22:54:28.245612+00:00"
+        }
+      ]
+    },
+    {
+      "proiect": "uat-atlas",
+      "url": "https://uat.gov2.ro/date/ins-GOS106B_localitate.csv",
+      "sursa_id": "2850f938fcdb362e89ae",
+      "stare": "activ",
+      "metoda": "link-in-documentatie",
+      "parinte": "https://uat.gov2.ro/metoda/",
+      "link_original": "https://uat.gov2.ro/date/ins-GOS106B_localitate.csv",
+      "dovada": {
+        "url": "https://uat.gov2.ro/metoda/",
+        "sha256": "63678885ea42b0cafc4734d6976c49567002044da2635035380068df7f4fa7cc",
+        "snapshot": "documentare/pagini/8de55d3c1893a529c8349ed7.json",
+        "pointer": "/links/53"
+      },
+      "locator_stare": "cunoscut",
+      "descoperit_la": "2026-12-07T22:54:26.929469+00:00",
+      "prioritate": 1,
+      "retras": null,
+      "istoric": [
+        {
+          "eveniment": "admis",
+          "la": "2026-12-07T22:54:28.245612+00:00"
+        }
+      ]
+    },
+    {
+      "proiect": "uat-atlas",
+      "url": "https://uat.gov2.ro/date/ins-GOS110A_localitate.csv",
+      "sursa_id": "acf32d81657bdfbd7331",
+      "stare": "descoperit",
+      "metoda": "link-in-documentatie",
+      "parinte": "https://uat.gov2.ro/metoda/",
+      "link_original": "https://uat.gov2.ro/date/ins-GOS110A_localitate.csv",
+      "dovada": {
+        "url": "https://uat.gov2.ro/metoda/",
+        "sha256": "63678885ea42b0cafc4734d6976c49567002044da2635035380068df7f4fa7cc",
+        "snapshot": "documentare/pagini/8de55d3c1893a529c8349ed7.json",
+        "pointer": "/links/54"
+      },
+      "locator_stare": "cunoscut",
+      "descoperit_la": "2026-12-07T22:54:26.929469+00:00",
+      "prioritate": 1,
+      "retras": null,
+      "istoric": []
+    },
+    {
+      "proiect": "uat-atlas",
+      "url": "https://uat.gov2.ro/date/ins-GOS116A_localitate.csv",
+      "sursa_id": "5665fd9e6978f3a5e1d4",
+      "stare": "descoperit",
+      "metoda": "link-in-documentatie",
+      "parinte": "https://uat.gov2.ro/metoda/",
+      "link_original": "https://uat.gov2.ro/date/ins-GOS116A_localitate.csv",
+      "dovada": {
+        "url": "https://uat.gov2.ro/metoda/",
+        "sha256": "63678885ea42b0cafc4734d6976c49567002044da2635035380068df7f4fa7cc",
+        "snapshot": "documentare/pagini/8de55d3c1893a529c8349ed7.json",
+        "pointer": "/links/55"
+      },
+      "locator_stare": "cunoscut",
+      "descoperit_la": "2026-12-07T22:54:26.929469+00:00",
+      "prioritate": 1,
+      "retras": null,
+      "istoric": []
+    },
+    {
+      "proiect": "uat-atlas",
+      "url": "https://uat.gov2.ro/date/ins-LOC101B_localitate.csv",
+      "sursa_id": "e8ad638151534e671ad1",
+      "stare": "descoperit",
+      "metoda": "link-in-documentatie",
+      "parinte": "https://uat.gov2.ro/metoda/",
+      "link_original": "https://uat.gov2.ro/date/ins-LOC101B_localitate.csv",
+      "dovada": {
+        "url": "https://uat.gov2.ro/metoda/",
+        "sha256": "63678885ea42b0cafc4734d6976c49567002044da2635035380068df7f4fa7cc",
+        "snapshot": "documentare/pagini/8de55d3c1893a529c8349ed7.json",
+        "pointer": "/links/45"
+      },
+      "locator_stare": "cunoscut",
+      "descoperit_la": "2026-12-07T22:54:26.929469+00:00",
+      "prioritate": 1,
+      "retras": null,
+      "istoric": []
+    },
+    {
+      "proiect": "uat-atlas",
+      "url": "https://uat.gov2.ro/date/ins-LOC103B_localitate.csv",
+      "sursa_id": "9c949984db710b2b04be",
+      "stare": "descoperit",
+      "metoda": "link-in-documentatie",
+      "parinte": "https://uat.gov2.ro/metoda/",
+      "link_original": "https://uat.gov2.ro/date/ins-LOC103B_localitate.csv",
+      "dovada": {
+        "url": "https://uat.gov2.ro/metoda/",
+        "sha256": "63678885ea42b0cafc4734d6976c49567002044da2635035380068df7f4fa7cc",
+        "snapshot": "documentare/pagini/8de55d3c1893a529c8349ed7.json",
+        "pointer": "/links/46"
+      },
+      "locator_stare": "cunoscut",
+      "descoperit_la": "2026-12-07T22:54:26.929469+00:00",
+      "prioritate": 1,
+      "retras": null,
+      "istoric": []
+    },
+    {
+      "proiect": "uat-atlas",
+      "url": "https://uat.gov2.ro/date/ins-LOC108B_numar_localitate.csv",
+      "sursa_id": "d73bbe24867f15ce58f5",
+      "stare": "descoperit",
+      "metoda": "link-in-documentatie",
+      "parinte": "https://uat.gov2.ro/metoda/",
+      "link_original": "https://uat.gov2.ro/date/ins-LOC108B_numar_localitate.csv",
+      "dovada": {
+        "url": "https://uat.gov2.ro/metoda/",
+        "sha256": "63678885ea42b0cafc4734d6976c49567002044da2635035380068df7f4fa7cc",
+        "snapshot": "documentare/pagini/8de55d3c1893a529c8349ed7.json",
+        "pointer": "/links/47"
+      },
+      "locator_stare": "cunoscut",
+      "descoperit_la": "2026-12-07T22:54:26.929469+00:00",
+      "prioritate": 1,
+      "retras": null,
+      "istoric": []
+    },
+    {
+      "proiect": "uat-atlas",
+      "url": "https://uat.gov2.ro/date/ins-POP107D_grupe_localitate.csv",
+      "sursa_id": "3ad1458b41b049958c20",
+      "stare": "descoperit",
+      "metoda": "link-in-documentatie",
+      "parinte": "https://uat.gov2.ro/metoda/",
+      "link_original": "https://uat.gov2.ro/date/ins-POP107D_grupe_localitate.csv",
+      "dovada": {
+        "url": "https://uat.gov2.ro/metoda/",
+        "sha256": "63678885ea42b0cafc4734d6976c49567002044da2635035380068df7f4fa7cc",
+        "snapshot": "documentare/pagini/8de55d3c1893a529c8349ed7.json",
+        "pointer": "/links/41"
+      },
+      "locator_stare": "cunoscut",
+      "descoperit_la": "2026-12-07T22:54:26.929469+00:00",
+      "prioritate": 1,
+      "retras": null,
+      "istoric": []
+    },
+    {
+      "proiect": "uat-atlas",
+      "url": "https://uat.gov2.ro/date/ins-POP201K_localitate.csv",
+      "sursa_id": "8faebabe4548fc483fcb",
+      "stare": "descoperit",
+      "metoda": "link-in-documentatie",
+      "parinte": "https://uat.gov2.ro/metoda/",
+      "link_original": "https://uat.gov2.ro/date/ins-POP201K_localitate.csv",
+      "dovada": {
+        "url": "https://uat.gov2.ro/metoda/",
+        "sha256": "63678885ea42b0cafc4734d6976c49567002044da2635035380068df7f4fa7cc",
+        "snapshot": "documentare/pagini/8de55d3c1893a529c8349ed7.json",
+        "pointer": "/links/42"
+      },
+      "locator_stare": "cunoscut",
+      "descoperit_la": "2026-12-07T22:54:26.929469+00:00",
+      "prioritate": 1,
+      "retras": null,
+      "istoric": []
+    },
+    {
+      "proiect": "uat-atlas",
+      "url": "https://uat.gov2.ro/date/ins-POP206J_localitate.csv",
+      "sursa_id": "6d3818df4d7b75545773",
+      "stare": "descoperit",
+      "metoda": "link-in-documentatie",
+      "parinte": "https://uat.gov2.ro/metoda/",
+      "link_original": "https://uat.gov2.ro/date/ins-POP206J_localitate.csv",
+      "dovada": {
+        "url": "https://uat.gov2.ro/metoda/",
+        "sha256": "63678885ea42b0cafc4734d6976c49567002044da2635035380068df7f4fa7cc",
+        "snapshot": "documentare/pagini/8de55d3c1893a529c8349ed7.json",
+        "pointer": "/links/43"
+      },
+      "locator_stare": "cunoscut",
+      "descoperit_la": "2026-12-07T22:54:26.929469+00:00",
+      "prioritate": 1,
+      "retras": null,
+      "istoric": []
+    },
+    {
+      "proiect": "uat-atlas",
+      "url": "https://uat.gov2.ro/date/ins-POP307A_localitate.csv",
+      "sursa_id": "dc77312c3f1845f15c2f",
+      "stare": "descoperit",
+      "metoda": "link-in-documentatie",
+      "parinte": "https://uat.gov2.ro/metoda/",
+      "link_original": "https://uat.gov2.ro/date/ins-POP307A_localitate.csv",
+      "dovada": {
+        "url": "https://uat.gov2.ro/metoda/",
+        "sha256": "63678885ea42b0cafc4734d6976c49567002044da2635035380068df7f4fa7cc",
+        "snapshot": "documentare/pagini/8de55d3c1893a529c8349ed7.json",
+        "pointer": "/links/44"
+      },
+      "locator_stare": "cunoscut",
+      "descoperit_la": "2026-12-07T22:54:26.929469+00:00",
+      "prioritate": 1,
+      "retras": null,
+      "istoric": []
+    },
+    {
+      "proiect": "uat-atlas",
+      "url": "https://uat.gov2.ro/date/ins-SAN104B_localitate.csv",
+      "sursa_id": "e314690aa83af2ce61b5",
+      "stare": "descoperit",
+      "metoda": "link-in-documentatie",
+      "parinte": "https://uat.gov2.ro/metoda/",
+      "link_original": "https://uat.gov2.ro/date/ins-SAN104B_localitate.csv",
+      "dovada": {
+        "url": "https://uat.gov2.ro/metoda/",
+        "sha256": "63678885ea42b0cafc4734d6976c49567002044da2635035380068df7f4fa7cc",
+        "snapshot": "documentare/pagini/8de55d3c1893a529c8349ed7.json",
+        "pointer": "/links/50"
+      },
+      "locator_stare": "cunoscut",
+      "descoperit_la": "2026-12-07T22:54:26.929469+00:00",
+      "prioritate": 1,
+      "retras": null,
+      "istoric": []
+    },
+    {
+      "proiect": "uat-atlas",
+      "url": "https://uat.gov2.ro/date/ins-SCL103D_localitate.csv",
+      "sursa_id": "c16523768330c06d0ea0",
+      "stare": "descoperit",
+      "metoda": "link-in-documentatie",
+      "parinte": "https://uat.gov2.ro/metoda/",
+      "link_original": "https://uat.gov2.ro/date/ins-SCL103D_localitate.csv",
+      "dovada": {
+        "url": "https://uat.gov2.ro/metoda/",
+        "sha256": "63678885ea42b0cafc4734d6976c49567002044da2635035380068df7f4fa7cc",
+        "snapshot": "documentare/pagini/8de55d3c1893a529c8349ed7.json",
+        "pointer": "/links/48"
+      },
+      "locator_stare": "cunoscut",
+      "descoperit_la": "2026-12-07T22:54:26.929469+00:00",
+      "prioritate": 1,
+      "retras": null,
+      "istoric": []
+    },
+    {
+      "proiect": "uat-atlas",
+      "url": "https://uat.gov2.ro/date/ins-SCL104D_localitate.csv",
+      "sursa_id": "337d23d7dc3dabd5b403",
+      "stare": "descoperit",
+      "metoda": "link-in-documentatie",
+      "parinte": "https://uat.gov2.ro/metoda/",
+      "link_original": "https://uat.gov2.ro/date/ins-SCL104D_localitate.csv",
+      "dovada": {
+        "url": "https://uat.gov2.ro/metoda/",
+        "sha256": "63678885ea42b0cafc4734d6976c49567002044da2635035380068df7f4fa7cc",
+        "snapshot": "documentare/pagini/8de55d3c1893a529c8349ed7.json",
+        "pointer": "/links/49"
+      },
+      "locator_stare": "cunoscut",
+      "descoperit_la": "2026-12-07T22:54:26.929469+00:00",
+      "prioritate": 1,
+      "retras": null,
+      "istoric": []
+    },
+    {
+      "proiect": "uat-atlas",
+      "url": "https://uat.gov2.ro/date/ins-SOM101F_anual_localitate.csv",
+      "sursa_id": "58f89bc018db98381a79",
+      "stare": "descoperit",
+      "metoda": "link-in-documentatie",
+      "parinte": "https://uat.gov2.ro/metoda/",
+      "link_original": "https://uat.gov2.ro/date/ins-SOM101F_anual_localitate.csv",
+      "dovada": {
+        "url": "https://uat.gov2.ro/metoda/",
+        "sha256": "63678885ea42b0cafc4734d6976c49567002044da2635035380068df7f4fa7cc",
+        "snapshot": "documentare/pagini/8de55d3c1893a529c8349ed7.json",
+        "pointer": "/links/52"
+      },
+      "locator_stare": "cunoscut",
+      "descoperit_la": "2026-12-07T22:54:26.929469+00:00",
+      "prioritate": 1,
+      "retras": null,
+      "istoric": []
+    },
+    {
+      "proiect": "uat-atlas",
+      "url": "https://uat.gov2.ro/date/ins-TUR104E_localitate.csv",
+      "sursa_id": "3929ce49be346a298bb2",
+      "stare": "descoperit",
+      "metoda": "link-in-documentatie",
+      "parinte": "https://uat.gov2.ro/metoda/",
+      "link_original": "https://uat.gov2.ro/date/ins-TUR104E_localitate.csv",
+      "dovada": {
+        "url": "https://uat.gov2.ro/metoda/",
+        "sha256": "63678885ea42b0cafc4734d6976c49567002044da2635035380068df7f4fa7cc",
+        "snapshot": "documentare/pagini/8de55d3c1893a529c8349ed7.json",
+        "pointer": "/links/56"
+      },
+      "locator_stare": "cunoscut",
+      "descoperit_la": "2026-12-07T22:54:26.929469+00:00",
+      "prioritate": 1,
+      "retras": null,
+      "istoric": []
+    },
+    {
+      "proiect": "uat-atlas",
+      "url": "https://uat.gov2.ro/date/osm-uat-signal-counts-2026-11-27.csv",
+      "sursa_id": "530f930020f4cbdc52b1",
+      "stare": "descoperit",
+      "metoda": "link-in-documentatie",
+      "parinte": "https://uat.gov2.ro/metoda/",
+      "link_original": "https://uat.gov2.ro/date/osm-uat-signal-counts-2026-11-27.csv",
+      "dovada": {
+        "url": "https://uat.gov2.ro/metoda/",
+        "sha256": "63678885ea42b0cafc4734d6976c49567002044da2635035380068df7f4fa7cc",
+        "snapshot": "documentare/pagini/8de55d3c1893a529c8349ed7.json",
+        "pointer": "/links/20"
+      },
+      "locator_stare": "cunoscut",
+      "descoperit_la": "2026-12-07T22:54:26.929469+00:00",
+      "prioritate": 1,
+      "retras": null,
+      "istoric": []
+    },
+    {
+      "proiect": "uat-atlas",
+      "url": "https://uat.gov2.ro/date/wikidata.csv",
+      "sursa_id": "9fd0c045eba9ad7c0136",
+      "stare": "descoperit",
+      "metoda": "link-in-documentatie",
+      "parinte": "https://uat.gov2.ro/metoda/",
+      "link_original": "https://uat.gov2.ro/date/wikidata.csv",
+      "dovada": {
+        "url": "https://uat.gov2.ro/metoda/",
+        "sha256": "63678885ea42b0cafc4734d6976c49567002044da2635035380068df7f4fa7cc",
+        "snapshot": "documentare/pagini/8de55d3c1893a529c8349ed7.json",
+        "pointer": "/links/58"
+      },
+      "locator_stare": "cunoscut",
+      "descoperit_la": "2026-12-07T22:54:26.929469+00:00",
+      "prioritate": 1,
+      "retras": null,
+      "istoric": []
+    },
+    {
+      "proiect": "uat-atlas",
+      "url": "https://uat.gov2.ro/manifest.json",
+      "sursa_id": "ffb2292796a36dd077ac",
+      "stare": "descoperit",
+      "metoda": "link-in-documentatie",
+      "parinte": "https://uat.gov2.ro/metoda/",
+      "link_original": "https://uat.gov2.ro/manifest.json",
+      "dovada": {
+        "url": "https://uat.gov2.ro/metoda/",
+        "sha256": "63678885ea42b0cafc4734d6976c49567002044da2635035380068df7f4fa7cc",
+        "snapshot": "documentare/pagini/8de55d3c1893a529c8349ed7.json",
+        "pointer": "/links/62"
+      },
+      "locator_stare": "cunoscut",
+      "descoperit_la": "2026-12-07T22:54:26.929469+00:00",
+      "prioritate": 2,
+      "retras": null,
+      "istoric": []
+    },
+    {
       "proiect": "ultima-noapte-pib",
       "url": "https://mariuscomper.uk/ultima-noapte-pib/assets/revisions.c811b49b803e.json",
       "sursa_id": "9933798a7fee0b29d365",

@@ -12604,6 +12604,77 @@
         "Inventar parțial. Controalele HTML și tipurile observate nu definesc întregul model de date.",
         "Nu s-a verificat un dicționar sau o schemă de date în această trecere."
       ]
+    },
+    {
+      "slug": "uat-atlas",
+      "nume": "UAT Atlas",
+      "stare": "propunere",
+      "completitudine": "partial",
+      "scop": "O fișă pentru fiecare comună, oraș și județ, cu sursa fiecărei valori",
+      "permite": [
+        "Caută și consultă"
+      ],
+      "formate_catalogate": [
+        "Registru sau bază de date",
+        "Hartă",
+        "Set de date oferit"
+      ],
+      "baza_descrierii": {
+        "tabel": "intrari.csv",
+        "slug": "uat-atlas"
+      },
+      "intrari_utilizator": [
+        {
+          "nume": "q-home",
+          "rol": "control-utilizator",
+          "tip_control_html": "search",
+          "descriere": "Comună, oraș, sat sau județ",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://uat.gov2.ro/",
+            "sha256": "6e2112f62fcafcd8c6401c15cf0653b09a2fe3af5b35ddda9ca674b80612f225",
+            "sha256_lista_controale": "366c359cce79fa8b3eb6ad6807b6c44cbca8170218b345df2f2cd23edb686b00",
+            "pointer_snapshot": "/input_candidates/0",
+            "snapshot": "documentare/pagini/4388c2c996cde34cc4ac937b.json"
+          }
+        }
+      ],
+      "surse_structurate": [
+        "e245d7429dcbaac6d1d2",
+        "c9a4e59c01505ebe47ea",
+        "2850f938fcdb362e89ae"
+      ],
+      "campuri_din_surse": 34,
+      "lacune": [
+        "Inventar parțial. Controalele HTML și tipurile observate nu definesc întregul model de date."
+      ]
+    },
+    {
+      "slug": "alimente-gov2",
+      "nume": "Prețuri în magazine",
+      "stare": "propunere",
+      "completitudine": "neconfirmat",
+      "scop": "Prețurile alimentelor în 9 rețele de supermarketuri, cu un indice săptămânal",
+      "permite": [
+        "Caută și consultă",
+        "Compară",
+        "Monitorizează"
+      ],
+      "formate_catalogate": [
+        "Vizualizare de date"
+      ],
+      "baza_descrierii": {
+        "tabel": "intrari.csv",
+        "slug": "alimente-gov2"
+      },
+      "intrari_utilizator": [],
+      "surse_structurate": [],
+      "campuri_din_surse": 0,
+      "lacune": [
+        "Inventar parțial. Controalele HTML și tipurile observate nu definesc întregul model de date.",
+        "Nu s-a verificat un dicționar sau o schemă de date în această trecere.",
+        "Colectarea statică nu a confirmat o pagină de documentare specifică proiectului."
+      ]
     }
   ]
 }

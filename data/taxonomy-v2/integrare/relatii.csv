@@ -467,3 +467,7 @@ L465,galagie,atribuit_in_sursa,uzina-din-nori,,autor,Garantat și construit de U
 L466,galagie,atribuit_in_sursa,curaj-inainte,,autor,Asociația Curaj Înainte răspunde pentru conținutul publicat; © 2026 Asociația Curaj Înainte (subsol),rol_neconfirmat
 L467,cinecastiga,atribuit_in_sursa,,Alex Cosma,autor,Codul e public: github.com/Alex-Cosma/cinecastiga (pagina Despre); asociația administratoare e în curs de înființare,rol_neconfirmat
 L468,easyapi,atribuit_in_sursa,,Digitap World SRL,autor,"Operator: Digitap World SRL, CUI 37932232, Cluj-Napoca (Termeni)",rol_neconfirmat
+L469,uat-atlas,atribuit_in_sursa,,gov2.ro,autor,"proiect gov2.ro, listat pe https://gov2.ro/",rol_neconfirmat
+L470,uat-atlas,parte_din,gov2-ro,,,https://gov2.ro/,propus
+L471,alimente-gov2,atribuit_in_sursa,,gov2.ro,autor,"subdomeniu gov2.ro; proprietarul, 2026-12-08",rol_neconfirmat
+L472,alimente-gov2,parte_din,gov2-ro,,,"proprietarul, 2026-12-08",propus

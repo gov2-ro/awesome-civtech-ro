@@ -802,6 +802,60 @@
       ]
     },
     {
+      "slug": "alimente-gov2",
+      "url": "https://alimente.gov2.ro/",
+      "state": "documentatie-neconfirmata",
+      "inventory_completeness": "neanalizat",
+      "pages": [
+        {
+          "url": "https://alimente.gov2.ro/",
+          "final_url": "https://alimente.gov2.ro/",
+          "http_status": 200,
+          "fetched_at": "2026-12-07T22:54:25.743113+00:00",
+          "content_type": "text/html",
+          "state": "text-insuficient",
+          "kind": "pagina",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Pe scurt · Prețuri în magazine",
+          "sections": [],
+          "sha256": "b58ca80bb67f25aba427483adfaba932c93f515123e198162f85f67a5339f804",
+          "snapshot": "pagini/782581edb937590e5ef18636.json",
+          "text_chars": 30
+        },
+        {
+          "url": "https://alimente.gov2.ro/llms.txt",
+          "final_url": "https://alimente.gov2.ro/llms.txt",
+          "http_status": 404,
+          "fetched_at": "2026-12-07T22:54:26.348143+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "llms",
+          "scope": "proiect"
+        },
+        {
+          "url": "https://alimente.gov2.ro/metodologie/",
+          "final_url": "https://alimente.gov2.ro/metodologie/",
+          "http_status": 404,
+          "fetched_at": "2026-12-07T22:54:26.771733+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "metodologie",
+          "scope": "proiect"
+        },
+        {
+          "url": "https://alimente.gov2.ro/despre/",
+          "final_url": "https://alimente.gov2.ro/despre/",
+          "http_status": 404,
+          "fetched_at": "2026-12-07T22:54:27.424944+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "despre",
+          "scope": "proiect"
+        }
+      ]
+    },
+    {
       "slug": "amplify",
       "url": "https://amplifyong.ro/",
       "state": "documentatie-gasita",
@@ -13913,6 +13967,78 @@
           "error": "HTTP Error 404: Not Found",
           "kind": "despre",
           "scope": "proiect"
+        }
+      ]
+    },
+    {
+      "slug": "uat-atlas",
+      "url": "https://uat.gov2.ro/",
+      "state": "documentatie-gasita",
+      "inventory_completeness": "neanalizat",
+      "pages": [
+        {
+          "url": "https://uat.gov2.ro/",
+          "final_url": "https://uat.gov2.ro/",
+          "http_status": 200,
+          "fetched_at": "2026-12-07T22:54:25.742802+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "pagina",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Acasă · UAT Atlas",
+          "sections": [
+            {
+              "kind": "metodologie",
+              "heading": "Surse",
+              "url": "https://uat.gov2.ro/"
+            }
+          ],
+          "sha256": "6e2112f62fcafcd8c6401c15cf0653b09a2fe3af5b35ddda9ca674b80612f225",
+          "snapshot": "pagini/4388c2c996cde34cc4ac937b.json",
+          "text_chars": 2431
+        },
+        {
+          "url": "https://uat.gov2.ro/llms.txt",
+          "final_url": "https://uat.gov2.ro/llms.txt",
+          "http_status": 404,
+          "fetched_at": "2026-12-07T22:54:26.529365+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "llms",
+          "scope": "proiect"
+        },
+        {
+          "url": "https://uat.gov2.ro/metoda/",
+          "final_url": "https://uat.gov2.ro/metoda/",
+          "http_status": 200,
+          "fetched_at": "2026-12-07T22:54:26.929469+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "metodologie",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Metoda și sursele · UAT Atlas",
+          "sections": [
+            {
+              "kind": "metodologie",
+              "heading": "Surse folosite",
+              "url": "https://uat.gov2.ro/metoda/#h-surse"
+            },
+            {
+              "kind": "metodologie",
+              "heading": "Metoda și sursele",
+              "url": "https://uat.gov2.ro/metoda/"
+            },
+            {
+              "kind": "metodologie",
+              "heading": "Surse folosite",
+              "url": "https://uat.gov2.ro/metoda/"
+            }
+          ],
+          "sha256": "63678885ea42b0cafc4734d6976c49567002044da2635035380068df7f4fa7cc",
+          "snapshot": "pagini/8de55d3c1893a529c8349ed7.json",
+          "text_chars": 22248
         }
       ]
     },

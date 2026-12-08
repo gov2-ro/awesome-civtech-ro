@@ -486,3 +486,4 @@ cinecastiga,_R_fbH1_-message,,"De exemplu: instituția, contractul sau cifra și
 cinecastiga,website,,,https://cinecastiga.ro/,/input_candidates/7,control-html-candidat
 cinecastiga,_R_79a9avivbb_,search,,https://cinecastiga.ro/metodologie,/input_candidates/1,control-html-candidat
 cinecastiga,nume,search,"Ex.: spital, primăria Cluj",https://cinecastiga.ro/metodologie/excluderi,/input_candidates/1,control-html-candidat
+uat-atlas,q-home,search,"Comună, oraș, sat sau județ",https://uat.gov2.ro/,/input_candidates/0,control-html-candidat

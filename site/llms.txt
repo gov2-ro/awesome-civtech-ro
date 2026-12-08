@@ -1,7 +1,7 @@
 # CivTech România
 
 > Colecție curatoriată de proiecte civic tech, organizații și resurse din România: instrumente civice, date deschise
-> și proiecte de bună guvernare. 147 proiecte, 17 organizații, 13 resurse, 26 analize și investigații.
+> și proiecte de bună guvernare. 148 proiecte, 17 organizații, 13 resurse, 26 analize și investigații.
 
 Fiecare intrare are o pagină proprie la https://civtech.gov2.ro/<tip>/<slug>/ (tip: proiect, organizatie, resursa, publicatie). Starea
 (activ, offline, arhivat) vine dintr-o verificare automată a site-ului; ultima verificare: 2026-12-07. Textele sunt în
@@ -26,7 +26,6 @@ get_variable, list_vocabulary). Explicația: https://github.com/gov2-ro/awesome-
 - [Bani Partide](https://civtech.gov2.ro/proiect/bani-partide/): Finanțarea partidelor și a campaniilor electorale. Site: https://banipartide.ro/
 - [Ce fac politicienii?](https://civtech.gov2.ro/proiect/ce-fac-politicienii/): Cronologia declarațiilor și faptelor politicienilor, cu surse. Site: https://cefacpoliticienii.ro/
 - [Corpusul Cotroceni](https://civtech.gov2.ro/proiect/corpusul-cotroceni/): Discursurile celor cinci președinți ai României, 1990–2026, de căutat și analizat. Site: https://presedintii.ro/
-- [Date statistice INS](https://civtech.gov2.ro/proiect/ins-gov2/): Date de la Institutul Național de Statistică. Site: https://ins.gov2.ro
 - [destrajă.ro](https://civtech.gov2.ro/proiect/destraja/): Proiectele de lege din consultare la Senat, explicate și evaluate de trei modele AI. Site: https://destraja.ro/
 - [EuropeScope](https://civtech.gov2.ro/proiect/europescope/): Activitatea Parlamentului European și a Consiliului UE. Site: https://www.europescope.eu/
 - [Galagie](https://civtech.gov2.ro/proiect/galagie/): Subiectele zilei din presă și cum le citesc partidele parlamentare. Site: https://galagie.ro/
@@ -35,6 +34,7 @@ get_variable, list_vocabulary). Explicația: https://github.com/gov2-ro/awesome-
 - [Hotărâri.ro](https://civtech.gov2.ro/proiect/hotarari/): Arhivă căutabilă de hotărâri ale consiliilor locale din România. Site: https://hotarari.ro/
 - [iGov](https://civtech.gov2.ro/proiect/igov/): Rapoarte verificabile din surse publice. Site: https://igov.ro/
 - [ineter](https://civtech.gov2.ro/proiect/ineter/): Comunicarea statului român, direct de la sursă, într-un singur flux. Site: https://ineter.ro/
+- [INS+](https://civtech.gov2.ro/proiect/ins-gov2/): Toate statisticile INS TEMPO-Online, curățate, cu grafice și descărcări. Site: https://ins.gov2.ro
 - [insseption](https://civtech.gov2.ro/proiect/insseption/): Întrebări în limbaj obișnuit despre statistica INS, cu grafice, hărți și API. Site: https://insse.csaladen.es/
 - [Instituții publice · gov2](https://civtech.gov2.ro/proiect/org-gov2/): Instituțiile publice și companiile de stat din România, cu site, contact și CUI. Site: https://org.gov2.ro/
 - [leginoi](https://civtech.gov2.ro/proiect/leginoi/): Legile României, de la propunere la Monitorul Oficial. Site: https://leginoi.ro/
@@ -166,6 +166,7 @@ get_variable, list_vocabulary). Explicația: https://github.com/gov2-ro/awesome-
 - [România, loc cu loc](https://civtech.gov2.ro/proiect/biografia-localitatii/): Biografia statistică a fiecărei localități, din seriile INS TEMPO. Site: https://mariuscomper.uk/biografia-localitatii/
 - [România în viața ta](https://civtech.gov2.ro/proiect/romania-in-viata-ta/): Cum s-a schimbat România de la data nașterii tale, în grafice cu date oficiale. Site: https://inviatamea.ro/
 - [Satul care se stinge](https://civtech.gov2.ro/proiect/satul-care-se-stinge/): Câți locuitori a pierdut fiecare sat între recensămintele din 2011 și 2021. Site: https://satulcaresestinge.ro/
+- [UAT Atlas](https://civtech.gov2.ro/proiect/uat-atlas/): O fișă pentru fiecare comună, oraș și județ, cu sursa fiecărei valori. Site: https://uat.gov2.ro/
 - [Unde ți-ar fi bine să locuiești?](https://civtech.gov2.ro/proiect/unde-locuiesc/): Compară opt orașe după populație și legături feroviare directe. Site: https://mariuscomper.uk/unde-locuiesc/
 - [Unde locuiesc românii?](https://civtech.gov2.ro/proiect/unde-locuiesc-romanii/): Date despre populație, pe hartă. Site: https://unde.geo-spatial.org/
 - [Vocea Cartierului Tău](https://civtech.gov2.ro/proiect/vocea-cartierului-tau/): Sesizarea și urmărirea problemelor din cartier. Site: https://vocea-cartierului-tau.ro/
@@ -176,7 +177,7 @@ get_variable, list_vocabulary). Explicația: https://github.com/gov2-ro/awesome-
 - [FirmDex](https://civtech.gov2.ro/proiect/firmdex/): Căutare de firme după CUI: date fiscale și financiare. Site: https://firmdex.ro/
 - [Harta Firmelor](https://civtech.gov2.ro/proiect/harta-firmelor/): Legăturile dintre firme, oameni și contracte publice. Site: https://harta-firmelor.ro
 - [lista-firme.info](https://civtech.gov2.ro/proiect/lista-firme/): Căutare de firme din România după nume sau CUI, din date ONRC și ANAF. Site: https://lista-firme.info
-- [Posturi · gov2](https://civtech.gov2.ro/proiect/posturi-gov2/): Posturi vacante în sectorul public. Site: https://posturi.gov2.ro
+- [Posturi publice · gov2](https://civtech.gov2.ro/proiect/posturi-gov2/): Anunțurile de angajare din administrație, cu filtre, termene și salariul estimat. Site: https://posturi.gov2.ro
 - [Registrul firmelor](https://civtech.gov2.ro/proiect/registrul-firmelor/): Tot ce se știe public despre o firmă din România. Site: https://registru.horecaos.org/
 
 ## Proiecte: Societate digitală
@@ -231,7 +232,7 @@ get_variable, list_vocabulary). Explicația: https://github.com/gov2-ro/awesome-
 - [gov2.ro](https://civtech.gov2.ro/resursa/gov2-ro/): Proiecte independente care fac datele publice mai ușor de găsit și de folosit. Site: https://gov2.ro/
 - [Hack for Facts](https://civtech.gov2.ro/resursa/hack-for-facts/): Catalog curatoriat de proiecte civic tech din România, pe categorii. Site: https://hackforfacts.amplifyong.ro/proiecte
 - [inromania.work](https://civtech.gov2.ro/resursa/inromania-work/): Ghid gratuit pentru lucrătorii străini în România, în 16 limbi. Site: https://inromania.work/
-- [Listă publicații independente](https://civtech.gov2.ro/resursa/jurnalism-independent/): Listă filtrabilă a publicațiilor de presă independentă din România. Site: https://gov2.ro/liste/jurnalism/
+- [Jurnalism independent](https://civtech.gov2.ro/resursa/jurnalism-independent/): Publicațiile independente de investigație, locale și naționale, și cum le susții. Site: https://gov2.ro/liste/jurnalism/
 - [Marius Comper · Proiecte publice](https://civtech.gov2.ro/resursa/marius-comper/): Biblioteca proiectelor lui Marius Comper, cu filtre pe subiect, format și limbă. Site: https://mariuscomper.uk/proiecte/
 - [Monitorizarea Planului Național privind Deceniul Digital](https://civtech.gov2.ro/resursa/monitorizare-plan-digital-national/): și evaluarea progresului inițiativelor de incluziune digitală din România. Site: https://www.crpe.ro/ro/295766-2/
 - [Proiecte geo-spatial.org](https://civtech.gov2.ro/resursa/proiecte-geo-spatial/): GIS. Site: https://geo-spatial.org/initiative

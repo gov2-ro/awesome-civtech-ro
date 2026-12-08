@@ -164462,6 +164462,332 @@
       "baza_tipului": "cod-sau-documentatie"
     },
     {
+      "url": "https://uat.gov2.ro/date/entities.csv",
+      "final_url": "https://uat.gov2.ro/date/entities.csv",
+      "http_status": 200,
+      "fetched_at": "2026-12-07T22:54:32.133098+00:00",
+      "content_type": "text/csv",
+      "state": "ok",
+      "id": "e245d7429dcbaac6d1d2",
+      "campuri": [
+        {
+          "nume": "siruta",
+          "cale": "siruta",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 0
+        },
+        {
+          "nume": "name",
+          "cale": "name",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 1
+        },
+        {
+          "nume": "display_name",
+          "cale": "display_name",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 2
+        },
+        {
+          "nume": "level",
+          "cale": "level",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 3
+        },
+        {
+          "nume": "type",
+          "cale": "type",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 4
+        },
+        {
+          "nume": "parent",
+          "cale": "parent",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 5
+        },
+        {
+          "nume": "county",
+          "cale": "county",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 6
+        },
+        {
+          "nume": "urban",
+          "cale": "urban",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 7
+        },
+        {
+          "nume": "postal_code",
+          "cale": "postal_code",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 8
+        },
+        {
+          "nume": "url",
+          "cale": "url",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 9
+        }
+      ],
+      "completitudine": "partial",
+      "snapshot": "surse/e245d7429dcbaac6d1d2-1c814b60ed9f4818.json",
+      "sha256": "1c814b60ed9f4818a28d1958238bb7e71e4df42bd4226003c29b9d9e18023b65",
+      "format": "csv",
+      "stare": "analizat",
+      "limita_atinsa": false,
+      "baza_tipului": "antet-fara-tipuri"
+    },
+    {
+      "url": "https://uat.gov2.ro/date/ins-FOM104D_localitate.csv",
+      "final_url": "https://uat.gov2.ro/date/ins-FOM104D_localitate.csv",
+      "http_status": 200,
+      "fetched_at": "2026-12-07T22:54:32.096954+00:00",
+      "content_type": "text/csv",
+      "state": "ok",
+      "id": "c9a4e59c01505ebe47ea",
+      "campuri": [
+        {
+          "nume": "siruta",
+          "cale": "siruta",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 0
+        },
+        {
+          "nume": "name",
+          "cale": "name",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 1
+        },
+        {
+          "nume": "dataset",
+          "cale": "dataset",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 2
+        },
+        {
+          "nume": "matrix_code",
+          "cale": "matrix_code",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 3
+        },
+        {
+          "nume": "indicator",
+          "cale": "indicator",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 4
+        },
+        {
+          "nume": "category",
+          "cale": "category",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 5
+        },
+        {
+          "nume": "year",
+          "cale": "year",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 6
+        },
+        {
+          "nume": "value",
+          "cale": "value",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 7
+        },
+        {
+          "nume": "unit",
+          "cale": "unit",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 8
+        },
+        {
+          "nume": "aggregation",
+          "cale": "aggregation",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 9
+        },
+        {
+          "nume": "warnings",
+          "cale": "warnings",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 10
+        },
+        {
+          "nume": "source_updated",
+          "cale": "source_updated",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 11
+        }
+      ],
+      "completitudine": "partial",
+      "snapshot": "surse/c9a4e59c01505ebe47ea-af861563c8144ff1.json",
+      "sha256": "af861563c8144ff1f6917b6f6a00fce8969b2fa4164a657bc2c915fcfdcb9cea",
+      "format": "csv",
+      "stare": "analizat",
+      "limita_atinsa": false,
+      "baza_tipului": "antet-fara-tipuri"
+    },
+    {
+      "url": "https://uat.gov2.ro/date/ins-GOS106B_localitate.csv",
+      "final_url": "https://uat.gov2.ro/date/ins-GOS106B_localitate.csv",
+      "http_status": 200,
+      "fetched_at": "2026-12-07T22:54:32.102185+00:00",
+      "content_type": "text/csv",
+      "state": "ok",
+      "id": "2850f938fcdb362e89ae",
+      "campuri": [
+        {
+          "nume": "siruta",
+          "cale": "siruta",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 0
+        },
+        {
+          "nume": "name",
+          "cale": "name",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 1
+        },
+        {
+          "nume": "dataset",
+          "cale": "dataset",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 2
+        },
+        {
+          "nume": "matrix_code",
+          "cale": "matrix_code",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 3
+        },
+        {
+          "nume": "indicator",
+          "cale": "indicator",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 4
+        },
+        {
+          "nume": "category",
+          "cale": "category",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 5
+        },
+        {
+          "nume": "year",
+          "cale": "year",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 6
+        },
+        {
+          "nume": "value",
+          "cale": "value",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 7
+        },
+        {
+          "nume": "unit",
+          "cale": "unit",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 8
+        },
+        {
+          "nume": "aggregation",
+          "cale": "aggregation",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 9
+        },
+        {
+          "nume": "warnings",
+          "cale": "warnings",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 10
+        },
+        {
+          "nume": "source_updated",
+          "cale": "source_updated",
+          "tip_declarat": null,
+          "stare_tip": "neprecizat-in-antet-csv",
+          "rol": "camp-date",
+          "coloana_csv": 11
+        }
+      ],
+      "completitudine": "partial",
+      "snapshot": "surse/2850f938fcdb362e89ae-c0735f028b251b44.json",
+      "sha256": "c0735f028b251b44a3b855ea6b02dee2b45a46298014a4f802b4e781afe8533e",
+      "format": "csv",
+      "stare": "analizat",
+      "limita_atinsa": false,
+      "baza_tipului": "antet-fara-tipuri"
+    },
+    {
       "url": "https://unde.geo-spatial.org/data/gridspec.json",
       "final_url": "https://unde.geo-spatial.org/data/gridspec.json",
       "http_status": 200,

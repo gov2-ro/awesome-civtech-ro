@@ -10135,6 +10135,40 @@ transparenta-eu,fcc18e165f725561b998,https://transparenta.eu/ai/pnrr-parameters.
 transparenta-eu,fcc18e165f725561b998,https://transparenta.eu/ai/pnrr-parameters.json,json-schema,,sortOrder,$.sortOrder,string,,,,Projects table sort order.,,/properties/sortOrder,declarat-in-schema
 transparenta-eu,fcc18e165f725561b998,https://transparenta.eu/ai/pnrr-parameters.json,json-schema,,page,$.page,number,,,,Projects table page number.,,/properties/page,declarat-in-schema
 transparenta-eu,fcc18e165f725561b998,https://transparenta.eu/ai/pnrr-parameters.json,json-schema,,pageSize,$.pageSize,number,,,,Projects table rows per page.,,/properties/pageSize,declarat-in-schema
+uat-atlas,e245d7429dcbaac6d1d2,https://uat.gov2.ro/date/entities.csv,csv,camp-date,siruta,siruta,,,,,,,coloana-csv:0,neprecizat-in-antet-csv
+uat-atlas,e245d7429dcbaac6d1d2,https://uat.gov2.ro/date/entities.csv,csv,camp-date,name,name,,,,,,,coloana-csv:1,neprecizat-in-antet-csv
+uat-atlas,e245d7429dcbaac6d1d2,https://uat.gov2.ro/date/entities.csv,csv,camp-date,display_name,display_name,,,,,,,coloana-csv:2,neprecizat-in-antet-csv
+uat-atlas,e245d7429dcbaac6d1d2,https://uat.gov2.ro/date/entities.csv,csv,camp-date,level,level,,,,,,,coloana-csv:3,neprecizat-in-antet-csv
+uat-atlas,e245d7429dcbaac6d1d2,https://uat.gov2.ro/date/entities.csv,csv,camp-date,type,type,,,,,,,coloana-csv:4,neprecizat-in-antet-csv
+uat-atlas,e245d7429dcbaac6d1d2,https://uat.gov2.ro/date/entities.csv,csv,camp-date,parent,parent,,,,,,,coloana-csv:5,neprecizat-in-antet-csv
+uat-atlas,e245d7429dcbaac6d1d2,https://uat.gov2.ro/date/entities.csv,csv,camp-date,county,county,,,,,,,coloana-csv:6,neprecizat-in-antet-csv
+uat-atlas,e245d7429dcbaac6d1d2,https://uat.gov2.ro/date/entities.csv,csv,camp-date,urban,urban,,,,,,,coloana-csv:7,neprecizat-in-antet-csv
+uat-atlas,e245d7429dcbaac6d1d2,https://uat.gov2.ro/date/entities.csv,csv,camp-date,postal_code,postal_code,,,,,,,coloana-csv:8,neprecizat-in-antet-csv
+uat-atlas,e245d7429dcbaac6d1d2,https://uat.gov2.ro/date/entities.csv,csv,camp-date,url,url,,,,,,,coloana-csv:9,neprecizat-in-antet-csv
+uat-atlas,c9a4e59c01505ebe47ea,https://uat.gov2.ro/date/ins-FOM104D_localitate.csv,csv,camp-date,siruta,siruta,,,,,,,coloana-csv:0,neprecizat-in-antet-csv
+uat-atlas,c9a4e59c01505ebe47ea,https://uat.gov2.ro/date/ins-FOM104D_localitate.csv,csv,camp-date,name,name,,,,,,,coloana-csv:1,neprecizat-in-antet-csv
+uat-atlas,c9a4e59c01505ebe47ea,https://uat.gov2.ro/date/ins-FOM104D_localitate.csv,csv,camp-date,dataset,dataset,,,,,,,coloana-csv:2,neprecizat-in-antet-csv
+uat-atlas,c9a4e59c01505ebe47ea,https://uat.gov2.ro/date/ins-FOM104D_localitate.csv,csv,camp-date,matrix_code,matrix_code,,,,,,,coloana-csv:3,neprecizat-in-antet-csv
+uat-atlas,c9a4e59c01505ebe47ea,https://uat.gov2.ro/date/ins-FOM104D_localitate.csv,csv,camp-date,indicator,indicator,,,,,,,coloana-csv:4,neprecizat-in-antet-csv
+uat-atlas,c9a4e59c01505ebe47ea,https://uat.gov2.ro/date/ins-FOM104D_localitate.csv,csv,camp-date,category,category,,,,,,,coloana-csv:5,neprecizat-in-antet-csv
+uat-atlas,c9a4e59c01505ebe47ea,https://uat.gov2.ro/date/ins-FOM104D_localitate.csv,csv,camp-date,year,year,,,,,,,coloana-csv:6,neprecizat-in-antet-csv
+uat-atlas,c9a4e59c01505ebe47ea,https://uat.gov2.ro/date/ins-FOM104D_localitate.csv,csv,camp-date,value,value,,,,,,,coloana-csv:7,neprecizat-in-antet-csv
+uat-atlas,c9a4e59c01505ebe47ea,https://uat.gov2.ro/date/ins-FOM104D_localitate.csv,csv,camp-date,unit,unit,,,,,,,coloana-csv:8,neprecizat-in-antet-csv
+uat-atlas,c9a4e59c01505ebe47ea,https://uat.gov2.ro/date/ins-FOM104D_localitate.csv,csv,camp-date,aggregation,aggregation,,,,,,,coloana-csv:9,neprecizat-in-antet-csv
+uat-atlas,c9a4e59c01505ebe47ea,https://uat.gov2.ro/date/ins-FOM104D_localitate.csv,csv,camp-date,warnings,warnings,,,,,,,coloana-csv:10,neprecizat-in-antet-csv
+uat-atlas,c9a4e59c01505ebe47ea,https://uat.gov2.ro/date/ins-FOM104D_localitate.csv,csv,camp-date,source_updated,source_updated,,,,,,,coloana-csv:11,neprecizat-in-antet-csv
+uat-atlas,2850f938fcdb362e89ae,https://uat.gov2.ro/date/ins-GOS106B_localitate.csv,csv,camp-date,siruta,siruta,,,,,,,coloana-csv:0,neprecizat-in-antet-csv
+uat-atlas,2850f938fcdb362e89ae,https://uat.gov2.ro/date/ins-GOS106B_localitate.csv,csv,camp-date,name,name,,,,,,,coloana-csv:1,neprecizat-in-antet-csv
+uat-atlas,2850f938fcdb362e89ae,https://uat.gov2.ro/date/ins-GOS106B_localitate.csv,csv,camp-date,dataset,dataset,,,,,,,coloana-csv:2,neprecizat-in-antet-csv
+uat-atlas,2850f938fcdb362e89ae,https://uat.gov2.ro/date/ins-GOS106B_localitate.csv,csv,camp-date,matrix_code,matrix_code,,,,,,,coloana-csv:3,neprecizat-in-antet-csv
+uat-atlas,2850f938fcdb362e89ae,https://uat.gov2.ro/date/ins-GOS106B_localitate.csv,csv,camp-date,indicator,indicator,,,,,,,coloana-csv:4,neprecizat-in-antet-csv
+uat-atlas,2850f938fcdb362e89ae,https://uat.gov2.ro/date/ins-GOS106B_localitate.csv,csv,camp-date,category,category,,,,,,,coloana-csv:5,neprecizat-in-antet-csv
+uat-atlas,2850f938fcdb362e89ae,https://uat.gov2.ro/date/ins-GOS106B_localitate.csv,csv,camp-date,year,year,,,,,,,coloana-csv:6,neprecizat-in-antet-csv
+uat-atlas,2850f938fcdb362e89ae,https://uat.gov2.ro/date/ins-GOS106B_localitate.csv,csv,camp-date,value,value,,,,,,,coloana-csv:7,neprecizat-in-antet-csv
+uat-atlas,2850f938fcdb362e89ae,https://uat.gov2.ro/date/ins-GOS106B_localitate.csv,csv,camp-date,unit,unit,,,,,,,coloana-csv:8,neprecizat-in-antet-csv
+uat-atlas,2850f938fcdb362e89ae,https://uat.gov2.ro/date/ins-GOS106B_localitate.csv,csv,camp-date,aggregation,aggregation,,,,,,,coloana-csv:9,neprecizat-in-antet-csv
+uat-atlas,2850f938fcdb362e89ae,https://uat.gov2.ro/date/ins-GOS106B_localitate.csv,csv,camp-date,warnings,warnings,,,,,,,coloana-csv:10,neprecizat-in-antet-csv
+uat-atlas,2850f938fcdb362e89ae,https://uat.gov2.ro/date/ins-GOS106B_localitate.csv,csv,camp-date,source_updated,source_updated,,,,,,,coloana-csv:11,neprecizat-in-antet-csv
 unde-locuiesc-romanii,071f813be57c49d905c9,https://unde.geo-spatial.org/data/gridspec.json,json,camp-date,e_min,$.e_min,,integer,,,,,/e_min,observat-in-esantion-json
 unde-locuiesc-romanii,071f813be57c49d905c9,https://unde.geo-spatial.org/data/gridspec.json,json,camp-date,n_min,$.n_min,,integer,,,,,/n_min,observat-in-esantion-json
 unde-locuiesc-romanii,071f813be57c49d905c9,https://unde.geo-spatial.org/data/gridspec.json,json,camp-date,ncols,$.ncols,,integer,,,,,/ncols,observat-in-esantion-json
