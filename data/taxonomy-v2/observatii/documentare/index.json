@@ -13971,6 +13971,60 @@
       ]
     },
     {
+      "slug": "tu-esti-guvernul",
+      "url": "https://tuestiguvernul.ro/",
+      "state": "documentatie-neconfirmata",
+      "inventory_completeness": "neanalizat",
+      "pages": [
+        {
+          "url": "https://tuestiguvernul.ro/",
+          "final_url": "https://tuestiguvernul.ro/",
+          "http_status": 200,
+          "fetched_at": "2026-12-16T22:02:01.592335+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "pagina",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "TU ești Guvernul | Cursa bugetului",
+          "sections": [],
+          "sha256": "f03bd0c82c6d2a3a0ea7de6f33fdbb8f6277a63e417b54b47e011b4eb783b04c",
+          "snapshot": "pagini/0e5587160e7da4cd35fed54b.json",
+          "text_chars": 9944
+        },
+        {
+          "url": "https://tuestiguvernul.ro/llms.txt",
+          "final_url": "https://tuestiguvernul.ro/llms.txt",
+          "http_status": 404,
+          "fetched_at": "2026-12-16T22:02:01.683102+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "llms",
+          "scope": "proiect"
+        },
+        {
+          "url": "https://tuestiguvernul.ro/metodologie/",
+          "final_url": "https://tuestiguvernul.ro/metodologie/",
+          "http_status": 404,
+          "fetched_at": "2026-12-16T22:02:01.741664+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "metodologie",
+          "scope": "proiect"
+        },
+        {
+          "url": "https://tuestiguvernul.ro/despre/",
+          "final_url": "https://tuestiguvernul.ro/despre/",
+          "http_status": 404,
+          "fetched_at": "2026-12-16T22:02:02.055999+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "despre",
+          "scope": "proiect"
+        }
+      ]
+    },
+    {
       "slug": "uat-atlas",
       "url": "https://uat.gov2.ro/",
       "state": "documentatie-gasita",

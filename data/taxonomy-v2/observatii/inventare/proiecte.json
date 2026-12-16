@@ -12675,6 +12675,144 @@
         "Nu s-a verificat un dicționar sau o schemă de date în această trecere.",
         "Colectarea statică nu a confirmat o pagină de documentare specifică proiectului."
       ]
+    },
+    {
+      "slug": "tu-esti-guvernul",
+      "nume": "TU ești Guvernul",
+      "stare": "propunere",
+      "completitudine": "partial",
+      "scop": "Joc: alegi măsurile pentru bugetul României și vezi deficitul și datoria din 2037",
+      "permite": [
+        "Învață sau exersează"
+      ],
+      "formate_catalogate": [
+        "Joc sau test"
+      ],
+      "baza_descrierii": {
+        "tabel": "intrari.csv",
+        "slug": "tu-esti-guvernul"
+      },
+      "intrari_utilizator": [
+        {
+          "nume": "impact-kwh",
+          "rol": "control-utilizator",
+          "tip_control_html": "number",
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://tuestiguvernul.ro/",
+            "sha256": "f03bd0c82c6d2a3a0ea7de6f33fdbb8f6277a63e417b54b47e011b4eb783b04c",
+            "sha256_lista_controale": "797bbe1052c86696fa3752533e05ff8f6ab84ba442a5c87b1cecb65930bf45f1",
+            "pointer_snapshot": "/input_candidates/0",
+            "snapshot": "documentare/pagini/0e5587160e7da4cd35fed54b.json"
+          }
+        },
+        {
+          "nume": "impact-tariff",
+          "rol": "control-utilizator",
+          "tip_control_html": "number",
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://tuestiguvernul.ro/",
+            "sha256": "f03bd0c82c6d2a3a0ea7de6f33fdbb8f6277a63e417b54b47e011b4eb783b04c",
+            "sha256_lista_controale": "797bbe1052c86696fa3752533e05ff8f6ab84ba442a5c87b1cecb65930bf45f1",
+            "pointer_snapshot": "/input_candidates/1",
+            "snapshot": "documentare/pagini/0e5587160e7da4cd35fed54b.json"
+          }
+        },
+        {
+          "nume": "impact-low",
+          "rol": "control-utilizator",
+          "tip_control_html": "number",
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://tuestiguvernul.ro/",
+            "sha256": "f03bd0c82c6d2a3a0ea7de6f33fdbb8f6277a63e417b54b47e011b4eb783b04c",
+            "sha256_lista_controale": "797bbe1052c86696fa3752533e05ff8f6ab84ba442a5c87b1cecb65930bf45f1",
+            "pointer_snapshot": "/input_candidates/2",
+            "snapshot": "documentare/pagini/0e5587160e7da4cd35fed54b.json"
+          }
+        },
+        {
+          "nume": "impact-high",
+          "rol": "control-utilizator",
+          "tip_control_html": "number",
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://tuestiguvernul.ro/",
+            "sha256": "f03bd0c82c6d2a3a0ea7de6f33fdbb8f6277a63e417b54b47e011b4eb783b04c",
+            "sha256_lista_controale": "797bbe1052c86696fa3752533e05ff8f6ab84ba442a5c87b1cecb65930bf45f1",
+            "pointer_snapshot": "/input_candidates/3",
+            "snapshot": "documentare/pagini/0e5587160e7da4cd35fed54b.json"
+          }
+        },
+        {
+          "nume": "contact-address",
+          "rol": "control-utilizator",
+          "tip_control_html": "text",
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://tuestiguvernul.ro/",
+            "sha256": "f03bd0c82c6d2a3a0ea7de6f33fdbb8f6277a63e417b54b47e011b4eb783b04c",
+            "sha256_lista_controale": "797bbe1052c86696fa3752533e05ff8f6ab84ba442a5c87b1cecb65930bf45f1",
+            "pointer_snapshot": "/input_candidates/4",
+            "snapshot": "documentare/pagini/0e5587160e7da4cd35fed54b.json"
+          }
+        },
+        {
+          "nume": "message",
+          "rol": "control-utilizator",
+          "tip_control_html": null,
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://tuestiguvernul.ro/",
+            "sha256": "f03bd0c82c6d2a3a0ea7de6f33fdbb8f6277a63e417b54b47e011b4eb783b04c",
+            "sha256_lista_controale": "797bbe1052c86696fa3752533e05ff8f6ab84ba442a5c87b1cecb65930bf45f1",
+            "pointer_snapshot": "/input_candidates/5",
+            "snapshot": "documentare/pagini/0e5587160e7da4cd35fed54b.json"
+          }
+        },
+        {
+          "nume": "feedback-anonymous",
+          "rol": "control-utilizator",
+          "tip_control_html": "checkbox",
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://tuestiguvernul.ro/",
+            "sha256": "f03bd0c82c6d2a3a0ea7de6f33fdbb8f6277a63e417b54b47e011b4eb783b04c",
+            "sha256_lista_controale": "797bbe1052c86696fa3752533e05ff8f6ab84ba442a5c87b1cecb65930bf45f1",
+            "pointer_snapshot": "/input_candidates/6",
+            "snapshot": "documentare/pagini/0e5587160e7da4cd35fed54b.json"
+          }
+        },
+        {
+          "nume": "nickname",
+          "rol": "control-utilizator",
+          "tip_control_html": "text",
+          "descriere": "Ex.: Ministrul2037",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://tuestiguvernul.ro/",
+            "sha256": "f03bd0c82c6d2a3a0ea7de6f33fdbb8f6277a63e417b54b47e011b4eb783b04c",
+            "sha256_lista_controale": "797bbe1052c86696fa3752533e05ff8f6ab84ba442a5c87b1cecb65930bf45f1",
+            "pointer_snapshot": "/input_candidates/7",
+            "snapshot": "documentare/pagini/0e5587160e7da4cd35fed54b.json"
+          }
+        }
+      ],
+      "surse_structurate": [],
+      "campuri_din_surse": 0,
+      "lacune": [
+        "Inventar parțial. Controalele HTML și tipurile observate nu definesc întregul model de date.",
+        "Nu s-a verificat un dicționar sau o schemă de date în această trecere.",
+        "Colectarea statică nu a confirmat o pagină de documentare specifică proiectului."
+      ]
     }
   ]
 }
