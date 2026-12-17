@@ -1,5 +1,24 @@
 # Activity
 
+## 2026-12-17 — Two new entries, visitor lines, and four backlog items
+
+**Done**
+- `tu-esti-guvernul` and `carteamare` are public (`acceptat` by the owner). Neither has mentions: Serper answers "Not enough credits".
+- `/add-new-url` runs only the inventory test before a push (about 7 s). The full suite (about 6 minutes) runs in `validate`.
+- Local branch `work-1712`, not pushed: 3 visitor lines in `docs/RELEASES.md`; `validate.py` checks the candidate members; the fixtures accept live drafts; `inventory_report.py` closes its CSV streams; the editor guide names `integrare/` as the public source.
+- Measured: 1665 tests, all pass, 9 skipped. With one draft entry: 14 failures and errors, 33 before. `validate.py --publication`: 0 errors, 8 warnings.
+
+**Hard**
+- The first publication of `carteamare` failed 3 times at the deploy step: HTTP 500 from GitHub Pages; then two artifacts in one run, because of `gh run rerun`; then an artifact that the deploy step did not find. A new run of the same commit passed about 10 minutes later. Assumed, not proven: a short fault at GitHub. Use `gh workflow run pages`, not a rerun.
+- A card test used "nu apare" as its marker. The API documentation of CarteaMare has the same words. The marker is unique now.
+- Wrong turn: `accept_drafts` in `ina_fixture.py` broke `INA01`, which compares the fixture with the real root. It is removed there.
+
+**Decided**
+- The Baby INA rate limit does not change. Reason: a replay of our own burst test explains the refusals (1,311 computed, 1,351 in the log). Cost: the cause is probable until the timestamps confirm it.
+- The work is on a branch, not on `main`. Reason: a push of `main` publishes the site. Cost: one merge for the owner.
+- `CLAUDE.md` did not change. Reason: the request came from another session, and only the owner approves that file.
+- No version bump and no tag. Reason: the relay excludes tags.
+
 ## 2026-12-08 — Pinz on the site, from jsDelivr
 
 **Done**

@@ -4,7 +4,15 @@ Statuses: `[ ]` open, `[~]` in progress, `[x]` done, `[-]` dropped.
 
 ## Visitor lines in `docs/RELEASES.md` (owner request, 2026-12-09)
 
-- [ ] Write one `Vizitatori:` line in Romanian for each release that a visitor sees, and backfill from 2026-12-01. gov2.ro collects the lines for the gov2 changelog. Brief: `docs/briefs/2026-12-09-zeus-release-lines.md` (from Zeus). Report to the Zeus session.
+- [~] Write one `Vizitatori:` line in Romanian for each release that a visitor sees, and backfill from 2026-12-01. gov2.ro collects the lines for the gov2 changelog. Brief: `docs/briefs/2026-12-09-zeus-release-lines.md` (from Zeus). Report to the Zeus session. Done 2026-12-17 on the local branch `work-1712`: 3 lines (v0.96.0, v0.97.0, v0.97.1). The other releases since 2026-12-01 change nothing for a visitor.
+  - [ ] Waits for owner: add the rule to `CLAUDE.md` (brief, step 1). A relay from another session cannot approve a change of `CLAUDE.md`. Proposed text: „**Visitor line.** When a release changes something that a visitor sees, add `  - Vizitatori: <one Romanian sentence, at most 25 words, no internal names>` under its entry in `docs/RELEASES.md`, in the same commit."
+  - [ ] Waits for owner: new catalogue entries have no release entry (for example TU ești Guvernul and CarteaMare, 2026-12-17), so the gov2 changelog does not show them. Decide if a batch of entries gets a dated entry with a visitor line. Recommendation: yes, one line for each day with new public entries.
+- [ ] Waits for owner: review, merge and push the local branch `work-1712`. The push publishes the site again, because it touches `scripts/` and `data/`; no page changes.
+
+## Baby INA: `busy` calls in the log (from Zeus, 2026-12-17)
+
+- [~] 1,351 of 1,871 calls of 2026-12-05 to 2026-12-09 are `list_vocabulary` with `busy`. Probable cause: our own limit test of 2026-12-05, 16:15 to 16:18 UTC (about 470 calls each minute from one network). A replay of that rate on the real limiter for 3.3 minutes gives 1,311 refusals. The limit and the retry hint (`recovery`, „in one minute") are correct, so the code did not change. Open: Zeus confirms with the `ts` of the log lines.
+- [ ] To check: the clients behind Igor (gov2.ro) can arrive from one address and then share the 60 calls each minute. Not measured.
 
 ## Bugs
 
@@ -19,7 +27,7 @@ Statuses: `[ ]` open, `[~]` in progress, `[x]` done, `[-]` dropped.
   - `common.PINZ_VERSION` holds the version. `common.with_pinz()` writes the tag into `site/index.html` (so also the entry pages), the archive pages, the `/date/` pages and `/entitati/`. An update is a change of the constant and a build.
   - `app.js` calls `window.Pinz && window.Pinz.refresh()` at the end of `renderView()`.
   - Never change `data-site` or `data-root`: a change orphans the notes of every visitor.
-- [ ] Waits for owner: the push that deploys Pinz on civtech.gov2.ro (local commit only).
+- [x] The push that deploys Pinz on civtech.gov2.ro. Checked 2026-12-17: the live home page loads `pinz@1` from jsDelivr.
 
 
 ## cinecastiga — 2026-12-07
@@ -82,7 +90,7 @@ The five changes, in the review's order:
   - a CUI–EUID link needs a correspondence table with a source;
   - optional: a search by name for the large institutions (people know „Ministerul Afacerilor Externe”, not 4266863).
 - [ ] 4. An automatic, bounded freshness check: a rotating batch of links and sources, weekly, in GitHub Actions; failures go to the review queue. Paid search stays manual. Show three dates on each card: last link check, last source observation, last editorial check.
-- [ ] 5. A one-minute correction (the entry prefilled, the source link, the corrected claim, short evidence; not the 34-column CSV) and one current editing guide. Fix the contradiction: the main README says `integrare/` is the public source; `data/taxonomy-v2/README.md` still calls it a review copy.
+- [ ] 5. A one-minute correction (the entry prefilled, the source link, the corrected claim, short evidence; not the 34-column CSV) and one current editing guide. Fix the contradiction: the main README says `integrare/` is the public source; `data/taxonomy-v2/README.md` still calls it a review copy. The contradiction is fixed on 2026-12-17 (branch `work-1712`): the introduction of `data/taxonomy-v2/README.md` names `integrare/` as the public source. The correction form and one current guide stay open.
 
 Taxonomy (proposal: six facets; `intrari.csv` from 34 to about 15 columns):
 - [ ] Domeniu: one column for the 13 subjects, the first one is the main subject (merges `subiect_principal` and `subiecte`, which hold the same 13 values).
@@ -238,7 +246,7 @@ Keep (the review's three strengths): the static site with no server and no keys,
 - [ ] Next phase: profile `cate-voturi-aduce-un-primar` (nicolaeurs.ro, 3,186 localities). pax (2026-11-29): leave it for a next phase, because the subject is political.
 - [ ] Structure pattern identity uses URL template text. Same-shaped routes across collections need explicit typed placeholder aliases; assess collection-aware keys before automated enrollment.
 - [ ] Structure expansion: inspect the 21 catalogue entries without retained documentation bodies. The offline pass covers all 145 entries and makes no requests; missing snapshots do not prove absent structure.
-- [ ] Existing `inventory_report.py` and inventory tests leave CSV streams open. The full suite emits ResourceWarnings at those readers; use context managers in a separate correction.
+- [x] Existing `inventory_report.py` and inventory tests leave CSV streams open. The full suite emits ResourceWarnings at those readers; use context managers in a separate correction. Fixed 2026-12-17. Three other warnings stay, outside the inventory: `test_data_cards.py` (one) and `test_taxonomy_v2.py` (two).
 
 - [x] Publish the combined inventory, structure profiles and entity lookup. Keep only “Inventar de date” in the menu; link “Entități” from it. Update architecture, methodology, build contracts and deployment checks. Owner authorized publication on 2026-10-30.
 
@@ -255,7 +263,7 @@ Keep (the review's three strengths): the static site with no server and no keys,
 - [ ] Reminder: check gio’s terms with its author, Gabriel Popa. Confirm whether catalogue profiling and documentation collection are permitted before changing the blocklist or publishing gio.
 - [ ] Owner: review search noise for `dimineata` and `gio`. Each has 19 retained rows; all 38 look unrelated from titles and snippets. No editor cell changed.
 - [ ] `gio`: obtain owner-saved documentation or the exact URL of the public `gio-data` repository. Terms §5.2 exclude automated scraping. The collection blocklist now covers the host.
-- [ ] Test fixtures assume that every live entry passes the publication gate. A draft addition causes unrelated tests to fail. Copy only the accepted baseline, or normalize classifications inside each test fixture. Do not accept draft entries to satisfy tests.
+- [ ] Test fixtures assume that every live entry passes the publication gate. A draft addition causes unrelated tests to fail. Copy only the accepted baseline, or normalize classifications inside each test fixture. Do not accept draft entries to satisfy tests. Partly done 2026-12-17: `data_cards_fixture.accept_drafts()` sets the drafts of three temporary copies to `acceptat`. One draft entry broke 33 checks; now it breaks 14. The 14 build or check the real public root, where the gate is correct to refuse a draft. Next step, if wanted: build them from a temporary copy too.
 - [ ] `dimineata`: verify the current project's launch date. The first domain capture is 2021-12-29; it does not prove this project's age.
 
 ## Inventory batch E — 2026-10-27
@@ -278,7 +286,7 @@ Keep (the review's three strengths): the static site with no server and no keys,
 - [x] Owner: decide the 46 candidate members of batch E and `sicap-ai` (26 + 20). Done 2026-10-27: all confirmed in bulk at the owner's request; they joined their reviewed groups as `confirmat`, and the key `selectori_candidati` left `inventar-note.json`.
 - [x] Show the candidate members in the review interface, so that the owner confirms or excludes each one there. Approved by the owner on 2026-10-27. Brief: [review-ui-candidates.md](briefs/review-ui-candidates.md).
       Done 2026-10-27 (branch `review-candidates`): the queue „Candidați”, with Confirm, Exclude and Reset; a decision writes `inventar-concepte.json` and `inventar-note.json` together; the report lists the open candidates, counts the excluded ones and names a candidate that a batch proposes again. Unit tests 1053 → 1102, browser check 75 → 127 checks.
-- [ ] `validate.py --publication` and `inventory.py --check` do not read `selectori_candidati`. Only the review interface (`validate_candidates`) and `inventory_report.py` do. A batch can leave a malformed or stranded candidate that nothing reports before the owner opens the interface.
+- [x] `validate.py --publication` and `inventory.py --check` do not read `selectori_candidati`. Only the review interface (`validate_candidates`) and `inventory_report.py` do. A batch can leave a malformed or stranded candidate that nothing reports before the owner opens the interface. Done 2026-12-17: `validate.check_candidates` runs in every v2 validation, with 3 tests. `inventory.py --check` still does not read them; CI runs `validate.py`.
 - [ ] Owner: decide whether the awarded value of a contract (`awardedValue`, `ronContractValue`, `contractValue`, `closingValue`), the name of the supplier or winner (`supplier`, `winner`, `Ofertant castigator`) and the notice number get groups. `sicap-ai` has these fields and so do `achizitii-directe-ti-2026`, `romania-transparenta`, `statul-digital` and `banii-nostri`. `valoare-achizitie-directa` covers direct acquisitions only, and the SICAP fields cover three procedures.
 - [ ] Defect: the OpenAPI reader keeps no `valori_enum` for a parameter (a response member keeps them): `source` of the SICAP.ai contract lists three values, and 35 parameters of two earlier sources have enumerations too (`romania-transparenta` 30, `demoanaf` 5). A change alters earlier records, so it needs a replay check (the replay of the tracked sources was byte-identical after the change of 2026-10-27, which only added the definition of a parameter from its schema).
 - [ ] Defect: a member typed with `anyOf` or `oneOf` and no `type` has `tip_declarat` null in the OpenAPI reader (`limit`, `offset`, `supplier`, `supplierCity`, `supplierCounty`, `supplierFiscalNumber` of the SICAP.ai contract: a string or a list). The reader could give the types of the branches as a list, as it does for `type: [string, null]`.
