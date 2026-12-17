@@ -2,9 +2,12 @@
 
 - **v0.97.2** (2026-12-09): Pinz from the jsDelivr major alias `@1` (now 1.0.0). Each 1.x release reaches the site with no change here.
 - **v0.97.1** (2026-12-09): Pinz `v0.2.0` from jsDelivr. The panel opens on the "Pagina" tab; notes from `v0.1.0` stay.
+  - Vizitatori: Panoul de notițe se deschide direct la pagina pe care ești, iar notițele tale mai vechi se păstrează.
 - **v0.97.0** (2026-12-08): Pinz, the notes and highlights widget, on every page, from jsDelivr at `v0.1.0` (`common.PINZ_VERSION`, `common.with_pinz()`); `app.js` refreshes Pinz after each view change.
+  - Vizitatori: Poți face notițe și evidențieri pe orice pagină; ele rămân în browserul tău până când le trimiți prin e-mail.
 
 - **v0.96.0** (2026-12-05): Baby INA on the site: a header link `MCP` and a footer link to the explainer on GitHub, section 11 of `METODOLOGIE.md`, a line in `llms.txt` (constant `INA_MCP_URL` in `build.py`, one test). The three documents in `docs/baby-ina/` say that version 1 runs, in an alpha test period, at `https://api-civtech.gov2.ro/mcp`; the section "Cum îl conectezi" is new.
+  - Vizitatori: Poți conecta un asistent AI la catalog, ca să găsească proiectul potrivit pentru întrebarea ta; serviciul este în test.
 
 - **v0.95.1** (2026-12-05): Baby INA sends a client name (`User-Agent`) with the index request. The index host refused the default name of `urllib` with HTTP 403, and the service did not start on the VPS.
 
