@@ -62,8 +62,11 @@ A new entry needs a profile in the inventory. Without it, `test_inventory_report
 uv run scripts/collect_docs.py --only <slug>  # a few requests to the site; writes observatii/documentare/
 python3 scripts/inventory.py --only <slug>    # 0 requests when no structured source exists
 python3 scripts/inventory_report.py           # acoperire.csv and docs/reports/inventory-expansion.md
-python3 -m unittest discover -s scripts -p "test_*.py"
+python3 -m unittest discover -s scripts -p "test_inventory_report.py"   # about 7 seconds
 ```
+
+Do not run the full test suite (about 6 minutes) for a new entry. GitHub runs it in `validate` after the push.
+Run the full suite before the push only if you changed a file in `scripts/`.
 
 Do not use `--add-source` or `--lot` here. A new data source for the entry is a separate task for the owner.
 
@@ -77,7 +80,7 @@ Do not use `--add-source` or `--lot` here. A new data source for the entry is a 
 - The new rows, cell by cell, with the source of each value (page text, link, your inference).
 - The profiler result: status, image, first capture, last update.
 - The number of search results kept, and how many look unrelated.
-- The inventory result: pages found, requests made, tests run and failed.
+- The inventory result: pages found, requests made, result of the inventory test.
 - Anything you left empty and why.
 - Do not commit. Do not set `acceptat`: the owner decides.
 
@@ -86,4 +89,4 @@ Do not use `--add-source` or `--lot` here. A new data source for the entry is a 
 1. Set `clasificare_stare` to `acceptat`. Say so in the reply.
 2. Run `python3 scripts/validate.py --publication` and `python3 scripts/build.py`.
 3. Commit `intrari.csv`, `relatii.csv`, `observatii/`, the new image in `site/img/`, `docs/reports/inventory-expansion.md`, and `site/data.json`, `site/feed.xml` and `site/llms.txt`. A rebuild that changes only a timestamp stays out of the commit.
-4. Push, then check that the `validate` and `pages` runs pass (`gh run list`).
+4. Push, then check that the `validate` and `pages` runs pass (`gh run list`). `validate` runs the full test suite and does not stop `pages`: if a test fails, the entry can already be live. Report the failure and its cause.
