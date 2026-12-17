@@ -263,7 +263,8 @@ class TrackedExpertForum(unittest.TestCase):
     def setUpClass(cls):
         cls.sources = {s['url']: s for s in json.loads((cls.ROOT / 'seturi-date.json').read_text())['surse']}
         cls.registry = [r for r in json.loads((cls.ROOT / 'descoperiri.json').read_text())['descoperiri'] if r['proiect'] == 'data-expertforum']
-        cls.log = list(csv.DictReader((cls.ROOT / 'jurnal-cereri.csv').open(newline='')))
+        with (cls.ROOT / 'jurnal-cereri.csv').open(newline='') as handle:
+            cls.log = list(csv.DictReader(handle))
         cls.datasets = cls.sources[cls.PAGE]['seturi']
         cls.links = [link for d in cls.datasets for link in d['legaturi']]
 

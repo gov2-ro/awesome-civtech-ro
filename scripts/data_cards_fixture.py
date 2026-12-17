@@ -28,6 +28,18 @@ NO_FIELDS = card(id="S002", slug="textdelege", set="Legile României cu istoricu
 FIXTURE = [SICAP, NO_FIELDS]
 
 
+def accept_drafts(root: Path):
+    """Set the `propus` rows of `intrari.csv` of a temporary root to `acceptat`, so that a live draft entry does not break an unrelated gate test."""
+    assert REAL not in Path(root).resolve().parents, "never edit the real root"
+    with (root / "intrari.csv").open(encoding="utf-8", newline="") as handle:
+        reader = csv.DictReader(handle)
+        columns, rows = reader.fieldnames, list(reader)
+    for row in rows:
+        if row["clasificare_stare"] == "propus":
+            row["clasificare_stare"] = "acceptat"
+    write_csv(root / "intrari.csv", columns, rows)
+
+
 def make_root(tmp: Path, cards: list[dict] | None = None) -> Path:
     """The integration root of a temporary package under `tmp`, with `cards` (default: the two fixture cards) as the rows of `fise-date.csv`."""
     package = Path(tmp) / "taxonomy-v2"
@@ -38,6 +50,7 @@ def make_root(tmp: Path, cards: list[dict] | None = None) -> Path:
         else:
             (package / source.name).symlink_to(source.resolve())
     root = package / "integrare"
+    accept_drafts(root)
     # The fixture owns the state of the entry of NO_FIELDS: public and not retired, whatever the real row says (the entry was hidden on 2026-12-05).
     with (root / "intrari.csv").open(encoding="utf-8", newline="") as handle:
         reader = csv.DictReader(handle)

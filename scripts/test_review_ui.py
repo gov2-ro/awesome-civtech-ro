@@ -18,6 +18,7 @@ from unittest.mock import patch
 import common
 import inventory_report
 import review_ui
+from data_cards_fixture import accept_drafts
 from inventory_concepts import (CANDIDATES, candidate_blockers, candidate_key, candidate_signature, check_concepts, repeated_exclusions, selector_matches,
                                 validate_candidates, validate_concept, validate_group_state, validate_selector)
 from inventory_site import publish_finder, variable_matches
@@ -59,6 +60,7 @@ def setUpModule():
         if pinned.returncode:
             raise unittest.SkipTest(f'{PINNED}:{rel} is not available (a shallow clone?): {pinned.stderr.decode().strip()}')
         (TEMPLATE / 'taxonomy-v2' / real.relative_to(REAL)).write_bytes(pinned.stdout)
+    accept_drafts(TEMPLATE / 'taxonomy-v2' / 'integrare')
     git(TEMPLATE, 'init', '-q')
     git(TEMPLATE, 'add', '-A')
     git(TEMPLATE, 'commit', '-qm', 'baseline')

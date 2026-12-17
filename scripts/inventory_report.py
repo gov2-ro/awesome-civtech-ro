@@ -60,14 +60,15 @@ def load(root):
     base = observation_paths(root)['profile'].parent
     inv = base / 'inventare'
     read = lambda name: json.loads((inv / name).read_text())
+    table = lambda path: list(csv.DictReader(io.StringIO(path.read_text(encoding='utf-8'), newline='')))
     data = {'entries': load_catalogue(root), 'profiles': {p['slug']: p for p in read('proiecte.json')['proiecte']},
             'sources': {s['id']: s for s in read('seturi-date.json')['surse']}, 'registry': read('descoperiri.json')['descoperiri'],
             'concepts': json.loads((root.parent / 'inventar-concepte.json').read_text())['concepte'],
             'notes': json.loads((root.parent / 'inventar-note.json').read_text()),
-            'log': list(csv.DictReader((inv / 'jurnal-cereri.csv').open(newline=''))) if (inv / 'jurnal-cereri.csv').exists() else [],
-            'controls': list(csv.DictReader((inv / 'intrari-utilizator.csv').open(newline=''))),
-            'review': list(csv.DictReader((root / 'revizuire.csv').open(newline=''))),
-            'relations': list(csv.DictReader((root / 'relatii.csv').open(newline='')))}
+            'log': table(inv / 'jurnal-cereri.csv') if (inv / 'jurnal-cereri.csv').exists() else [],
+            'controls': table(inv / 'intrari-utilizator.csv'),
+            'review': table(root / 'revizuire.csv'),
+            'relations': table(root / 'relatii.csv')}
     data['scope'] = inventory_scope(data['entries'], root)  # slug -> why the entry is out of the variable inventory; '' when in scope
     return data
 

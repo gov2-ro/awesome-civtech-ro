@@ -251,7 +251,8 @@ class TrackedBaniPartide(unittest.TestCase):
         inv = cls.ROOT / 'observatii/inventare'
         cls.source = next(s for s in json.loads((inv / 'seturi-date.json').read_text())['surse'] if s['url'] == cls.URL)
         cls.registry = [r for r in json.loads((inv / 'descoperiri.json').read_text())['descoperiri'] if r['proiect'] == 'bani-partide']
-        cls.log = list(csv.DictReader((inv / 'jurnal-cereri.csv').open(newline='')))
+        with (inv / 'jurnal-cereri.csv').open(newline='') as handle:
+            cls.log = list(csv.DictReader(handle))
         cls.concepts = json.loads((cls.ROOT / 'inventar-concepte.json').read_text())['concepte']
         cls.notes = json.loads((cls.ROOT / 'inventar-note.json').read_text())
         cls.fields = [({'name': f['nume'], 'path': f['cale'], 'role': f['rol']}, cls.URL) for f in cls.source['campuri']]

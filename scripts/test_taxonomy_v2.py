@@ -26,6 +26,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import common  # noqa: E402
 import taxonomy_v2  # noqa: E402
+from data_cards_fixture import accept_drafts  # noqa: E402
 
 ROOT = HERE.parent
 REAL_PACKAGE = ROOT / "data" / "taxonomy-v2"
@@ -391,6 +392,7 @@ class RelationToData(unittest.TestCase):
     def setUp(self):
         self.c = Copy(REAL_PACKAGE)
         self.addCleanup(self.c.close)
+        accept_drafts(self.c.overlay)
         self.c.edit("intrari.csv", without_relation, self.c.overlay)
 
     def entry(self, test) -> str:
