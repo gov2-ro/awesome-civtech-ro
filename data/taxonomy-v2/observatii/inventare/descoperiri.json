@@ -898,6 +898,56 @@
       ]
     },
     {
+      "proiect": "carteamare",
+      "url": "https://carteamare.ro/api/v1/openapi.json",
+      "sursa_id": "3f9a9d6b420d1dfbba8e",
+      "stare": "activ",
+      "metoda": "link-in-documentatie",
+      "parinte": "https://carteamare.ro/llms.txt",
+      "link_original": "https://carteamare.ro/api/v1/openapi.json",
+      "dovada": {
+        "url": "https://carteamare.ro/llms.txt",
+        "sha256": "82ad0ccf3cd30094b5737b12927f4332be53711a661c63d280625b68ec070966",
+        "snapshot": "documentare/pagini/330edff18b7799ffaf9fd90a.json",
+        "pointer": "/links/26"
+      },
+      "locator_stare": "cunoscut",
+      "descoperit_la": "2026-12-17T15:47:19.166875+00:00",
+      "prioritate": 0,
+      "retras": null,
+      "istoric": [
+        {
+          "eveniment": "admis",
+          "la": "2026-12-17T15:47:21.170368+00:00"
+        }
+      ]
+    },
+    {
+      "proiect": "carteamare",
+      "url": "https://carteamare.ro/api/v1/openapi.json?lang=ro",
+      "sursa_id": "40df4cf101e10f48393a",
+      "stare": "activ",
+      "metoda": "link-in-documentatie",
+      "parinte": "https://carteamare.ro/llms.txt",
+      "link_original": "https://carteamare.ro/api/v1/openapi.json?lang=ro",
+      "dovada": {
+        "url": "https://carteamare.ro/llms.txt",
+        "sha256": "82ad0ccf3cd30094b5737b12927f4332be53711a661c63d280625b68ec070966",
+        "snapshot": "documentare/pagini/330edff18b7799ffaf9fd90a.json",
+        "pointer": "/links/25"
+      },
+      "locator_stare": "cunoscut",
+      "descoperit_la": "2026-12-17T15:47:19.166875+00:00",
+      "prioritate": 0,
+      "retras": null,
+      "istoric": [
+        {
+          "eveniment": "admis",
+          "la": "2026-12-17T15:47:21.170368+00:00"
+        }
+      ]
+    },
+    {
       "proiect": "cat-costa-un-vot",
       "url": "https://1vot.ro/",
       "sursa_id": "940da99e85586fed3026",

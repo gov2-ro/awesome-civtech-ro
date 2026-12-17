@@ -1,10 +1,10 @@
 # CivTech România
 
 > Colecție curatoriată de proiecte civic tech, organizații și resurse din România: instrumente civice, date deschise
-> și proiecte de bună guvernare. 149 proiecte, 17 organizații, 13 resurse, 26 analize și investigații.
+> și proiecte de bună guvernare. 150 proiecte, 17 organizații, 13 resurse, 26 analize și investigații.
 
 Fiecare intrare are o pagină proprie la https://civtech.gov2.ro/<tip>/<slug>/ (tip: proiect, organizatie, resursa, publicatie). Starea
-(activ, offline, arhivat) vine dintr-o verificare automată a site-ului; ultima verificare: 2026-12-16. Textele sunt în
+(activ, offline, arhivat) vine dintr-o verificare automată a site-ului; ultima verificare: 2026-12-17. Textele sunt în
 limba română. Datele sunt reutilizabile conform EUPL v1.2.
 
 Agenții pot interoga catalogul prin serverul MCP Baby INA (https://api-civtech.gov2.ro/mcp; unelte: find_projects, get_project,
@@ -174,6 +174,7 @@ get_variable, list_vocabulary). Explicația: https://github.com/gov2-ro/awesome-
 
 ## Proiecte: Economie și muncă
 
+- [CarteaMare](https://civtech.gov2.ro/proiect/carteamare/): Date publice despre firme: stare, TVA, bilanțuri, contracte cu statul și clasamente. Site: https://carteamare.ro/
 - [Centrul pentru Cariere](https://civtech.gov2.ro/proiect/centrul-pentru-cariere/): Site: https://centrulpentrucariere.ro/
 - [FirmDex](https://civtech.gov2.ro/proiect/firmdex/): Căutare de firme după CUI: date fiscale și financiare. Site: https://firmdex.ro/
 - [Harta Firmelor](https://civtech.gov2.ro/proiect/harta-firmelor/): Legăturile dintre firme, oameni și contracte publice. Site: https://harta-firmelor.ro

@@ -495,3 +495,4 @@ tu-esti-guvernul,contact-address,text,,https://tuestiguvernul.ro/,/input_candida
 tu-esti-guvernul,message,,,https://tuestiguvernul.ro/,/input_candidates/5,control-html-candidat
 tu-esti-guvernul,feedback-anonymous,checkbox,,https://tuestiguvernul.ro/,/input_candidates/6,control-html-candidat
 tu-esti-guvernul,nickname,text,Ex.: Ministrul2037,https://tuestiguvernul.ro/,/input_candidates/7,control-html-candidat
+carteamare,q,search,"CUI, firmă sau persoană",https://carteamare.ro/,/input_candidates/0,control-html-candidat

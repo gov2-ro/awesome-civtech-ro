@@ -12813,6 +12813,52 @@
         "Nu s-a verificat un dicționar sau o schemă de date în această trecere.",
         "Colectarea statică nu a confirmat o pagină de documentare specifică proiectului."
       ]
+    },
+    {
+      "slug": "carteamare",
+      "nume": "CarteaMare",
+      "stare": "propunere",
+      "completitudine": "partial",
+      "scop": "Date publice despre firme: stare, TVA, bilanțuri, contracte cu statul și clasamente",
+      "permite": [
+        "Caută și consultă",
+        "Verifică informații",
+        "Compară",
+        "Monitorizează"
+      ],
+      "formate_catalogate": [
+        "Registru sau bază de date",
+        "Set de date oferit",
+        "API oferit"
+      ],
+      "baza_descrierii": {
+        "tabel": "intrari.csv",
+        "slug": "carteamare"
+      },
+      "intrari_utilizator": [
+        {
+          "nume": "q",
+          "rol": "control-utilizator",
+          "tip_control_html": "search",
+          "descriere": "CUI, firmă sau persoană",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://carteamare.ro/",
+            "sha256": "54955edae8e1145ce207a76f10b2ac9019bf6067b33780ffea413bbdd42e5658",
+            "sha256_lista_controale": "aef4fa73382ca063962ed05fa43dc9b4b96fd6802144a772ebc418707d9fb430",
+            "pointer_snapshot": "/input_candidates/0",
+            "snapshot": "documentare/pagini/e9256c44d50609aaeca67f19.json"
+          }
+        }
+      ],
+      "surse_structurate": [
+        "3f9a9d6b420d1dfbba8e",
+        "40df4cf101e10f48393a"
+      ],
+      "campuri_din_surse": 974,
+      "lacune": [
+        "Inventar parțial. Controalele HTML și tipurile observate nu definesc întregul model de date."
+      ]
     }
   ]
 }

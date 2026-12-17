@@ -2037,6 +2037,111 @@
       ]
     },
     {
+      "slug": "carteamare",
+      "url": "https://carteamare.ro/",
+      "state": "documentatie-gasita",
+      "inventory_completeness": "neanalizat",
+      "pages": [
+        {
+          "url": "https://carteamare.ro/",
+          "final_url": "https://carteamare.ro/",
+          "http_status": 200,
+          "fetched_at": "2026-12-17T15:47:18.985690+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "pagina",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Verificare firmă după CUI și nume, bilanț, cifră de afaceri | CarteaMare",
+          "sections": [],
+          "sha256": "54955edae8e1145ce207a76f10b2ac9019bf6067b33780ffea413bbdd42e5658",
+          "snapshot": "pagini/e9256c44d50609aaeca67f19.json",
+          "text_chars": 7439
+        },
+        {
+          "url": "https://carteamare.ro/llms.txt",
+          "final_url": "https://carteamare.ro/llms.txt",
+          "http_status": 200,
+          "fetched_at": "2026-12-17T15:47:19.166875+00:00",
+          "content_type": "text/plain",
+          "state": "colectat",
+          "kind": "llms",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "",
+          "sections": [],
+          "sha256": "82ad0ccf3cd30094b5737b12927f4332be53711a661c63d280625b68ec070966",
+          "snapshot": "pagini/330edff18b7799ffaf9fd90a.json",
+          "text_chars": 5475
+        },
+        {
+          "url": "https://carteamare.ro/metodologie",
+          "final_url": "https://carteamare.ro/metodologie",
+          "http_status": 200,
+          "fetched_at": "2026-12-17T15:47:19.266726+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "metodologie",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Metodologie: surse, actualizare, clasamente | CarteaMare",
+          "sections": [
+            {
+              "kind": "metodologie",
+              "heading": "Metodologie",
+              "url": "https://carteamare.ro/metodologie"
+            },
+            {
+              "kind": "metodologie",
+              "heading": "Surse",
+              "url": "https://carteamare.ro/metodologie"
+            }
+          ],
+          "sha256": "1beaa5d2d8230bf98fa622030d26e84f08295e72a46f2add29c7de07946aa2b8",
+          "snapshot": "pagini/871a10364bfb826f81a02587.json",
+          "text_chars": 7860
+        },
+        {
+          "url": "https://carteamare.ro/surse",
+          "final_url": "https://carteamare.ro/surse",
+          "http_status": 200,
+          "fetched_at": "2026-12-17T15:47:19.461636+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "metodologie",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Date deschise și surse oficiale | CarteaMare",
+          "sections": [
+            {
+              "kind": "metodologie",
+              "heading": "Surse oficiale",
+              "url": "https://carteamare.ro/surse"
+            }
+          ],
+          "sha256": "2c400a82d751d6740caf3cae61593c1ca3d3e20043dac50c91b044502357e564",
+          "snapshot": "pagini/b03d25c5a8cdb26dc91dbb62.json",
+          "text_chars": 6117
+        },
+        {
+          "url": "https://carteamare.ro/despre",
+          "final_url": "https://carteamare.ro/despre",
+          "http_status": 200,
+          "fetched_at": "2026-12-17T15:47:20.602209+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "despre",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Despre | CarteaMare",
+          "sections": [],
+          "sha256": "e501ce87257b80cfbbbeae36be3bc30f236021694bba07c4270f9e55673dfcea",
+          "snapshot": "pagini/c02edbebad2a0ee8c6c60b53.json",
+          "text_chars": 3316
+        }
+      ]
+    },
+    {
       "slug": "cat-costa-un-vot",
       "url": "https://1vot.ro/",
       "state": "documentatie-gasita",

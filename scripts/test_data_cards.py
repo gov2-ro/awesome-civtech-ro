@@ -221,7 +221,7 @@ class ValidateScript(unittest.TestCase):
 class Build(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.proposed = card(id='S003', slug='sicap-ai', set='Un set propus', furnizor='seap-sicap', stare='propus', nota='nu apare')
+        cls.proposed = card(id='S003', slug='sicap-ai', set='Un set propus', furnizor='seap-sicap', stare='propus', nota='marcaj-card-propus')
         cls.root = fx.make_root(Path(tempfile.mkdtemp(dir=TMP)), [fx.SICAP, cls.proposed, fx.NO_FIELDS])
         cls.site = cls.root.parent.parent / 'site'
         code, out = run('scripts/build.py', '--data-dir', cls.root, '--site-dir', cls.site, '--with-inventory')
@@ -233,7 +233,7 @@ class Build(unittest.TestCase):
         sets = self.items['sicap-ai']['datasets']
         self.assertEqual([c['id'] for c in sets], ['S001'])
         self.assertNotIn('nota', json.dumps(self.items['sicap-ai']['datasets']))
-        self.assertNotIn('nu apare', json.dumps(self.data))
+        self.assertNotIn('marcaj-card-propus', json.dumps(self.data))
 
     def test_an_entry_without_a_card_has_an_empty_list(self):
         others = [i for s, i in self.items.items() if s not in ('sicap-ai', 'textdelege')]
