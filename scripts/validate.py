@@ -218,9 +218,24 @@ def check_v2(root: Path, publication: bool):
     check_providers(root)
     check_cards(root)
     check_ina(root)
+    check_candidates(root)
     if summary:
         states = ", ".join(f"{k}: {v}" for k, v in sorted(summary["classification_states"].items()))
         print(f"{summary['schema_version']}: {summary['entries']} intrări ({states}), {summary['concepts']} concepte", file=sys.stderr)
+
+
+def check_candidates(root: Path):
+    """The candidate members in `inventar-note.json`: the same checks as the review interface, so that a batch cannot leave a malformed one.
+    A package without the notes or the dictionary has nothing to check."""
+    from inventory_concepts import CANDIDATES, validate_candidates
+    notes, groups = root.parent / "inventar-note.json", root.parent / "inventar-concepte.json"
+    if not notes.exists() or not groups.exists():
+        return
+    profiles = observation_paths(root)["profile"].parent / "inventare" / "proiecte.json"
+    known = {p["slug"] for p in json.loads(profiles.read_text(encoding="utf-8"))["proiecte"]} if profiles.exists() else None
+    items = json.loads(notes.read_text(encoding="utf-8")).get(CANDIDATES)
+    for msg in validate_candidates(items, json.loads(groups.read_text(encoding="utf-8"))["concepte"], known):
+        report("error", notes, 1, msg)
 
 
 def check_relation_fields(root: Path):

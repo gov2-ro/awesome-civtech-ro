@@ -3,7 +3,9 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
+import validate
 from inventory import check_report
 from inventory_concepts import (EvidenceLocator, check_concepts, check_evidence, selector_matches, sha, validate_concept, validate_selector)
 from inventory_site import variable_matches
@@ -230,6 +232,32 @@ class TrackedDictionary(unittest.TestCase):
         for cid in ('pm10', 'presiune-atmosferica', 'viteza-vantului', 'cifra-afaceri', 'profit-net'):
             self.assertNotIn((cid, 'unitate'), facts, cid)
         self.assertTrue(by_id['pm10']['ambiguitati'])
+
+
+class CandidatesInValidate(unittest.TestCase):
+    """`validate.py` reports a malformed or stranded candidate member of `inventar-note.json`."""
+
+    def found(self, notes):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(validate, 'report') as report, \
+                patch.object(validate, 'observation_paths', return_value={'profile': Path(tmp) / 'observatii/profil.csv'}):
+            package = Path(tmp)
+            (package / 'inventar-note.json').write_text(json.dumps(notes), encoding='utf-8')
+            (package / 'inventar-concepte.json').write_text(json.dumps({'concepte': []}), encoding='utf-8')
+            validate.check_candidates(package / 'integrare')
+            return [c.args for c in report.call_args_list]
+
+    def test_no_candidates_is_no_error(self):
+        self.assertEqual(self.found({}), [])
+
+    def test_a_candidate_without_its_group_is_an_error_in_the_notes_file(self):
+        found = self.found({'selectori_candidati': [{'grup': 'nu-exista', 'selector': {'projects': 'p', 'names': ['cui']}}]})
+        self.assertTrue(found)
+        self.assertEqual({(level, path.name) for level, path, _, _ in found}, {('error', 'inventar-note.json')})
+
+    def test_a_root_without_the_notes_has_nothing_to_check(self):
+        with patch.object(validate, 'report') as report:
+            validate.check_candidates(Path('/nonexistent/integrare'))
+        report.assert_not_called()
 
 
 if __name__ == '__main__':
