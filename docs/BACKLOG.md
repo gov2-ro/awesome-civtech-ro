@@ -11,7 +11,7 @@ Statuses: `[ ]` open, `[~]` in progress, `[x]` done, `[-]` dropped.
 
 ## Baby INA: `busy` calls in the log (from Zeus, 2026-12-17)
 
-- [~] 1,351 of 1,871 calls of 2026-12-05 to 2026-12-09 are `list_vocabulary` with `busy`. Probable cause: our own limit test of 2026-12-05, 16:15 to 16:18 UTC (about 470 calls each minute from one network). A replay of that rate on the real limiter for 3.3 minutes gives 1,311 refusals. The limit and the retry hint (`recovery`, „in one minute") are correct, so the code did not change. Open: Zeus confirms with the `ts` of the log lines.
+- [~] 1,351 of 1,871 calls of 2026-12-05 to 2026-12-09 are `list_vocabulary` with `busy`. Probable cause: our own limit test of 2026-12-05, 16:15 to 16:18 UTC (about 470 calls each minute from one network). A replay of that rate on the real limiter for 3.3 minutes gives 1,311 refusals. The limit and the retry hint (`recovery`, „in one minute") are correct, so the code did not change. The Zeus log review of 2026-12-09 agrees: one burst on 2026-12-05, 2 distinct argument sets, 1,330 `busy`. Open: the clock times are not compared, because the log is on the VPS. The owner can compare them there (`ts` in `/var/log/baby-ina/ina-calls.jsonl`).
 - [ ] To check: the clients behind Igor (gov2.ro) can arrive from one address and then share the 60 calls each minute. Not measured.
 
 ## Bugs
