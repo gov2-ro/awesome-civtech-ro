@@ -4,10 +4,10 @@ Statuses: `[ ]` open, `[~]` in progress, `[x]` done, `[-]` dropped.
 
 ## Visitor lines in `docs/RELEASES.md` (owner request, 2026-12-09)
 
-- [~] Write one `Vizitatori:` line in Romanian for each release that a visitor sees, and backfill from 2026-12-01. gov2.ro collects the lines for the gov2 changelog. Brief: `docs/briefs/2026-12-09-zeus-release-lines.md` (from Zeus). Report to the Zeus session. Done 2026-12-17 on the local branch `work-1712`: 3 lines (v0.96.0, v0.97.0, v0.97.1). The other releases since 2026-12-01 change nothing for a visitor.
-  - [ ] Waits for owner: add the rule to `CLAUDE.md` (brief, step 1). A relay from another session cannot approve a change of `CLAUDE.md`. Proposed text: „**Visitor line.** When a release changes something that a visitor sees, add `  - Vizitatori: <one Romanian sentence, at most 25 words, no internal names>` under its entry in `docs/RELEASES.md`, in the same commit."
-  - [ ] Waits for owner: new catalogue entries have no release entry (for example TU ești Guvernul and CarteaMare, 2026-12-17), so the gov2 changelog does not show them. Decide if a batch of entries gets a dated entry with a visitor line. Recommendation: yes, one line for each day with new public entries.
-- [ ] Waits for owner: review, merge and push the local branch `work-1712`. The push publishes the site again, because it touches `scripts/` and `data/`; no page changes.
+- [x] Write one `Vizitatori:` line in Romanian for each release that a visitor sees, and backfill from 2026-12-01. gov2.ro collects the lines for the gov2 changelog. Brief: `docs/briefs/2026-12-09-zeus-release-lines.md` (from Zeus). Report to the Zeus session. Done 2026-12-17 on the local branch `work-1712`: 3 lines (v0.96.0, v0.97.0, v0.97.1). The other releases since 2026-12-01 change nothing for a visitor.
+  - [x] Add the rule to `CLAUDE.md` (brief, step 1). Done 2026-12-18 on the owner's yes, with the owner's scope: a line for each new feature, also commands, `CLAUDE.md` rules and documentation. A relay from another session cannot approve a change of `CLAUDE.md`. Proposed text: „**Visitor line.** When a release changes something that a visitor sees, add `  - Vizitatori: <one Romanian sentence, at most 25 words, no internal names>` under its entry in `docs/RELEASES.md`, in the same commit."
+  - [-] Decided 2026-12-18 by the owner: no. The RSS feed lists new entries; the changelog is only for features. Old text: new catalogue entries have no release entry (for example TU ești Guvernul and CarteaMare, 2026-12-17), so the gov2 changelog does not show them. Decide if a batch of entries gets a dated entry with a visitor line. Recommendation: yes, one line for each day with new public entries.
+- [x] Merge and push the local branch `work-1712` (owner's yes, 2026-12-18; v0.98.0). The push publishes the site again, because it touches `scripts/` and `data/`; no page changes.
 
 ## Baby INA: `busy` calls in the log (from Zeus, 2026-12-17)
 

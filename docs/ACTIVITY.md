@@ -18,6 +18,8 @@
 - The work is on a branch, not on `main`. Reason: a push of `main` publishes the site. Cost: one merge for the owner.
 - `CLAUDE.md` did not change. Reason: the request came from another session, and only the owner approves that file.
 - No version bump and no tag. Reason: the relay excludes tags.
+- 2026-12-18, the owner: merge `work-1712` and push it (v0.98.0). Add the changelog-line rule to `CLAUDE.md`.
+- 2026-12-18, the owner: new catalogue entries get no changelog line. Reason: the RSS feed lists them. The changelog lists features, also commands, `CLAUDE.md` rules and documentation. This is wider than the Zeus brief, which excluded documentation.
 
 ## 2026-12-08 — Pinz on the site, from jsDelivr
 

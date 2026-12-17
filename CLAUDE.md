@@ -128,6 +128,12 @@ workspace version in `Cargo.toml`, add a line to `docs/RELEASES.md`, commit, and
 commit. Do this without asking, and say when you did. **Publishing a release is separate,
 and happens only when asked.**
 
+**Changelog line.** gov2.ro collects these lines for the gov2 changelog. When a release adds a feature, add
+`  - Vizitatori: <one Romanian sentence>` under its entry in `docs/RELEASES.md`, in the same commit.
+A feature is something that a visitor sees or uses, a new command, a new `CLAUDE.md` rule or new documentation.
+The sentence has at most 25 words, in the active voice, with no internal names. Write no line for new
+catalogue entries (the RSS feed lists them), for corrections, tests or refactors.
+
 
 ## Opus designs, Sonnet builds
 

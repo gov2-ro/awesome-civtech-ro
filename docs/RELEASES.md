@@ -1,5 +1,7 @@
 # Releases
 
+- **v0.98.0** (2026-12-18): `validate.py` checks the candidate members (`selectori_candidati` in `inventar-note.json`; 3 tests). `/add-new-url` runs only the inventory test before a push. `CLAUDE.md` has the changelog-line rule. Test fixtures accept live draft entries.
+  - Vizitatori: Comanda `/add-new-url` publică o intrare nouă mai repede, iar regulile pentru jurnalul de modificări sunt acum scrise în proiect.
 - **v0.97.2** (2026-12-09): Pinz from the jsDelivr major alias `@1` (now 1.0.0). Each 1.x release reaches the site with no change here.
 - **v0.97.1** (2026-12-09): Pinz `v0.2.0` from jsDelivr. The panel opens on the "Pagina" tab; notes from `v0.1.0` stay.
   - Vizitatori: Panoul de notițe se deschide direct la pagina pe care ești, iar notițele tale mai vechi se păstrează.
