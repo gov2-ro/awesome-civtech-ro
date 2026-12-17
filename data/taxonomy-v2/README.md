@@ -5,11 +5,10 @@ Pachetul curent este `2.0.0-draft.2`. Are patru etape de maturitate, cel mult o 
 Promptul pentru experimentul automat este în [docs/prompts/taxonomy-v2-classifier.md](../../docs/prompts/taxonomy-v2-classifier.md).
 Experimentul și evaluarea sunt în [runs/2026-10-19-reasoned-evidence/](runs/2026-10-19-reasoned-evidence/README.md). Rularea rămâne neschimbată.
 Copia de integrare [integrare/](integrare/) preia clasificarea acelei rulări, cu cele trei corecții din evaluare.
-Toate clasificările rămân propuneri. Site-ul public folosește în continuare datele din `data/`.
 
-Aceasta este o copie separată pentru revizuire. Site-ul public nu o citește. Scripturile o citesc numai când primesc
-`--data-dir` (vezi [Previzualizare](#previzualizare)).
-Datele originale din `data/` rămân neschimbate. Specificația pentru integrare este în
+Din 2026-10-22, [integrare/](integrare/) este sursa site-ului public. Scripturile o citesc implicit.
+Site-ul arată numai intrările cu `clasificare_stare=acceptat`. Pentru o intrare nepublicată, vezi [Previzualizare](#previzualizare).
+Fișierele v1 din `data/` sunt înghețate: o modificare acolo nu ajunge pe site. Specificația pentru integrare este în
 [docs/specs/taxonomy-v2.md](../../docs/specs/taxonomy-v2.md).
 Consultați [diagramele complete ale vocabularului](../../docs/specs/taxonomy-v2-vocabulary.md)
 și [diagrama modelului și implicațiile pentru interfață](../../docs/specs/taxonomy-v2.md#model-diagram).
