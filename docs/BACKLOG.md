@@ -2,6 +2,10 @@
 
 Statuses: `[ ]` open, `[~]` in progress, `[x]` done, `[-]` dropped.
 
+## Visitor lines in `docs/RELEASES.md` (owner request, 2026-12-09)
+
+- [ ] Write one `Vizitatori:` line in Romanian for each release that a visitor sees, and backfill from 2026-12-01. gov2.ro collects the lines for the gov2 changelog. Brief: `docs/briefs/2026-12-09-zeus-release-lines.md` (from Zeus). Report to the Zeus session.
+
 ## Bugs
 
 - [x] `validate.yml` fails since at least 2026-11-24 on one test: `test_data_cards.ValidateScript.test_an_error_fails_the_publication_gate_and_names_the_line`. The workflow sets `GITHUB_ACTIONS`, so `validate.py` prints a GitHub annotation. The test expects the plain format `fise-date.csv:3: error: …`. Fixed 2026-11-28: the test removes `GITHUB_ACTIONS` from the environment of the script. Seen in runs 45389824682, 45652556845 and 46178499864.
