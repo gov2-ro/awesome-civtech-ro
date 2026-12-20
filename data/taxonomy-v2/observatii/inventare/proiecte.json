@@ -12859,6 +12859,31 @@
       "lacune": [
         "Inventar parțial. Controalele HTML și tipurile observate nu definesc întregul model de date."
       ]
+    },
+    {
+      "slug": "platforma-civica",
+      "nume": "Platforma Civică",
+      "stare": "propunere",
+      "completitudine": "neconfirmat",
+      "scop": "Hartă interactivă cu informații teritoriale, sesizări și consultări civice",
+      "permite": [
+        "Trimite sau urmărește o sesizare",
+        "Monitorizează"
+      ],
+      "formate_catalogate": [
+        "Hartă"
+      ],
+      "baza_descrierii": {
+        "tabel": "intrari.csv",
+        "slug": "platforma-civica"
+      },
+      "intrari_utilizator": [],
+      "surse_structurate": [],
+      "campuri_din_surse": 0,
+      "lacune": [
+        "Inventar parțial. Controalele HTML și tipurile observate nu definesc întregul model de date.",
+        "Nu s-a verificat un dicționar sau o schemă de date în această trecere."
+      ]
     }
   ]
 }

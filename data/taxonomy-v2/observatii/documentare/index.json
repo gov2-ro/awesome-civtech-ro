@@ -11031,6 +11031,72 @@
       ]
     },
     {
+      "slug": "platforma-civica",
+      "url": "https://platforma-civica.rocsi.eu/",
+      "state": "documentatie-gasita",
+      "inventory_completeness": "neanalizat",
+      "pages": [
+        {
+          "url": "https://platforma-civica.rocsi.eu/",
+          "final_url": "https://platforma-civica.rocsi.eu/",
+          "http_status": 200,
+          "fetched_at": "2026-12-20T19:10:23.381299+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "pagina",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Platforma Civică — Infrastructură digitală pentru comunități reziliente",
+          "sections": [],
+          "sha256": "74e8a0b67c492dca2a1428e94916438c0c67f358e07eb79114aa2f1166b0b103",
+          "snapshot": "pagini/a95e31820c253f5f9c14f5ad.json",
+          "text_chars": 706
+        },
+        {
+          "url": "https://platforma-civica.rocsi.eu/llms.txt",
+          "final_url": "https://platforma-civica.rocsi.eu/llms.txt",
+          "http_status": 404,
+          "fetched_at": "2026-12-20T19:10:23.524976+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "llms",
+          "scope": "proiect"
+        },
+        {
+          "url": "https://platforma-civica.rocsi.eu/metodologie/",
+          "final_url": "https://platforma-civica.rocsi.eu/metodologie/",
+          "http_status": 200,
+          "fetched_at": "2026-12-20T19:10:23.631821+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "metodologie",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Navigare geografică | Platforma Civică",
+          "sections": [],
+          "sha256": "eac1b8210aa9a1d126a7fd101f1871921c9dc36ba6f445455ef6c8ae14651e0f",
+          "snapshot": "pagini/68112212f6792ffee91b1f78.json",
+          "text_chars": 673
+        },
+        {
+          "url": "https://platforma-civica.rocsi.eu/despre/",
+          "final_url": "https://platforma-civica.rocsi.eu/despre/",
+          "http_status": 200,
+          "fetched_at": "2026-12-20T19:10:23.741131+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "despre",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Navigare geografică | Platforma Civică",
+          "sections": [],
+          "sha256": "eac1b8210aa9a1d126a7fd101f1871921c9dc36ba6f445455ef6c8ae14651e0f",
+          "snapshot": "pagini/ef8d41322d23cb55b450bdbb.json",
+          "text_chars": 673
+        }
+      ]
+    },
+    {
       "slug": "political-colours",
       "url": "https://www.politicalcolours.ro/",
       "state": "documentatie-neconfirmata",
