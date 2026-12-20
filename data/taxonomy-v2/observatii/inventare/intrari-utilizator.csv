@@ -496,3 +496,8 @@ tu-esti-guvernul,message,,,https://tuestiguvernul.ro/,/input_candidates/5,contro
 tu-esti-guvernul,feedback-anonymous,checkbox,,https://tuestiguvernul.ro/,/input_candidates/6,control-html-candidat
 tu-esti-guvernul,nickname,text,Ex.: Ministrul2037,https://tuestiguvernul.ro/,/input_candidates/7,control-html-candidat
 carteamare,q,search,"CUI, firmă sau persoană",https://carteamare.ro/,/input_candidates/0,control-html-candidat
+harta-prosumatorilor,metric,,,https://www.elek.ro/fotovoltaice/harta/,/input_candidates/0,control-html-candidat
+harta-prosumatorilor,county,,,https://www.elek.ro/fotovoltaice/harta/,/input_candidates/1,control-html-candidat
+harta-prosumatorilor,prima,,,https://www.elek.ro/fotovoltaice/harta/,/input_candidates/2,control-html-candidat
+harta-prosumatorilor,a-doua,,,https://www.elek.ro/fotovoltaice/harta/,/input_candidates/3,control-html-candidat
+harta-prosumatorilor,q,search,Județ sau indicativ,https://www.elek.ro/fotovoltaice/harta/,/input_candidates/4,control-html-candidat

@@ -1,7 +1,7 @@
 # CivTech România
 
 > Colecție curatoriată de proiecte civic tech, organizații și resurse din România: instrumente civice, date deschise
-> și proiecte de bună guvernare. 151 proiecte, 17 organizații, 13 resurse, 26 analize și investigații.
+> și proiecte de bună guvernare. 151 proiecte, 17 organizații, 13 resurse, 27 analize și investigații.
 
 Fiecare intrare are o pagină proprie la https://civtech.gov2.ro/<tip>/<slug>/ (tip: proiect, organizatie, resursa, publicatie). Starea
 (activ, offline, arhivat) vine dintr-o verificare automată a site-ului; ultima verificare: 2026-12-20. Textele sunt în
@@ -259,6 +259,7 @@ get_variable, list_vocabulary). Explicația: https://github.com/gov2-ro/awesome-
 - [De unde vine apa de la robinet în marile orașe din România](https://civtech.gov2.ro/publicatie/de-unde-vine-apa/): Originea apei de la robinet în cele mai mari 10 orașe din România. Site: https://mariuscomper.uk/de-unde-vine-apa/
 - [Generațiile României](https://civtech.gov2.ro/publicatie/generatiile-romaniei/): Cele 11 generații de români comparate la 20–30 de ani, pe 9 criterii. Site: https://romaniainteractiva.ro/generatii/
 - [Harta digitalizării primăriilor](https://civtech.gov2.ro/publicatie/harta-digitalizarii-primariilor/): Starea reală a digitalizării primăriilor din România. Site: https://beta.dela0.ro/harta-digitalizarii-primariilor/
+- [Harta prosumatorilor din România](https://civtech.gov2.ro/publicatie/harta-prosumatorilor/): Prosumatorii și puterea instalată pe județe, din datele ANRE. Site: https://www.elek.ro/fotovoltaice/harta/
 - [Interoperabilitate.ro](https://civtech.gov2.ro/publicatie/interoperabilitate/): Investigații despre infrastructura digitală a statului. Site: https://interoperabilitate.ro/
 - [Legea lui Benford pe achizițiile directe din România](https://civtech.gov2.ro/publicatie/prima-cifra/): Testul primei cifre pe aproape 600.000 de achiziții directe pe trimestru. Site: https://mariuscomper.uk/prima-cifra/
 - [Morți care puteau fi evitate](https://civtech.gov2.ro/publicatie/mortalitate-evitabila/): Decese evitabile sub 75 de ani în România față de UE, 2011–2023. Site: https://romaniainteractiva.ro/mortalitate-evitabila/

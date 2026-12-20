@@ -12884,6 +12884,105 @@
         "Inventar parțial. Controalele HTML și tipurile observate nu definesc întregul model de date.",
         "Nu s-a verificat un dicționar sau o schemă de date în această trecere."
       ]
+    },
+    {
+      "slug": "harta-prosumatorilor",
+      "nume": "Harta prosumatorilor din România",
+      "stare": "propunere",
+      "completitudine": "partial",
+      "scop": "Prosumatorii și puterea instalată pe județe, din datele ANRE",
+      "permite": [
+        "Compară"
+      ],
+      "formate_catalogate": [
+        "Hartă",
+        "Vizualizare de date",
+        "Set de date oferit",
+        "API oferit"
+      ],
+      "baza_descrierii": {
+        "tabel": "intrari.csv",
+        "slug": "harta-prosumatorilor"
+      },
+      "intrari_utilizator": [
+        {
+          "nume": "metric",
+          "rol": "control-utilizator",
+          "tip_control_html": null,
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://www.elek.ro/fotovoltaice/harta/",
+            "sha256": "fe69d15c4050ce224275b4d6f191a04d6f658bc06d37cfb682e50cd95c2c4491",
+            "sha256_lista_controale": "2dccd532c524bfbead4783f25e67e27ec6803b2f3554fddafaf05abf51ae3555",
+            "pointer_snapshot": "/input_candidates/0",
+            "snapshot": "documentare/pagini/76aa9f0522fae2d47b2c1752.json"
+          }
+        },
+        {
+          "nume": "county",
+          "rol": "control-utilizator",
+          "tip_control_html": null,
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://www.elek.ro/fotovoltaice/harta/",
+            "sha256": "fe69d15c4050ce224275b4d6f191a04d6f658bc06d37cfb682e50cd95c2c4491",
+            "sha256_lista_controale": "2dccd532c524bfbead4783f25e67e27ec6803b2f3554fddafaf05abf51ae3555",
+            "pointer_snapshot": "/input_candidates/1",
+            "snapshot": "documentare/pagini/76aa9f0522fae2d47b2c1752.json"
+          }
+        },
+        {
+          "nume": "prima",
+          "rol": "control-utilizator",
+          "tip_control_html": null,
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://www.elek.ro/fotovoltaice/harta/",
+            "sha256": "fe69d15c4050ce224275b4d6f191a04d6f658bc06d37cfb682e50cd95c2c4491",
+            "sha256_lista_controale": "2dccd532c524bfbead4783f25e67e27ec6803b2f3554fddafaf05abf51ae3555",
+            "pointer_snapshot": "/input_candidates/2",
+            "snapshot": "documentare/pagini/76aa9f0522fae2d47b2c1752.json"
+          }
+        },
+        {
+          "nume": "a-doua",
+          "rol": "control-utilizator",
+          "tip_control_html": null,
+          "descriere": "",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://www.elek.ro/fotovoltaice/harta/",
+            "sha256": "fe69d15c4050ce224275b4d6f191a04d6f658bc06d37cfb682e50cd95c2c4491",
+            "sha256_lista_controale": "2dccd532c524bfbead4783f25e67e27ec6803b2f3554fddafaf05abf51ae3555",
+            "pointer_snapshot": "/input_candidates/3",
+            "snapshot": "documentare/pagini/76aa9f0522fae2d47b2c1752.json"
+          }
+        },
+        {
+          "nume": "q",
+          "rol": "control-utilizator",
+          "tip_control_html": "search",
+          "descriere": "Județ sau indicativ",
+          "stare_tip": "control-html-candidat",
+          "dovada": {
+            "url": "https://www.elek.ro/fotovoltaice/harta/",
+            "sha256": "fe69d15c4050ce224275b4d6f191a04d6f658bc06d37cfb682e50cd95c2c4491",
+            "sha256_lista_controale": "2dccd532c524bfbead4783f25e67e27ec6803b2f3554fddafaf05abf51ae3555",
+            "pointer_snapshot": "/input_candidates/4",
+            "snapshot": "documentare/pagini/76aa9f0522fae2d47b2c1752.json"
+          }
+        }
+      ],
+      "surse_structurate": [],
+      "campuri_din_surse": 0,
+      "lacune": [
+        "Inventar parțial. Controalele HTML și tipurile observate nu definesc întregul model de date.",
+        "Nu s-a verificat un dicționar sau o schemă de date în această trecere.",
+        "Colectarea statică nu a confirmat o pagină de documentare specifică proiectului."
+      ]
     }
   ]
 }

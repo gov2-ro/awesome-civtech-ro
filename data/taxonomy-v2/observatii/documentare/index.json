@@ -7359,6 +7359,76 @@
       ]
     },
     {
+      "slug": "harta-prosumatorilor",
+      "url": "https://www.elek.ro/fotovoltaice/harta/",
+      "state": "documentatie-neconfirmata",
+      "inventory_completeness": "neanalizat",
+      "pages": [
+        {
+          "url": "https://www.elek.ro/fotovoltaice/harta/",
+          "final_url": "https://www.elek.ro/fotovoltaice/harta/",
+          "http_status": 200,
+          "fetched_at": "2026-12-20T19:29:52.958016+00:00",
+          "content_type": "text/html",
+          "state": "colectat",
+          "kind": "pagina",
+          "scope": "proiect",
+          "truncated": false,
+          "title": "Harta prosumatorilor din România – putere instalată și evoluție | Elek",
+          "sections": [],
+          "sha256": "fe69d15c4050ce224275b4d6f191a04d6f658bc06d37cfb682e50cd95c2c4491",
+          "snapshot": "pagini/76aa9f0522fae2d47b2c1752.json",
+          "text_chars": 9951
+        },
+        {
+          "url": "https://www.elek.ro/fotovoltaice/harta/llms.txt",
+          "final_url": "https://www.elek.ro/fotovoltaice/harta/llms.txt",
+          "http_status": 404,
+          "fetched_at": "2026-12-20T19:29:53.128087+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "llms",
+          "scope": "proiect"
+        },
+        {
+          "url": "https://www.elek.ro/llms.txt",
+          "final_url": "https://www.elek.ro/llms.txt",
+          "http_status": 200,
+          "fetched_at": "2026-12-20T19:29:53.236313+00:00",
+          "content_type": "text/plain",
+          "state": "colectat",
+          "kind": "llms",
+          "scope": "gazda-comuna",
+          "truncated": false,
+          "title": "",
+          "sections": [],
+          "sha256": "20084db85c3b3ce704a6296ea3dadfd3f45b75b17bdea5655f9ac44d554aad2a",
+          "snapshot": "pagini/fae3cf3b3920bf1c824fafd0.json",
+          "text_chars": 11733
+        },
+        {
+          "url": "https://www.elek.ro/fotovoltaice/harta/metodologie/",
+          "final_url": "https://www.elek.ro/fotovoltaice/harta/metodologie/",
+          "http_status": 404,
+          "fetched_at": "2026-12-20T19:29:53.462562+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "metodologie",
+          "scope": "proiect"
+        },
+        {
+          "url": "https://www.elek.ro/fotovoltaice/harta/despre/",
+          "final_url": "https://www.elek.ro/fotovoltaice/harta/despre/",
+          "http_status": 404,
+          "fetched_at": "2026-12-20T19:29:53.630711+00:00",
+          "state": "eroare-http",
+          "error": "HTTP Error 404: Not Found",
+          "kind": "despre",
+          "scope": "proiect"
+        }
+      ]
+    },
+    {
       "slug": "harta-taierilor",
       "url": "http://harta.plantamfaptebune.ro/Public",
       "state": "documentatie-neconfirmata",
